@@ -1,0 +1,868 @@
+[
+  {
+    "aso_id": "ATM-3068446-ASO1",
+    "clinvar_id": "3068446",
+    "hgvs_c": "c.8152-260G>A",
+    "aso_seq_5to3": "TACCTGAGTAAAACAGCACT",
+    "target_sense_5to3": "AGTGCTGTTTTACTCAGGTA",
+    "target_grch38": "chr11:108335566-108335585",
+    "atm_wt_edit_le1_hits": "1mm_sub@chr11:108335566-108335585(+)",
+    "rna_0mm_genes": 0,
+    "rna_1mm_sub_genes": 0,
+    "rna_1nt_bulge_genes": 0,
+    "rna_2mm_sub_genes": 0,
+    "rna_2edit_gap_genes": 0,
+    "rna_2edit_gap_list": "NONE",
+    "rna_2edit_total_genes": 0,
+    "rna_2edit_list": "NONE",
+    "grch38_prim_0mm": 0,
+    "grch38_prim_1mm_sub": 0,
+    "grch38_prim_1nt_bulge": 1,
+    "pre_mrna_sense_canon_coding_exon": "NONE",
+    "pre_mrna_sense_noncanon_coding_exon": "NONE",
+    "pre_mrna_sense_coding_intron": "NONE",
+    "pre_mrna_sense_lncrna_intron": "ENSG00000253880(lncRNA,intron,1nt_bulge,chr8:6217667-6217685(-))",
+    "all_grch38_prim_offtargets": "1nt_bulge@chr8:6217667-6217685(-):ENSG00000253880[lncRNA/intron/binds=Y]",
+    "specificity_grade": "PASS_GOOD_LNCRNA_INTRON_ONLY",
+    "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "offtarget_hits_detailed": [
+      {
+        "coord": "chr8:6217667-6217685(-)",
+        "chrom": "chr8",
+        "start": 6217667,
+        "end": 6217685,
+        "strand": "-",
+        "edit_type": "1nt_bulge",
+        "edit_cigar": "========I===========",
+        "ensembl_overlaps": [
+          {
+            "gene": "ENSG00000253880",
+            "gene_id": "ENSG00000253880",
+            "biotype": "lncRNA",
+            "gene_strand": "-",
+            "region": "INTRON",
+            "region_detail": "intron",
+            "aso_binds_pre_mrna": true
+          }
+        ]
+      }
+    ],
+    "atm_wt_hits": [
+      {
+        "coord": "chr11:108335566-108335585(+)",
+        "type": "1mm_sub",
+        "edit": "===================X"
+      }
+    ]
+  },
+  {
+    "aso_id": "ATM-3068446-ASO2",
+    "clinvar_id": "3068446",
+    "hgvs_c": "c.8152-260G>A",
+    "aso_seq_5to3": "GCATACTGCAAATACCTGAG",
+    "target_sense_5to3": "CTCAGGTATTTGCAGTATGC",
+    "target_grch38": "chr11:108335578-108335597",
+    "atm_wt_edit_le1_hits": "1mm_sub@chr11:108335578-108335597(+)",
+    "rna_0mm_genes": 0,
+    "rna_1mm_sub_genes": 0,
+    "rna_1nt_bulge_genes": 0,
+    "rna_2mm_sub_genes": 2,
+    "rna_2edit_gap_genes": 0,
+    "rna_2edit_gap_list": "NONE",
+    "rna_2edit_total_genes": 2,
+    "rna_2edit_list": "NOTCH2NLB;REL",
+    "grch38_prim_0mm": 0,
+    "grch38_prim_1mm_sub": 0,
+    "grch38_prim_1nt_bulge": 0,
+    "pre_mrna_sense_canon_coding_exon": "NONE",
+    "pre_mrna_sense_noncanon_coding_exon": "NONE",
+    "pre_mrna_sense_coding_intron": "NONE",
+    "pre_mrna_sense_lncrna_intron": "NONE",
+    "all_grch38_prim_offtargets": "NONE",
+    "specificity_grade": "PASS_EXCELLENT (0 off-target 0-mm/1-mm/1-bulge in hg38 primary & RefSeq RNA)",
+    "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "offtarget_hits_detailed": [],
+    "atm_wt_hits": [
+      {
+        "coord": "chr11:108335578-108335597(+)",
+        "type": "1mm_sub",
+        "edit": "=======X============"
+      }
+    ]
+  },
+  {
+    "aso_id": "ATM-3068446-ASO3",
+    "clinvar_id": "3068446",
+    "hgvs_c": "c.8152-260G>A",
+    "aso_seq_5to3": "CAACTTGCACTATTCAAGGA",
+    "target_sense_5to3": "TCCTTGAATAGTGCAAGTTG",
+    "target_grch38": "chr11:108335412-108335431",
+    "atm_wt_edit_le1_hits": "0mm_exact@chr11:108335412-108335431(+)",
+    "rna_0mm_genes": 0,
+    "rna_1mm_sub_genes": 0,
+    "rna_1nt_bulge_genes": 0,
+    "rna_2mm_sub_genes": 0,
+    "rna_2edit_gap_genes": 0,
+    "rna_2edit_gap_list": "NONE",
+    "rna_2edit_total_genes": 0,
+    "rna_2edit_list": "NONE",
+    "grch38_prim_0mm": 0,
+    "grch38_prim_1mm_sub": 0,
+    "grch38_prim_1nt_bulge": 0,
+    "pre_mrna_sense_canon_coding_exon": "NONE",
+    "pre_mrna_sense_noncanon_coding_exon": "NONE",
+    "pre_mrna_sense_coding_intron": "NONE",
+    "pre_mrna_sense_lncrna_intron": "NONE",
+    "all_grch38_prim_offtargets": "NONE",
+    "specificity_grade": "PASS_EXCELLENT (0 off-target 0-mm/1-mm/1-bulge in hg38 primary & RefSeq RNA)",
+    "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "offtarget_hits_detailed": [],
+    "atm_wt_hits": [
+      {
+        "coord": "chr11:108335412-108335431(+)",
+        "type": "0mm_exact",
+        "edit": "===================="
+      }
+    ]
+  },
+  {
+    "aso_id": "ATM-3624657-ASO1",
+    "clinvar_id": "3624657",
+    "hgvs_c": "c.2169G>A",
+    "aso_seq_5to3": "AAGGACACCTACCAAAAGAC",
+    "target_sense_5to3": "GTCTTTTGGTAGGTGTCCTT",
+    "target_grch38": "chr11:108256249-108256268",
+    "atm_wt_edit_le1_hits": "1mm_sub@chr11:108256249-108256268(+)",
+    "rna_0mm_genes": 0,
+    "rna_1mm_sub_genes": 0,
+    "rna_1nt_bulge_genes": 0,
+    "rna_2mm_sub_genes": 0,
+    "rna_2edit_gap_genes": 0,
+    "rna_2edit_gap_list": "NONE",
+    "rna_2edit_total_genes": 0,
+    "rna_2edit_list": "NONE",
+    "grch38_prim_0mm": 0,
+    "grch38_prim_1mm_sub": 0,
+    "grch38_prim_1nt_bulge": 0,
+    "pre_mrna_sense_canon_coding_exon": "NONE",
+    "pre_mrna_sense_noncanon_coding_exon": "NONE",
+    "pre_mrna_sense_coding_intron": "NONE",
+    "pre_mrna_sense_lncrna_intron": "NONE",
+    "all_grch38_prim_offtargets": "NONE",
+    "specificity_grade": "PASS_EXCELLENT (0 off-target 0-mm/1-mm/1-bulge in hg38 primary & RefSeq RNA)",
+    "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "offtarget_hits_detailed": [],
+    "atm_wt_hits": [
+      {
+        "coord": "chr11:108256249-108256268(+)",
+        "type": "1mm_sub",
+        "edit": "==========X========="
+      }
+    ]
+  },
+  {
+    "aso_id": "ATM-3131080-ASO1",
+    "clinvar_id": "3131080",
+    "hgvs_c": "c.8584+607A>G",
+    "aso_seq_5to3": "GGAGGGAGTTGTCTTTAGCT",
+    "target_sense_5to3": "AGCTAAAGACAACTCCCTCC",
+    "target_grch38": "chr11:108346514-108346533",
+    "atm_wt_edit_le1_hits": "1mm_sub@chr11:108346514-108346533(+)",
+    "rna_0mm_genes": 0,
+    "rna_1mm_sub_genes": 0,
+    "rna_1nt_bulge_genes": 0,
+    "rna_2mm_sub_genes": 3,
+    "rna_2edit_gap_genes": 0,
+    "rna_2edit_gap_list": "NONE",
+    "rna_2edit_total_genes": 3,
+    "rna_2edit_list": "SMPD4;SMPD4BP;TTC24",
+    "grch38_prim_0mm": 0,
+    "grch38_prim_1mm_sub": 1,
+    "grch38_prim_1nt_bulge": 1,
+    "pre_mrna_sense_canon_coding_exon": "NONE",
+    "pre_mrna_sense_noncanon_coding_exon": "NONE",
+    "pre_mrna_sense_coding_intron": "NONE",
+    "pre_mrna_sense_lncrna_intron": "LINC00378(lncRNA,intron,1mm_sub,chr13:60911754-60911773(+))",
+    "all_grch38_prim_offtargets": "1nt_bulge@chr6:45872945-45872963(+):INTERGENIC[intergenic/intergenic/binds=N]; 1mm_sub@chr13:60911754-60911773(+):LINC00378[lncRNA/intron/binds=Y]",
+    "specificity_grade": "PASS_GOOD_LNCRNA_INTRON_ONLY",
+    "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "offtarget_hits_detailed": [
+      {
+        "coord": "chr6:45872945-45872963(+)",
+        "chrom": "chr6",
+        "start": 45872945,
+        "end": 45872963,
+        "strand": "+",
+        "edit_type": "1nt_bulge",
+        "edit_cigar": "==========I=========",
+        "ensembl_overlaps": [
+          {
+            "gene": "INTERGENIC",
+            "gene_id": "",
+            "biotype": "intergenic",
+            "gene_strand": "",
+            "region": "INTERGENIC",
+            "region_detail": "intergenic",
+            "aso_binds_pre_mrna": false
+          }
+        ]
+      },
+      {
+        "coord": "chr13:60911754-60911773(+)",
+        "chrom": "chr13",
+        "start": 60911754,
+        "end": 60911773,
+        "strand": "+",
+        "edit_type": "1mm_sub",
+        "edit_cigar": "================X===",
+        "ensembl_overlaps": [
+          {
+            "gene": "LINC00378",
+            "gene_id": "ENSG00000225249",
+            "biotype": "lncRNA",
+            "gene_strand": "+",
+            "region": "INTRON",
+            "region_detail": "intron",
+            "aso_binds_pre_mrna": true
+          }
+        ]
+      }
+    ],
+    "atm_wt_hits": [
+      {
+        "coord": "chr11:108346514-108346533(+)",
+        "type": "1mm_sub",
+        "edit": "=X=================="
+      }
+    ]
+  },
+  {
+    "aso_id": "ATM-3131080-ASO2",
+    "clinvar_id": "3131080",
+    "hgvs_c": "c.8584+607A>G",
+    "aso_seq_5to3": "CTGGGAACTCTTTCAAAACA",
+    "target_sense_5to3": "TGTTTTGAAAGAGTTCCCAG",
+    "target_grch38": "chr11:108346573-108346592",
+    "atm_wt_edit_le1_hits": "0mm_exact@chr11:108346573-108346592(+)",
+    "rna_0mm_genes": 0,
+    "rna_1mm_sub_genes": 0,
+    "rna_1nt_bulge_genes": 0,
+    "rna_2mm_sub_genes": 0,
+    "rna_2edit_gap_genes": 1,
+    "rna_2edit_gap_list": "PTPN3",
+    "rna_2edit_total_genes": 1,
+    "rna_2edit_list": "PTPN3",
+    "grch38_prim_0mm": 0,
+    "grch38_prim_1mm_sub": 1,
+    "grch38_prim_1nt_bulge": 0,
+    "pre_mrna_sense_canon_coding_exon": "NONE",
+    "pre_mrna_sense_noncanon_coding_exon": "NONE",
+    "pre_mrna_sense_coding_intron": "USH2A(protein_coding,intron,1mm_sub,chr1:215982049-215982068(-))",
+    "pre_mrna_sense_lncrna_intron": "NONE",
+    "all_grch38_prim_offtargets": "1mm_sub@chr1:215982049-215982068(-):USH2A[protein_coding/intron/binds=Y]",
+    "specificity_grade": "CAUTION_1EDIT_CODING_INTRON",
+    "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "offtarget_hits_detailed": [
+      {
+        "coord": "chr1:215982049-215982068(-)",
+        "chrom": "chr1",
+        "start": 215982049,
+        "end": 215982068,
+        "strand": "-",
+        "edit_type": "1mm_sub",
+        "edit_cigar": "=========X==========",
+        "ensembl_overlaps": [
+          {
+            "gene": "USH2A",
+            "gene_id": "ENSG00000042781",
+            "biotype": "protein_coding",
+            "gene_strand": "-",
+            "region": "INTRON",
+            "region_detail": "intron",
+            "aso_binds_pre_mrna": true
+          }
+        ]
+      }
+    ],
+    "atm_wt_hits": [
+      {
+        "coord": "chr11:108346573-108346592(+)",
+        "type": "0mm_exact",
+        "edit": "===================="
+      }
+    ]
+  },
+  {
+    "aso_id": "ATM-INT4-SHARED",
+    "clinvar_id": "4854718+1730083",
+    "hgvs_c": "c.331+2857A>C / c.331+2800A>G",
+    "aso_seq_5to3": "CTTACATGACCAGCATTGAT",
+    "target_sense_5to3": "ATCAATGCTGGTCATGTAAG",
+    "target_grch38": "chr11:108232193-108232212",
+    "atm_wt_edit_le1_hits": "0mm_exact@chr11:108232193-108232212(+)",
+    "rna_0mm_genes": 0,
+    "rna_1mm_sub_genes": 0,
+    "rna_1nt_bulge_genes": 0,
+    "rna_2mm_sub_genes": 0,
+    "rna_2edit_gap_genes": 0,
+    "rna_2edit_gap_list": "NONE",
+    "rna_2edit_total_genes": 0,
+    "rna_2edit_list": "NONE",
+    "grch38_prim_0mm": 0,
+    "grch38_prim_1mm_sub": 1,
+    "grch38_prim_1nt_bulge": 0,
+    "pre_mrna_sense_canon_coding_exon": "NONE",
+    "pre_mrna_sense_noncanon_coding_exon": "NONE",
+    "pre_mrna_sense_coding_intron": "AGBL1(protein_coding,intron,1mm_sub,chr15:86451251-86451270(+))",
+    "pre_mrna_sense_lncrna_intron": "NONE",
+    "all_grch38_prim_offtargets": "1mm_sub@chr15:86451251-86451270(+):AGBL1[protein_coding/intron/binds=Y]",
+    "specificity_grade": "CAUTION_1EDIT_CODING_INTRON",
+    "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "offtarget_hits_detailed": [
+      {
+        "coord": "chr15:86451251-86451270(+)",
+        "chrom": "chr15",
+        "start": 86451251,
+        "end": 86451270,
+        "strand": "+",
+        "edit_type": "1mm_sub",
+        "edit_cigar": "====X===============",
+        "ensembl_overlaps": [
+          {
+            "gene": "AGBL1",
+            "gene_id": "ENSG00000273540",
+            "biotype": "protein_coding",
+            "gene_strand": "+",
+            "region": "INTRON",
+            "region_detail": "intron",
+            "aso_binds_pre_mrna": true
+          }
+        ]
+      }
+    ],
+    "atm_wt_hits": [
+      {
+        "coord": "chr11:108232193-108232212(+)",
+        "type": "0mm_exact",
+        "edit": "===================="
+      }
+    ]
+  },
+  {
+    "aso_id": "ATM-4854718-ASO1",
+    "clinvar_id": "4854718",
+    "hgvs_c": "c.331+2857A>C",
+    "aso_seq_5to3": "ACTGCAAGGCAAAACTACTG",
+    "target_sense_5to3": "CAGTAGTTTTGCCTTGCAGT",
+    "target_grch38": "chr11:108232083-108232102",
+    "atm_wt_edit_le1_hits": "0mm_exact@chr11:108232083-108232102(+)",
+    "rna_0mm_genes": 0,
+    "rna_1mm_sub_genes": 0,
+    "rna_1nt_bulge_genes": 0,
+    "rna_2mm_sub_genes": 1,
+    "rna_2edit_gap_genes": 0,
+    "rna_2edit_gap_list": "NONE",
+    "rna_2edit_total_genes": 1,
+    "rna_2edit_list": "DSC3",
+    "grch38_prim_0mm": 0,
+    "grch38_prim_1mm_sub": 1,
+    "grch38_prim_1nt_bulge": 0,
+    "pre_mrna_sense_canon_coding_exon": "NONE",
+    "pre_mrna_sense_noncanon_coding_exon": "NONE",
+    "pre_mrna_sense_coding_intron": "NONE",
+    "pre_mrna_sense_lncrna_intron": "NONE",
+    "all_grch38_prim_offtargets": "1mm_sub@chr1:228759021-228759040(+):INTERGENIC[intergenic/intergenic/binds=N]",
+    "specificity_grade": "PASS_VERY_GOOD (0 transcribed pre-mRNA hits; intergenic/antisense only)",
+    "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "offtarget_hits_detailed": [
+      {
+        "coord": "chr1:228759021-228759040(+)",
+        "chrom": "chr1",
+        "start": 228759021,
+        "end": 228759040,
+        "strand": "+",
+        "edit_type": "1mm_sub",
+        "edit_cigar": "============X=======",
+        "ensembl_overlaps": [
+          {
+            "gene": "INTERGENIC",
+            "gene_id": "",
+            "biotype": "intergenic",
+            "gene_strand": "",
+            "region": "INTERGENIC",
+            "region_detail": "intergenic",
+            "aso_binds_pre_mrna": false
+          }
+        ]
+      }
+    ],
+    "atm_wt_hits": [
+      {
+        "coord": "chr11:108232083-108232102(+)",
+        "type": "0mm_exact",
+        "edit": "===================="
+      }
+    ]
+  },
+  {
+    "aso_id": "ATM-920659-ASO1",
+    "clinvar_id": "920659",
+    "hgvs_c": "c.990A>T",
+    "aso_seq_5to3": "ACCTCTACTTCCTATATGAC",
+    "target_sense_5to3": "GTCATATAGGAAGTAGAGGT",
+    "target_grch38": "chr11:108247033-108247052",
+    "atm_wt_edit_le1_hits": "1mm_sub@chr11:108247033-108247052(+)",
+    "rna_0mm_genes": 0,
+    "rna_1mm_sub_genes": 0,
+    "rna_1nt_bulge_genes": 0,
+    "rna_2mm_sub_genes": 1,
+    "rna_2edit_gap_genes": 0,
+    "rna_2edit_gap_list": "NONE",
+    "rna_2edit_total_genes": 1,
+    "rna_2edit_list": "ZNF507",
+    "grch38_prim_0mm": 0,
+    "grch38_prim_1mm_sub": 0,
+    "grch38_prim_1nt_bulge": 0,
+    "pre_mrna_sense_canon_coding_exon": "NONE",
+    "pre_mrna_sense_noncanon_coding_exon": "NONE",
+    "pre_mrna_sense_coding_intron": "NONE",
+    "pre_mrna_sense_lncrna_intron": "NONE",
+    "all_grch38_prim_offtargets": "NONE",
+    "specificity_grade": "PASS_EXCELLENT (0 off-target 0-mm/1-mm/1-bulge in hg38 primary & RefSeq RNA)",
+    "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "offtarget_hits_detailed": [],
+    "atm_wt_hits": [
+      {
+        "coord": "chr11:108247033-108247052(+)",
+        "type": "1mm_sub",
+        "edit": "===================X"
+      }
+    ]
+  },
+  {
+    "aso_id": "ATM-920659-ASO2",
+    "clinvar_id": "920659",
+    "hgvs_c": "c.990A>T",
+    "aso_seq_5to3": "CCTGAAGAATACTTACCTCT",
+    "target_sense_5to3": "AGAGGTAAGTATTCTTCAGG",
+    "target_grch38": "chr11:108247047-108247066",
+    "atm_wt_edit_le1_hits": "1mm_sub@chr11:108247047-108247066(+)",
+    "rna_0mm_genes": 0,
+    "rna_1mm_sub_genes": 0,
+    "rna_1nt_bulge_genes": 0,
+    "rna_2mm_sub_genes": 0,
+    "rna_2edit_gap_genes": 0,
+    "rna_2edit_gap_list": "NONE",
+    "rna_2edit_total_genes": 0,
+    "rna_2edit_list": "NONE",
+    "grch38_prim_0mm": 0,
+    "grch38_prim_1mm_sub": 0,
+    "grch38_prim_1nt_bulge": 1,
+    "pre_mrna_sense_canon_coding_exon": "NONE",
+    "pre_mrna_sense_noncanon_coding_exon": "TESPA1(protein_coding,noncanon_coding_exon(ENST00000868658,4/19bp),1nt_bulge,chr12:54976882-54976900(-))",
+    "pre_mrna_sense_coding_intron": "NONE",
+    "pre_mrna_sense_lncrna_intron": "NONE",
+    "all_grch38_prim_offtargets": "1nt_bulge@chr12:54976882-54976900(-):TESPA1[protein_coding/noncanon_coding_exon(ENST00000868658,4/19bp)/binds=Y]",
+    "specificity_grade": "CAUTION_1EDIT_NONCANON_EXON_BOUNDARY",
+    "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "offtarget_hits_detailed": [
+      {
+        "coord": "chr12:54976882-54976900(-)",
+        "chrom": "chr12",
+        "start": 54976882,
+        "end": 54976900,
+        "strand": "-",
+        "edit_type": "1nt_bulge",
+        "edit_cigar": "======I=============",
+        "ensembl_overlaps": [
+          {
+            "gene": "TESPA1",
+            "gene_id": "ENSG00000135426",
+            "biotype": "protein_coding",
+            "gene_strand": "-",
+            "region": "NONCANON_CODING_EXON_BOUNDARY",
+            "region_detail": "noncanon_coding_exon(ENST00000868658,4/19bp)",
+            "aso_binds_pre_mrna": true
+          }
+        ]
+      }
+    ],
+    "atm_wt_hits": [
+      {
+        "coord": "chr11:108247047-108247066(+)",
+        "type": "1mm_sub",
+        "edit": "=====X=============="
+      }
+    ]
+  },
+  {
+    "aso_id": "ATM-3131075-ASO1",
+    "clinvar_id": "3131075",
+    "hgvs_c": "c.497-3809A>G",
+    "aso_seq_5to3": "CACCAAAAGTGAACCTTGGA",
+    "target_sense_5to3": "TCCAAGGTTCACTTTTGGTG",
+    "target_grch38": "chr11:108240120-108240139",
+    "atm_wt_edit_le1_hits": "0mm_exact@chr11:108240120-108240139(+)",
+    "rna_0mm_genes": 0,
+    "rna_1mm_sub_genes": 0,
+    "rna_1nt_bulge_genes": 0,
+    "rna_2mm_sub_genes": 1,
+    "rna_2edit_gap_genes": 0,
+    "rna_2edit_gap_list": "NONE",
+    "rna_2edit_total_genes": 1,
+    "rna_2edit_list": "NFATC2IP",
+    "grch38_prim_0mm": 0,
+    "grch38_prim_1mm_sub": 2,
+    "grch38_prim_1nt_bulge": 1,
+    "pre_mrna_sense_canon_coding_exon": "NONE",
+    "pre_mrna_sense_noncanon_coding_exon": "NONE",
+    "pre_mrna_sense_coding_intron": "NONE",
+    "pre_mrna_sense_lncrna_intron": "ENSG00000254394(lncRNA,intron,1nt_bulge,chr8:82425534-82425552(+)); ENSG00000262801(lncRNA,intron,1mm_sub,chr16:13389096-13389115(+))",
+    "all_grch38_prim_offtargets": "1nt_bulge@chr8:82425534-82425552(+):ENSG00000254394[lncRNA/intron/binds=Y]; 1mm_sub@chr16:13389096-13389115(+):ENSG00000262801[lncRNA/intron/binds=Y]; 1mm_sub@chr1:185633095-185633114(-):GS1-204I12.4[lncRNA/intron/binds=N]",
+    "specificity_grade": "PASS_GOOD_LNCRNA_INTRON_ONLY",
+    "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "offtarget_hits_detailed": [
+      {
+        "coord": "chr8:82425534-82425552(+)",
+        "chrom": "chr8",
+        "start": 82425534,
+        "end": 82425552,
+        "strand": "+",
+        "edit_type": "1nt_bulge",
+        "edit_cigar": "=I==================",
+        "ensembl_overlaps": [
+          {
+            "gene": "ENSG00000254394",
+            "gene_id": "ENSG00000254394",
+            "biotype": "lncRNA",
+            "gene_strand": "+",
+            "region": "INTRON",
+            "region_detail": "intron",
+            "aso_binds_pre_mrna": true
+          }
+        ]
+      },
+      {
+        "coord": "chr16:13389096-13389115(+)",
+        "chrom": "chr16",
+        "start": 13389096,
+        "end": 13389115,
+        "strand": "+",
+        "edit_type": "1mm_sub",
+        "edit_cigar": "====X===============",
+        "ensembl_overlaps": [
+          {
+            "gene": "ENSG00000262801",
+            "gene_id": "ENSG00000262801",
+            "biotype": "lncRNA",
+            "gene_strand": "+",
+            "region": "INTRON",
+            "region_detail": "intron",
+            "aso_binds_pre_mrna": true
+          }
+        ]
+      },
+      {
+        "coord": "chr1:185633095-185633114(-)",
+        "chrom": "chr1",
+        "start": 185633095,
+        "end": 185633114,
+        "strand": "-",
+        "edit_type": "1mm_sub",
+        "edit_cigar": "==============X=====",
+        "ensembl_overlaps": [
+          {
+            "gene": "GS1-204I12.4",
+            "gene_id": "ENSG00000261729",
+            "biotype": "lncRNA",
+            "gene_strand": "+",
+            "region": "INTRON",
+            "region_detail": "intron",
+            "aso_binds_pre_mrna": false
+          }
+        ]
+      }
+    ],
+    "atm_wt_hits": [
+      {
+        "coord": "chr11:108240120-108240139(+)",
+        "type": "0mm_exact",
+        "edit": "===================="
+      }
+    ]
+  },
+  {
+    "aso_id": "ATM-3131075-ASO2",
+    "clinvar_id": "3131075",
+    "hgvs_c": "c.497-3809A>G",
+    "aso_seq_5to3": "TGCTGTGTGTGTCCAGTGGA",
+    "target_sense_5to3": "TCCACTGGACACACACAGCA",
+    "target_grch38": "chr11:108240016-108240035",
+    "atm_wt_edit_le1_hits": "0mm_exact@chr11:108240016-108240035(+)",
+    "rna_0mm_genes": 0,
+    "rna_1mm_sub_genes": 0,
+    "rna_1nt_bulge_genes": 0,
+    "rna_2mm_sub_genes": 0,
+    "rna_2edit_gap_genes": 1,
+    "rna_2edit_gap_list": "NFASC",
+    "rna_2edit_total_genes": 1,
+    "rna_2edit_list": "NFASC",
+    "grch38_prim_0mm": 0,
+    "grch38_prim_1mm_sub": 2,
+    "grch38_prim_1nt_bulge": 4,
+    "pre_mrna_sense_canon_coding_exon": "NONE",
+    "pre_mrna_sense_noncanon_coding_exon": "NONE",
+    "pre_mrna_sense_coding_intron": "FASTKD2(protein_coding,retained_intron_tx(ENST00000487777,intronic_in_canonical,19/19bp),1nt_bulge,chr2:206789583-206789601(+)); CXXC5(protein_coding,intron,1nt_bulge,chr5:139670871-139670889(+))",
+    "pre_mrna_sense_lncrna_intron": "CALML3-AS1(lncRNA,intron,1mm_sub,chr10:5545383-5545402(-))",
+    "all_grch38_prim_offtargets": "1nt_bulge@chr2:160957275-160957293(+):ENSG00000299704[lncRNA/intron/binds=N]; 1nt_bulge@chr2:206789583-206789601(+):ENSG00000299634[lncRNA/intron/binds=N],FASTKD2[protein_coding/retained_intron_tx(ENST00000487777,intronic_in_canonical,19/19bp)/binds=Y]; 1nt_bulge@chr4:6444816-6444834(+):PPP2R2C[protein_coding/intron/binds=N]; 1nt_bulge@chr5:139670871-139670889(+):CXXC5[protein_coding/intron/binds=Y]; 1mm_sub@chr10:5545383-5545402(-):CALML3-AS1[lncRNA/intron/binds=Y]; 1mm_sub@chr13:38757504-38757523(-):FREM2[protein_coding/intron/binds=N]",
+    "specificity_grade": "CAUTION_1EDIT_CODING_INTRON",
+    "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "offtarget_hits_detailed": [
+      {
+        "coord": "chr2:160957275-160957293(+)",
+        "chrom": "chr2",
+        "start": 160957275,
+        "end": 160957293,
+        "strand": "+",
+        "edit_type": "1nt_bulge",
+        "edit_cigar": "===========I========",
+        "ensembl_overlaps": [
+          {
+            "gene": "ENSG00000299704",
+            "gene_id": "ENSG00000299704",
+            "biotype": "lncRNA",
+            "gene_strand": "-",
+            "region": "INTRON",
+            "region_detail": "intron",
+            "aso_binds_pre_mrna": false
+          }
+        ]
+      },
+      {
+        "coord": "chr2:206789583-206789601(+)",
+        "chrom": "chr2",
+        "start": 206789583,
+        "end": 206789601,
+        "strand": "+",
+        "edit_type": "1nt_bulge",
+        "edit_cigar": "=================I==",
+        "ensembl_overlaps": [
+          {
+            "gene": "ENSG00000299634",
+            "gene_id": "ENSG00000299634",
+            "biotype": "lncRNA",
+            "gene_strand": "-",
+            "region": "INTRON",
+            "region_detail": "intron",
+            "aso_binds_pre_mrna": false
+          },
+          {
+            "gene": "FASTKD2",
+            "gene_id": "ENSG00000118246",
+            "biotype": "protein_coding",
+            "gene_strand": "+",
+            "region": "RETAINED_INTRON_TX_EXON",
+            "region_detail": "retained_intron_tx(ENST00000487777,intronic_in_canonical,19/19bp)",
+            "aso_binds_pre_mrna": true
+          }
+        ]
+      },
+      {
+        "coord": "chr4:6444816-6444834(+)",
+        "chrom": "chr4",
+        "start": 6444816,
+        "end": 6444834,
+        "strand": "+",
+        "edit_type": "1nt_bulge",
+        "edit_cigar": "===============I====",
+        "ensembl_overlaps": [
+          {
+            "gene": "PPP2R2C",
+            "gene_id": "ENSG00000074211",
+            "biotype": "protein_coding",
+            "gene_strand": "-",
+            "region": "INTRON",
+            "region_detail": "intron",
+            "aso_binds_pre_mrna": false
+          }
+        ]
+      },
+      {
+        "coord": "chr5:139670871-139670889(+)",
+        "chrom": "chr5",
+        "start": 139670871,
+        "end": 139670889,
+        "strand": "+",
+        "edit_type": "1nt_bulge",
+        "edit_cigar": "=================I==",
+        "ensembl_overlaps": [
+          {
+            "gene": "CXXC5",
+            "gene_id": "ENSG00000171604",
+            "biotype": "protein_coding",
+            "gene_strand": "+",
+            "region": "INTRON",
+            "region_detail": "intron",
+            "aso_binds_pre_mrna": true
+          }
+        ]
+      },
+      {
+        "coord": "chr10:5545383-5545402(-)",
+        "chrom": "chr10",
+        "start": 5545383,
+        "end": 5545402,
+        "strand": "-",
+        "edit_type": "1mm_sub",
+        "edit_cigar": "X===================",
+        "ensembl_overlaps": [
+          {
+            "gene": "CALML3-AS1",
+            "gene_id": "ENSG00000205488",
+            "biotype": "lncRNA",
+            "gene_strand": "-",
+            "region": "INTRON",
+            "region_detail": "intron",
+            "aso_binds_pre_mrna": true
+          }
+        ]
+      },
+      {
+        "coord": "chr13:38757504-38757523(-)",
+        "chrom": "chr13",
+        "start": 38757504,
+        "end": 38757523,
+        "strand": "-",
+        "edit_type": "1mm_sub",
+        "edit_cigar": "X===================",
+        "ensembl_overlaps": [
+          {
+            "gene": "FREM2",
+            "gene_id": "ENSG00000150893",
+            "biotype": "protein_coding",
+            "gene_strand": "+",
+            "region": "INTRON",
+            "region_detail": "intron",
+            "aso_binds_pre_mrna": false
+          }
+        ]
+      }
+    ],
+    "atm_wt_hits": [
+      {
+        "coord": "chr11:108240016-108240035(+)",
+        "type": "0mm_exact",
+        "edit": "===================="
+      }
+    ]
+  },
+  {
+    "aso_id": "ATM-3131075-ASO3",
+    "clinvar_id": "3131075",
+    "hgvs_c": "c.497-3809A>G",
+    "aso_seq_5to3": "GATGTTGACAGTAGGGCATG",
+    "target_sense_5to3": "CATGCCCTACTGTCAACATC",
+    "target_grch38": "chr11:108240034-108240053",
+    "atm_wt_edit_le1_hits": "0mm_exact@chr11:108240034-108240053(+)",
+    "rna_0mm_genes": 0,
+    "rna_1mm_sub_genes": 0,
+    "rna_1nt_bulge_genes": 0,
+    "rna_2mm_sub_genes": 0,
+    "rna_2edit_gap_genes": 0,
+    "rna_2edit_gap_list": "NONE",
+    "rna_2edit_total_genes": 0,
+    "rna_2edit_list": "NONE",
+    "grch38_prim_0mm": 0,
+    "grch38_prim_1mm_sub": 1,
+    "grch38_prim_1nt_bulge": 2,
+    "pre_mrna_sense_canon_coding_exon": "NONE",
+    "pre_mrna_sense_noncanon_coding_exon": "NONE",
+    "pre_mrna_sense_coding_intron": "NONE",
+    "pre_mrna_sense_lncrna_intron": "ENSG00000306193(lncRNA,intron,1nt_bulge,chr7:42868836-42868854(+))",
+    "all_grch38_prim_offtargets": "1nt_bulge@chr7:42868836-42868854(+):ENSG00000306193[lncRNA/intron/binds=Y]; 1nt_bulge@chr10:30131913-30131933(+):INTERGENIC[intergenic/intergenic/binds=N]; 1mm_sub@chr11:71509934-71509953(-):NADSYN1[protein_coding/intron/binds=N]",
+    "specificity_grade": "PASS_GOOD_LNCRNA_INTRON_ONLY",
+    "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "offtarget_hits_detailed": [
+      {
+        "coord": "chr7:42868836-42868854(+)",
+        "chrom": "chr7",
+        "start": 42868836,
+        "end": 42868854,
+        "strand": "+",
+        "edit_type": "1nt_bulge",
+        "edit_cigar": "==============I=====",
+        "ensembl_overlaps": [
+          {
+            "gene": "ENSG00000306193",
+            "gene_id": "ENSG00000306193",
+            "biotype": "lncRNA",
+            "gene_strand": "+",
+            "region": "INTRON",
+            "region_detail": "intron",
+            "aso_binds_pre_mrna": true
+          }
+        ]
+      },
+      {
+        "coord": "chr10:30131913-30131933(+)",
+        "chrom": "chr10",
+        "start": 30131913,
+        "end": 30131933,
+        "strand": "+",
+        "edit_type": "1nt_bulge",
+        "edit_cigar": "================D====",
+        "ensembl_overlaps": [
+          {
+            "gene": "INTERGENIC",
+            "gene_id": "",
+            "biotype": "intergenic",
+            "gene_strand": "",
+            "region": "INTERGENIC",
+            "region_detail": "intergenic",
+            "aso_binds_pre_mrna": false
+          }
+        ]
+      },
+      {
+        "coord": "chr11:71509934-71509953(-)",
+        "chrom": "chr11",
+        "start": 71509934,
+        "end": 71509953,
+        "strand": "-",
+        "edit_type": "1mm_sub",
+        "edit_cigar": "===========X========",
+        "ensembl_overlaps": [
+          {
+            "gene": "NADSYN1",
+            "gene_id": "ENSG00000172890",
+            "biotype": "protein_coding",
+            "gene_strand": "+",
+            "region": "INTRON",
+            "region_detail": "intron",
+            "aso_binds_pre_mrna": false
+          }
+        ]
+      }
+    ],
+    "atm_wt_hits": [
+      {
+        "coord": "chr11:108240034-108240053(+)",
+        "type": "0mm_exact",
+        "edit": "===================="
+      }
+    ]
+  }
+]

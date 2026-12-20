@@ -1,0 +1,2167 @@
+[
+  {
+    "clinvar_id": "3068446",
+    "tier": "NOVEL_TIER_A_AT_PATIENT",
+    "rationale": "NIH UDN Ataxia-Telangiectasia patient; deep-intronic 160bp pseudoexon (Intron 55)",
+    "variant": "chr11:108335585:G>A",
+    "hgvs_c": "c.8152-260G>A",
+    "hgvs_p": "",
+    "rsid": "rs2086750148",
+    "clinvar_clnsig": "Uncertain_significance",
+    "gnomad_ac": 0,
+    "gnomad_af": 0.0,
+    "gnomad_hom": 0,
+    "avi_phred": 22.517,
+    "fi_MERGED_SPLICING": 0.6692,
+    "cerebellum": {
+      "mechanism": "PSEUDOEXON_ACTIVATION",
+      "max_junc_gain": 3.9206,
+      "canon_loss": -1.9446,
+      "rna_lfc": -0.0121,
+      "site_events": [
+        {
+          "type": "GAIN",
+          "track": "UBERON:0002037_donor",
+          "pos_1b": 108335582,
+          "dist_from_var": -3,
+          "ref_prob": 0.0036,
+          "alt_prob": 0.752,
+          "delta": 0.7483
+        },
+        {
+          "type": "GAIN",
+          "track": "UBERON:0002037_acceptor",
+          "pos_1b": 108335423,
+          "dist_from_var": -162,
+          "ref_prob": 0.0025,
+          "alt_prob": 0.7583,
+          "delta": 0.7559
+        }
+      ]
+    },
+    "venous_blood": {
+      "mechanism": "PSEUDOEXON_ACTIVATION",
+      "max_junc_gain": 2.3367,
+      "canon_loss": -1.157,
+      "rna_lfc": -0.0143
+    },
+    "pseudoexon_proof": {
+      "pe_start_1b": 108335423,
+      "pe_end_1b": 108335582,
+      "pe_length_bp": 160,
+      "inserted_after_cds_exon": 54,
+      "pe_3ss_dinuc_alt": "AG",
+      "pe_5ss_dinuc_alt": "GT",
+      "pe_3ss_23mer_ref": "TCTCTTATTTCCTTGAATAGTGC",
+      "pe_3ss_23mer_alt": "TCTCTTATTTCCTTGAATAGTGC",
+      "pe_5ss_9mer_ref": "CAG|GTGTTT",
+      "pe_5ss_9mer_alt": "CAG|GTATTT",
+      "pe_3ss_ri_ref": 7.95,
+      "pe_3ss_ri_alt": 7.95,
+      "pe_5ss_ri_ref": 5.4,
+      "pe_5ss_ri_alt": 6.13,
+      "frameshift": true,
+      "truncated_len_aa": 2772,
+      "mut_protein_len_aa": 2772,
+      "ptc_codon": 2773,
+      "ptc_stop_codon_seq": "TGA",
+      "ptc_cds_nt": 8316,
+      "dist_ptc_to_last_ejc_nt": 831,
+      "dist_ptc_end_to_last_ejc_nt": 828,
+      "triggers_canonical_nmd": true,
+      "pe_seq_alt": "TGCAAGTTGACGTCCTTTGCATCAGTATACCGGGTCTCGTACTGTGCCAAGTGCTATTTAATGTACCAAAAAGGGAGAGCATTCTTCCCTTACCATTTGCTGACGAGCTCTTTGGGTCCTACTGGGGAGTGGTGGAAAGACACAGTGCTGTTTTACTCAG"
+    },
+    "cryptic_nmd_proof": null,
+    "layer2_5ss_gain": {
+      "delta_ri_bits": 0.73,
+      "donor_exon_end_1b": 108335582,
+      "donor_dinuc_alt": "GT",
+      "ref_9mer": "CAG|GTGTTT",
+      "alt_9mer": "CAG|GTATTT",
+      "ref_ri": 5.4,
+      "alt_ri": 6.13
+    },
+    "layer2_3ss_gain": {
+      "delta_ri_bits": 0.19,
+      "acceptor_exon_start_1b": 108335593,
+      "acceptor_dinuc_alt": "AG",
+      "ref_23mer": "TTTTACTCAGGTGTTTGCAGTAT",
+      "alt_23mer": "TTTTACTCAGGTATTTGCAGTAT",
+      "ref_ri": 4.81,
+      "alt_ri": 5.0
+    },
+    "locus_repeatmasker_hits": [],
+    "candidate_asos": [
+      {
+        "aso_id": "ATM-3068446-ASO1",
+        "target_start_1b": 108335566,
+        "target_end_1b": 108335585,
+        "zones": "PE_5SS_DONOR+MUTATION_SITE",
+        "target_sense_5to3": "AGTGCTGTTTTACTCAGGTA",
+        "aso_seq_5to3": "TACCTGAGTAAAACAGCACT",
+        "length_nt": 20,
+        "gc_pct": 40.0,
+        "tm_dna_est_c": 42.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 3,
+        "ese_motifs_masked": 0,
+        "quality_score": 114.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 0,
+        "core_16mer_hits_in_atm_wt": 1
+      },
+      {
+        "aso_id": "ATM-3068446-ASO2",
+        "target_start_1b": 108335578,
+        "target_end_1b": 108335597,
+        "zones": "PE_5SS_DONOR+MUTATION_SITE",
+        "target_sense_5to3": "CTCAGGTATTTGCAGTATGC",
+        "aso_seq_5to3": "GCATACTGCAAATACCTGAG",
+        "length_nt": 20,
+        "gc_pct": 45.0,
+        "tm_dna_est_c": 44.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 4,
+        "ese_motifs_masked": 0,
+        "quality_score": 114.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 0,
+        "core_16mer_hits_in_atm_wt": 0
+      },
+      {
+        "aso_id": "ATM-3068446-ASO3",
+        "target_start_1b": 108335412,
+        "target_end_1b": 108335431,
+        "zones": "PE_3SS_ACCEPTOR",
+        "target_sense_5to3": "TCCTTGAATAGTGCAAGTTG",
+        "aso_seq_5to3": "CAACTTGCACTATTCAAGGA",
+        "length_nt": 20,
+        "gc_pct": 40.0,
+        "tm_dna_est_c": 42.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 4,
+        "ese_motifs_masked": 0,
+        "quality_score": 108.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 1,
+        "core_16mer_hits_in_atm_wt": 1
+      }
+    ],
+    "atlas_links": {
+      "variant_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr11:108335585:G%3EA&m=variant&lItems=avi,section:RNA_SEQ,section:SPLICE_JUNCTIONS,section:SPLICE_SITES&f=BIOSAMPLE_NAME:Whole_Blood",
+      "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr11:108335585:G%3EA&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ&scores=chr11:108335585:G%3EA:SPLICE_JUNCTIONS:junction_UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:108335109:108335844,chr11:108335585:G%3EA:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:0:0,chr11:108335585:G%3EA:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000166323.13:0:0&i=chr11:108222803-108369102"
+    },
+    "literature": {
+      "clinvar_citations": "",
+      "epmc_hits": ""
+    }
+  },
+  {
+    "clinvar_id": "3131080",
+    "tier": "NOVEL_TIER_A_DEEP_PE",
+    "rationale": "Deep-intronic 77bp pseudoexon (Intron 58, 98.0% canonical loss in cerebellum)",
+    "variant": "chr11:108346515:A>G",
+    "hgvs_c": "c.8584+607A>G",
+    "hgvs_p": "",
+    "rsid": "rs930736927",
+    "clinvar_clnsig": "Uncertain_significance",
+    "gnomad_ac": 0,
+    "gnomad_af": 0.0,
+    "gnomad_hom": 0,
+    "avi_phred": 23.867,
+    "fi_MERGED_SPLICING": 0.8266,
+    "cerebellum": {
+      "mechanism": "PSEUDOEXON_ACTIVATION",
+      "max_junc_gain": 4.8297,
+      "canon_loss": -7.7233,
+      "rna_lfc": -0.005,
+      "site_events": [
+        {
+          "type": "GAIN",
+          "track": "UBERON:0002037_donor",
+          "pos_1b": 108346592,
+          "dist_from_var": 77,
+          "ref_prob": 0.0015,
+          "alt_prob": 0.7953,
+          "delta": 0.7937
+        },
+        {
+          "type": "GAIN",
+          "track": "UBERON:0002037_acceptor",
+          "pos_1b": 108346516,
+          "dist_from_var": 1,
+          "ref_prob": 0.0,
+          "alt_prob": 0.8815,
+          "delta": 0.8815
+        }
+      ]
+    },
+    "venous_blood": {
+      "mechanism": "PSEUDOEXON_ACTIVATION",
+      "max_junc_gain": 2.9702,
+      "canon_loss": -3.7867,
+      "rna_lfc": -0.0044
+    },
+    "pseudoexon_proof": {
+      "pe_start_1b": 108346516,
+      "pe_end_1b": 108346592,
+      "pe_length_bp": 77,
+      "inserted_after_cds_exon": 57,
+      "pe_3ss_dinuc_alt": "AG",
+      "pe_5ss_dinuc_alt": "GT",
+      "pe_3ss_23mer_ref": "GTTGTTTTTTTTTTTTTTAACTA",
+      "pe_3ss_23mer_alt": "GTTGTTTTTTTTTTTTTTAGCTA",
+      "pe_5ss_9mer_ref": "CAG|GTAATT",
+      "pe_5ss_9mer_alt": "CAG|GTAATT",
+      "pe_3ss_ri_ref": 4.82,
+      "pe_3ss_ri_alt": 13.78,
+      "pe_5ss_ri_ref": 9.11,
+      "pe_5ss_ri_alt": 9.11,
+      "frameshift": true,
+      "truncated_len_aa": 2882,
+      "mut_protein_len_aa": 2882,
+      "ptc_codon": 2883,
+      "ptc_stop_codon_seq": "TGA",
+      "ptc_cds_nt": 8646,
+      "dist_ptc_to_last_ejc_nt": 418,
+      "dist_ptc_end_to_last_ejc_nt": 415,
+      "triggers_canonical_nmd": true,
+      "pe_seq_alt": "CTAAAGACAACTCCCTCCATCACTTACATACTATACCCCAGGAAGGCAGGGCATGTATGTTTTGAAAGAGTTCCCAG"
+    },
+    "cryptic_nmd_proof": null,
+    "layer2_5ss_gain": {
+      "delta_ri_bits": 8.96,
+      "donor_exon_end_1b": 108346514,
+      "donor_dinuc_alt": "GC",
+      "ref_9mer": "TTA|ACTAAA",
+      "alt_9mer": "TTA|GCTAAA",
+      "ref_ri": -18.86,
+      "alt_ri": -9.9
+    },
+    "layer2_3ss_gain": {
+      "delta_ri_bits": 8.96,
+      "acceptor_exon_start_1b": 108346516,
+      "acceptor_dinuc_alt": "AG",
+      "ref_23mer": "GTTGTTTTTTTTTTTTTTAACTA",
+      "alt_23mer": "GTTGTTTTTTTTTTTTTTAGCTA",
+      "ref_ri": 4.82,
+      "alt_ri": 13.78
+    },
+    "locus_repeatmasker_hits": [
+      {
+        "repName": "MIR3",
+        "repClass": "SINE",
+        "repFamily": "MIR",
+        "genoStart": 108346440,
+        "genoEnd": 108346492
+      }
+    ],
+    "candidate_asos": [
+      {
+        "aso_id": "ATM-3131080-ASO1",
+        "target_start_1b": 108346514,
+        "target_end_1b": 108346533,
+        "zones": "PE_3SS_ACCEPTOR+MUTATION_SITE",
+        "target_sense_5to3": "AGCTAAAGACAACTCCCTCC",
+        "aso_seq_5to3": "GGAGGGAGTTGTCTTTAGCT",
+        "length_nt": 20,
+        "gc_pct": 50.0,
+        "tm_dna_est_c": 46.7,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 4,
+        "ese_motifs_masked": 0,
+        "quality_score": 114.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 0,
+        "core_16mer_hits_in_atm_wt": 1
+      },
+      {
+        "aso_id": "ATM-3131080-ASO2",
+        "target_start_1b": 108346573,
+        "target_end_1b": 108346592,
+        "zones": "PE_5SS_DONOR",
+        "target_sense_5to3": "TGTTTTGAAAGAGTTCCCAG",
+        "aso_seq_5to3": "CTGGGAACTCTTTCAAAACA",
+        "length_nt": 20,
+        "gc_pct": 40.0,
+        "tm_dna_est_c": 42.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 3,
+        "ese_motifs_masked": 0,
+        "quality_score": 108.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 1,
+        "core_16mer_hits_in_atm_wt": 1
+      },
+      {
+        "aso_id": "ATM-3131080-ASO3",
+        "target_start_1b": 108346585,
+        "target_end_1b": 108346604,
+        "zones": "PE_5SS_DONOR",
+        "target_sense_5to3": "GTTCCCAGGTAATTGTGAAA",
+        "aso_seq_5to3": "TTTCACAATTACCTGGGAAC",
+        "length_nt": 20,
+        "gc_pct": 40.0,
+        "tm_dna_est_c": 42.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 4,
+        "ese_motifs_masked": 0,
+        "quality_score": 108.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 1,
+        "core_16mer_hits_in_atm_wt": 1
+      }
+    ],
+    "atlas_links": {
+      "variant_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr11:108346515:A%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:SPLICE_JUNCTIONS,section:SPLICE_SITES&f=BIOSAMPLE_NAME:Whole_Blood",
+      "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr11:108346515:A%3EG&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ&scores=chr11:108346515:A%3EG:SPLICE_JUNCTIONS:junction_UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:108345908:108347278,chr11:108346515:A%3EG:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:0:0,chr11:108346515:A%3EG:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000166323.13:0:0&i=chr11:108222803-108369102"
+    },
+    "literature": {
+      "clinvar_citations": "",
+      "epmc_hits": ""
+    }
+  },
+  {
+    "clinvar_id": "4854718",
+    "tier": "NOVEL_TIER_A_DEEP_PE",
+    "rationale": "Deep-intronic 106bp pseudoexon (Intron 4, shares 9.54-bit donor with RNA-confirmed c.331+2800A>G)",
+    "variant": "chr11:108232180:A>C",
+    "hgvs_c": "c.331+2857A>C",
+    "hgvs_p": "",
+    "rsid": "",
+    "clinvar_clnsig": "Uncertain_significance",
+    "gnomad_ac": 0,
+    "gnomad_af": 0.0,
+    "gnomad_hom": 0,
+    "avi_phred": 21.175,
+    "fi_MERGED_SPLICING": 0.5835,
+    "cerebellum": {
+      "mechanism": "PSEUDOEXON_ACTIVATION",
+      "max_junc_gain": 2.379,
+      "canon_loss": -3.4796,
+      "rna_lfc": 0.0023,
+      "site_events": [
+        {
+          "type": "GAIN",
+          "track": "UBERON:0002037_donor",
+          "pos_1b": 108232207,
+          "dist_from_var": 27,
+          "ref_prob": 0.1241,
+          "alt_prob": 0.7936,
+          "delta": 0.6695
+        },
+        {
+          "type": "GAIN",
+          "track": "UBERON:0002037_acceptor",
+          "pos_1b": 108232102,
+          "dist_from_var": -78,
+          "ref_prob": 0.0117,
+          "alt_prob": 0.245,
+          "delta": 0.2334
+        }
+      ]
+    },
+    "venous_blood": {
+      "mechanism": "PSEUDOEXON_ACTIVATION",
+      "max_junc_gain": 0.7173,
+      "canon_loss": -1.3216,
+      "rna_lfc": -0.0032
+    },
+    "pseudoexon_proof": {
+      "pe_start_1b": 108232102,
+      "pe_end_1b": 108232207,
+      "pe_length_bp": 106,
+      "inserted_after_cds_exon": 3,
+      "pe_3ss_dinuc_alt": "AG",
+      "pe_5ss_dinuc_alt": "GT",
+      "pe_3ss_23mer_ref": "ACAGTAGTTTTGCCTTGCAGTGA",
+      "pe_3ss_23mer_alt": "ACAGTAGTTTTGCCTTGCAGTGA",
+      "pe_5ss_9mer_ref": "CAT|GTAAGT",
+      "pe_5ss_9mer_alt": "CAT|GTAAGT",
+      "pe_3ss_ri_ref": 4.6,
+      "pe_3ss_ri_alt": 4.6,
+      "pe_5ss_ri_ref": 9.54,
+      "pe_5ss_ri_alt": 9.54,
+      "frameshift": true,
+      "truncated_len_aa": 125,
+      "mut_protein_len_aa": 125,
+      "ptc_codon": 126,
+      "ptc_stop_codon_seq": "TGA",
+      "ptc_cds_nt": 375,
+      "dist_ptc_to_last_ejc_nt": 8718,
+      "dist_ptc_end_to_last_ejc_nt": 8715,
+      "triggers_canonical_nmd": true,
+      "pe_seq_alt": "TGAACAAACCTTTTAATTGCAACATTAACAATGGAGATTACGTTTGAAAATGCATCAGCCTGTTGGTTTATAAGAAATCGTTGGTGAAATTATCAATGCTGGTCAT"
+    },
+    "cryptic_nmd_proof": null,
+    "layer2_5ss_gain": {
+      "delta_ri_bits": -1.58,
+      "donor_exon_end_1b": 108232180,
+      "donor_dinuc_alt": "GT",
+      "ref_9mer": "ATA|GTTGGT",
+      "alt_9mer": "ATC|GTTGGT",
+      "ref_ri": 1.38,
+      "alt_ri": -0.2
+    },
+    "layer2_3ss_gain": null,
+    "locus_repeatmasker_hits": [],
+    "candidate_asos": [
+      {
+        "aso_id": "ATM-4854718-ASO1",
+        "target_start_1b": 108232083,
+        "target_end_1b": 108232102,
+        "zones": "PE_3SS_ACCEPTOR",
+        "target_sense_5to3": "CAGTAGTTTTGCCTTGCAGT",
+        "aso_seq_5to3": "ACTGCAAGGCAAAACTACTG",
+        "length_nt": 20,
+        "gc_pct": 45.0,
+        "tm_dna_est_c": 44.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 4,
+        "ese_motifs_masked": 0,
+        "quality_score": 108.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 1,
+        "core_16mer_hits_in_atm_wt": 1
+      },
+      {
+        "aso_id": "ATM-4854718-ASO2",
+        "target_start_1b": 108232095,
+        "target_end_1b": 108232114,
+        "zones": "PE_3SS_ACCEPTOR",
+        "target_sense_5to3": "CTTGCAGTGAACAAACCTTT",
+        "aso_seq_5to3": "AAAGGTTTGTTCACTGCAAG",
+        "length_nt": 20,
+        "gc_pct": 40.0,
+        "tm_dna_est_c": 42.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 4,
+        "ese_motifs_masked": 0,
+        "quality_score": 108.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 1,
+        "core_16mer_hits_in_atm_wt": 1
+      },
+      {
+        "aso_id": "ATM-INT4-SHARED",
+        "target_start_1b": 108232193,
+        "target_end_1b": 108232212,
+        "zones": "PE_5SS_DONOR",
+        "target_sense_5to3": "ATCAATGCTGGTCATGTAAG",
+        "aso_seq_5to3": "CTTACATGACCAGCATTGAT",
+        "length_nt": 20,
+        "gc_pct": 40.0,
+        "tm_dna_est_c": 42.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 4,
+        "ese_motifs_masked": 0,
+        "quality_score": 108.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 1,
+        "core_16mer_hits_in_atm_wt": 1
+      }
+    ],
+    "atlas_links": {
+      "variant_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr11:108232180:A%3EC&m=variant&lItems=avi,section:RNA_SEQ,section:SPLICE_JUNCTIONS,section:SPLICE_SITES&f=BIOSAMPLE_NAME:Whole_Blood",
+      "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr11:108232180:A%3EC&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ&scores=chr11:108232180:A%3EC:SPLICE_JUNCTIONS:junction_UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:108229323:108235669,chr11:108232180:A%3EC:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:0:0,chr11:108232180:A%3EC:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000166323.13:0:0&i=chr11:108222803-108369102"
+    },
+    "literature": {
+      "clinvar_citations": "",
+      "epmc_hits": ""
+    }
+  },
+  {
+    "clinvar_id": "3131075",
+    "tier": "NOVEL_TIER_A_DEEP_PE",
+    "rationale": "Deep-intronic 160bp pseudoexon (Intron 5, 97.1% canonical loss in cerebellum; diverged L1MC2 locus)",
+    "variant": "chr11:108240144:A>G",
+    "hgvs_c": "c.497-3809A>G",
+    "hgvs_p": "",
+    "rsid": "rs2079484155",
+    "clinvar_clnsig": "Uncertain_significance",
+    "gnomad_ac": 0,
+    "gnomad_af": 0.0,
+    "gnomad_hom": 0,
+    "avi_phred": 24.978,
+    "fi_MERGED_SPLICING": 0.9046,
+    "cerebellum": {
+      "mechanism": "PSEUDOEXON_ACTIVATION",
+      "max_junc_gain": 4.4558,
+      "canon_loss": -3.8909,
+      "rna_lfc": -0.0051,
+      "site_events": [
+        {
+          "type": "GAIN",
+          "track": "UBERON:0002037_donor",
+          "pos_1b": 108240139,
+          "dist_from_var": -5,
+          "ref_prob": 0.0004,
+          "alt_prob": 0.892,
+          "delta": 0.8916
+        },
+        {
+          "type": "GAIN",
+          "track": "UBERON:0002037_acceptor",
+          "pos_1b": 108239980,
+          "dist_from_var": -164,
+          "ref_prob": 0.0017,
+          "alt_prob": 0.8765,
+          "delta": 0.8748
+        }
+      ]
+    },
+    "venous_blood": {
+      "mechanism": "PSEUDOEXON_ACTIVATION",
+      "max_junc_gain": 1.31,
+      "canon_loss": -0.6793,
+      "rna_lfc": 0.0007
+    },
+    "pseudoexon_proof": {
+      "pe_start_1b": 108239980,
+      "pe_end_1b": 108240139,
+      "pe_length_bp": 160,
+      "inserted_after_cds_exon": 4,
+      "pe_3ss_dinuc_alt": "AG",
+      "pe_5ss_dinuc_alt": "GT",
+      "pe_3ss_23mer_ref": "AATTGACTTTTATCTTTTAGAGG",
+      "pe_3ss_23mer_alt": "AATTGACTTTTATCTTTTAGAGG",
+      "pe_5ss_9mer_ref": "GTG|GTACAT",
+      "pe_5ss_9mer_alt": "GTG|GTACGT",
+      "pe_3ss_ri_ref": 7.55,
+      "pe_3ss_ri_alt": 7.55,
+      "pe_5ss_ri_ref": 3.55,
+      "pe_5ss_ri_alt": 6.89,
+      "frameshift": true,
+      "truncated_len_aa": 168,
+      "mut_protein_len_aa": 168,
+      "ptc_codon": 169,
+      "ptc_stop_codon_seq": "TAA",
+      "ptc_cds_nt": 504,
+      "dist_ptc_to_last_ejc_nt": 8643,
+      "dist_ptc_end_to_last_ejc_nt": 8640,
+      "triggers_canonical_nmd": true,
+      "pe_seq_alt": "AGGAATTTTAAATTTACAGCAAAACGGAGTGGAAAGTCCACTGGACACACACAGCATGCCCTACTGTCAACATCTTGCACCAGTGGTACATTTGTTACCATCAGTAAACCTATGCTGGGACACATCATTATTATCCAGAGTCCAAGGTTCACTTTTGGTG"
+    },
+    "cryptic_nmd_proof": null,
+    "layer2_5ss_gain": {
+      "delta_ri_bits": 8.96,
+      "donor_exon_end_1b": 108240143,
+      "donor_dinuc_alt": "GT",
+      "ref_9mer": "TAC|ATATGC",
+      "alt_9mer": "TAC|GTATGC",
+      "ref_ri": -7.14,
+      "alt_ri": 1.82
+    },
+    "layer2_3ss_gain": {
+      "delta_ri_bits": 0.0,
+      "acceptor_exon_start_1b": 108240166,
+      "acceptor_dinuc_alt": "AG",
+      "ref_23mer": "ATGCTATGGATTTTGACAAGTGT",
+      "alt_23mer": "ATGCTATGGATTTTGACAAGTGT",
+      "ref_ri": -3.98,
+      "alt_ri": -3.98
+    },
+    "locus_repeatmasker_hits": [
+      {
+        "repName": "L1MC2",
+        "repClass": "LINE",
+        "repFamily": "L1",
+        "genoStart": 108239960,
+        "genoEnd": 108240397
+      }
+    ],
+    "candidate_asos": [
+      {
+        "aso_id": "ATM-3131075-ASO1",
+        "target_start_1b": 108240120,
+        "target_end_1b": 108240139,
+        "zones": "PE_5SS_DONOR",
+        "target_sense_5to3": "TCCAAGGTTCACTTTTGGTG",
+        "aso_seq_5to3": "CACCAAAAGTGAACCTTGGA",
+        "length_nt": 20,
+        "gc_pct": 45.0,
+        "tm_dna_est_c": 44.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 4,
+        "ese_motifs_masked": 0,
+        "quality_score": 108.0,
+        "overlaps_repeatmasker": [
+          "L1MC2(LINE/L1)"
+        ],
+        "is_repeat_free": false,
+        "exact_20mer_hits_in_atm_wt": 1,
+        "core_16mer_hits_in_atm_wt": 1
+      },
+      {
+        "aso_id": "ATM-3131075-ASO2",
+        "target_start_1b": 108240016,
+        "target_end_1b": 108240035,
+        "zones": "PE_INTERNAL_ESE",
+        "target_sense_5to3": "TCCACTGGACACACACAGCA",
+        "aso_seq_5to3": "TGCTGTGTGTGTCCAGTGGA",
+        "length_nt": 20,
+        "gc_pct": 55.0,
+        "tm_dna_est_c": 48.7,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 4,
+        "ese_motifs_masked": 0,
+        "quality_score": 100.0,
+        "overlaps_repeatmasker": [
+          "L1MC2(LINE/L1)"
+        ],
+        "is_repeat_free": false,
+        "exact_20mer_hits_in_atm_wt": 1,
+        "core_16mer_hits_in_atm_wt": 1
+      },
+      {
+        "aso_id": "ATM-3131075-ASO3",
+        "target_start_1b": 108240034,
+        "target_end_1b": 108240053,
+        "zones": "PE_INTERNAL_ESE",
+        "target_sense_5to3": "CATGCCCTACTGTCAACATC",
+        "aso_seq_5to3": "GATGTTGACAGTAGGGCATG",
+        "length_nt": 20,
+        "gc_pct": 50.0,
+        "tm_dna_est_c": 46.7,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 4,
+        "ese_motifs_masked": 0,
+        "quality_score": 100.0,
+        "overlaps_repeatmasker": [
+          "L1MC2(LINE/L1)"
+        ],
+        "is_repeat_free": false,
+        "exact_20mer_hits_in_atm_wt": 1,
+        "core_16mer_hits_in_atm_wt": 1
+      }
+    ],
+    "atlas_links": {
+      "variant_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr11:108240144:A%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:SPLICE_JUNCTIONS,section:SPLICE_SITES&f=BIOSAMPLE_NAME:Whole_Blood",
+      "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr11:108240144:A%3EG&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ&scores=chr11:108240144:A%3EG:SPLICE_JUNCTIONS:junction_UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:108235834:108243952,chr11:108240144:A%3EG:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:0:0,chr11:108240144:A%3EG:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000166323.13:0:0&i=chr11:108222803-108369102"
+    },
+    "literature": {
+      "clinvar_citations": "",
+      "epmc_hits": ""
+    }
+  },
+  {
+    "clinvar_id": "3131071",
+    "tier": "NOVEL_TIER_B_CRYPTIC_3SS",
+    "rationale": "Near-exon cryptic 3' acceptor (+10nt frameshift extension of Exon 5; AT-rich (ATTT)n caveat)",
+    "variant": "chr11:108235659:T>G",
+    "hgvs_c": "c.332-11T>G",
+    "hgvs_p": "",
+    "rsid": "rs1565356404",
+    "clinvar_clnsig": "Uncertain_significance",
+    "gnomad_ac": 0,
+    "gnomad_af": 0.0,
+    "gnomad_hom": 0,
+    "avi_phred": 26.18,
+    "fi_MERGED_SPLICING": 0.9836,
+    "cerebellum": {
+      "mechanism": "CRYPTIC_SPLICE_GAIN",
+      "max_junc_gain": 4.2653,
+      "canon_loss": -5.2638,
+      "rna_lfc": -0.0041,
+      "site_events": [
+        {
+          "type": "GAIN",
+          "track": "UBERON:0002037_acceptor",
+          "pos_1b": 108235660,
+          "dist_from_var": 1,
+          "ref_prob": 0.0,
+          "alt_prob": 0.8881,
+          "delta": 0.8881
+        },
+        {
+          "type": "LOSS",
+          "track": "UBERON:0002037_acceptor",
+          "pos_1b": 108235670,
+          "dist_from_var": 11,
+          "ref_prob": 0.8736,
+          "alt_prob": 0.0024,
+          "delta": -0.8712
+        }
+      ]
+    },
+    "venous_blood": {
+      "mechanism": "CRYPTIC_SPLICE_GAIN",
+      "max_junc_gain": 0.9186,
+      "canon_loss": -1.0971,
+      "rna_lfc": -0.0136
+    },
+    "pseudoexon_proof": null,
+    "cryptic_nmd_proof": {
+      "event_type": "EXON_EXTENSION",
+      "affected_cds_exon": 4,
+      "affected_transcript_exon": 5,
+      "delta_nt": 10,
+      "frameshift": true,
+      "truncated_len_aa": 111,
+      "mut_protein_len_aa": 111,
+      "ptc_codon": 112,
+      "ptc_stop_codon_seq": "TGA",
+      "ptc_cds_nt": 333,
+      "dist_ptc_to_last_ejc_nt": 8664,
+      "dist_ptc_end_to_last_ejc_nt": 8661,
+      "triggers_canonical_nmd": true,
+      "cryptic_site_type": "3SS_ACCEPTOR",
+      "dinuc_alt": "AG",
+      "motif_ref": "GTTTTTCTTTATTTGTTTATTTT",
+      "motif_alt": "GTTTTTCTTTATTTGTTTAGTTT",
+      "ri_ref": 0.74,
+      "ri_alt": 9.7,
+      "delta_ri_bits": 8.96
+    },
+    "layer2_5ss_gain": {
+      "delta_ri_bits": 8.96,
+      "donor_exon_end_1b": 108235658,
+      "donor_dinuc_alt": "GT",
+      "ref_9mer": "TTA|TTTTGA",
+      "alt_9mer": "TTA|GTTTGA",
+      "ref_ri": -11.14,
+      "alt_ri": -2.18
+    },
+    "layer2_3ss_gain": {
+      "delta_ri_bits": 8.96,
+      "acceptor_exon_start_1b": 108235660,
+      "acceptor_dinuc_alt": "AG",
+      "ref_23mer": "GTTTTTCTTTATTTGTTTATTTT",
+      "alt_23mer": "GTTTTTCTTTATTTGTTTAGTTT",
+      "ref_ri": 0.74,
+      "alt_ri": 9.7
+    },
+    "locus_repeatmasker_hits": [
+      {
+        "repName": "(ATTT)n",
+        "repClass": "Simple_repeat",
+        "repFamily": "Simple_repeat",
+        "genoStart": 108235634,
+        "genoEnd": 108235661
+      }
+    ],
+    "candidate_asos": [
+      {
+        "aso_id": "ATM-3131071-ASO1",
+        "target_start_1b": 108235640,
+        "target_end_1b": 108235659,
+        "zones": "MUTATION_SITE",
+        "target_sense_5to3": "GTTTTTCTTTATTTGTTTAG",
+        "aso_seq_5to3": "CTAAACAAATAAAGAAAAAC",
+        "length_nt": 20,
+        "gc_pct": 20.0,
+        "tm_dna_est_c": 34.4,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 2,
+        "ese_motifs_masked": 0,
+        "quality_score": 61.0,
+        "overlaps_repeatmasker": [
+          "(ATTT)n(Simple_repeat/Simple_repeat)"
+        ],
+        "is_repeat_free": false,
+        "exact_20mer_hits_in_atm_wt": 0,
+        "core_16mer_hits_in_atm_wt": 1
+      }
+    ],
+    "atlas_links": {
+      "variant_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr11:108235659:T%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:SPLICE_JUNCTIONS,section:SPLICE_SITES&f=BIOSAMPLE_NAME:Whole_Blood",
+      "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr11:108235659:T%3EG&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ&scores=chr11:108235659:T%3EG:SPLICE_JUNCTIONS:junction_UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:108229323:108235669,chr11:108235659:T%3EG:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:0:0,chr11:108235659:T%3EG:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000166323.13:0:0&i=chr11:108222803-108369102"
+    },
+    "literature": {
+      "clinvar_citations": "",
+      "epmc_hits": ""
+    }
+  },
+  {
+    "clinvar_id": "2679756",
+    "tier": "NOVEL_TIER_B_CRYPTIC_5SS",
+    "rationale": "Mid-intronic cryptic 5' donor (+82nt frameshift extension of Exon 33; Tigger3a caveat)",
+    "variant": "chr11:108297468:T>A",
+    "hgvs_c": "c.5005+86T>A",
+    "hgvs_p": "",
+    "rsid": "rs2546956269",
+    "clinvar_clnsig": "Uncertain_significance",
+    "gnomad_ac": 0,
+    "gnomad_af": 0.0,
+    "gnomad_hom": 0,
+    "avi_phred": 20.667,
+    "fi_MERGED_SPLICING": 0.7105,
+    "cerebellum": {
+      "mechanism": "CRYPTIC_SPLICE_GAIN",
+      "max_junc_gain": 2.9087,
+      "canon_loss": -3.2326,
+      "rna_lfc": -0.0101,
+      "site_events": [
+        {
+          "type": "GAIN",
+          "track": "UBERON:0002037_donor",
+          "pos_1b": 108297464,
+          "dist_from_var": -4,
+          "ref_prob": 0.0027,
+          "alt_prob": 0.7814,
+          "delta": 0.7788
+        },
+        {
+          "type": "LOSS",
+          "track": "UBERON:0002037_donor",
+          "pos_1b": 108297382,
+          "dist_from_var": -86,
+          "ref_prob": 0.858,
+          "alt_prob": 0.5374,
+          "delta": -0.3206
+        }
+      ]
+    },
+    "venous_blood": {
+      "mechanism": "CRYPTIC_SPLICE_GAIN",
+      "max_junc_gain": 1.3645,
+      "canon_loss": -1.7557,
+      "rna_lfc": -0.0038
+    },
+    "pseudoexon_proof": null,
+    "cryptic_nmd_proof": {
+      "event_type": "EXON_EXTENSION",
+      "affected_cds_exon": 32,
+      "affected_transcript_exon": 33,
+      "delta_nt": 82,
+      "frameshift": true,
+      "truncated_len_aa": 1676,
+      "mut_protein_len_aa": 1676,
+      "ptc_codon": 1677,
+      "ptc_stop_codon_seq": "TGA",
+      "ptc_cds_nt": 5028,
+      "dist_ptc_to_last_ejc_nt": 4041,
+      "dist_ptc_end_to_last_ejc_nt": 4038,
+      "triggers_canonical_nmd": true,
+      "cryptic_site_type": "5SS_DONOR",
+      "dinuc_alt": "GT",
+      "motif_ref": "ACT|GTATGT",
+      "motif_alt": "ACT|GTAAGT",
+      "ri_ref": 4.03,
+      "ri_alt": 7.01,
+      "delta_ri_bits": 2.98
+    },
+    "layer2_5ss_gain": {
+      "delta_ri_bits": 2.98,
+      "donor_exon_end_1b": 108297464,
+      "donor_dinuc_alt": "GT",
+      "ref_9mer": "ACT|GTATGT",
+      "alt_9mer": "ACT|GTAAGT",
+      "ref_ri": 4.03,
+      "alt_ri": 7.01
+    },
+    "layer2_3ss_gain": {
+      "delta_ri_bits": 8.96,
+      "acceptor_exon_start_1b": 108297470,
+      "acceptor_dinuc_alt": "AG",
+      "ref_23mer": "TACTGTATTTTTACTGTATGTTT",
+      "alt_23mer": "TACTGTATTTTTACTGTAAGTTT",
+      "ref_ri": -6.48,
+      "alt_ri": 2.48
+    },
+    "locus_repeatmasker_hits": [
+      {
+        "repName": "Tigger3a",
+        "repClass": "DNA",
+        "repFamily": "TcMar-Tigger",
+        "genoStart": 108297391,
+        "genoEnd": 108297649
+      }
+    ],
+    "candidate_asos": [
+      {
+        "aso_id": "ATM-2679756-ASO1",
+        "target_start_1b": 108297462,
+        "target_end_1b": 108297481,
+        "zones": "MUTATION_SITE",
+        "target_sense_5to3": "ACTGTAAGTTTTCTGTTGCC",
+        "aso_seq_5to3": "GGCAACAGAAAACTTACAGT",
+        "length_nt": 20,
+        "gc_pct": 40.0,
+        "tm_dna_est_c": 42.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 3,
+        "ese_motifs_masked": 0,
+        "quality_score": 106.0,
+        "overlaps_repeatmasker": [
+          "Tigger3a(DNA/TcMar-Tigger)"
+        ],
+        "is_repeat_free": false,
+        "exact_20mer_hits_in_atm_wt": 0,
+        "core_16mer_hits_in_atm_wt": 0
+      },
+      {
+        "aso_id": "ATM-2679756-ASO2",
+        "target_start_1b": 108297450,
+        "target_end_1b": 108297469,
+        "zones": "MUTATION_SITE",
+        "target_sense_5to3": "TACTGTATTTTTACTGTAAG",
+        "aso_seq_5to3": "CTTACAGTAAAAATACAGTA",
+        "length_nt": 20,
+        "gc_pct": 25.0,
+        "tm_dna_est_c": 36.4,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 4,
+        "ese_motifs_masked": 0,
+        "quality_score": 68.5,
+        "overlaps_repeatmasker": [
+          "Tigger3a(DNA/TcMar-Tigger)"
+        ],
+        "is_repeat_free": false,
+        "exact_20mer_hits_in_atm_wt": 0,
+        "core_16mer_hits_in_atm_wt": 1
+      }
+    ],
+    "atlas_links": {
+      "variant_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr11:108297468:T%3EA&m=variant&lItems=avi,section:RNA_SEQ,section:SPLICE_JUNCTIONS,section:SPLICE_SITES&f=BIOSAMPLE_NAME:Whole_Blood",
+      "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr11:108297468:T%3EA&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ&scores=chr11:108297468:T%3EA:SPLICE_JUNCTIONS:junction_UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:108297382:108299713,chr11:108297468:T%3EA:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:0:0,chr11:108297468:T%3EA:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000166323.13:0:0&i=chr11:108222803-108369102"
+    },
+    "literature": {
+      "clinvar_citations": "",
+      "epmc_hits": ""
+    }
+  },
+  {
+    "clinvar_id": "3624657",
+    "tier": "VALIDATED_CLINVAR_LAG",
+    "rationale": "Ataxia-Telangiectasia patient synonymous Exon 14 (p.Val723=) cryptic 3' acceptor (-46nt frameshift); confirmed abnormal in Lee et al. Cell 2025 (PMID 40580951, FC_m_ola=-2.0528, tanh=-0.5157, unlinked in ClinVar)",
+    "variant": "chr11:108256259:G>A",
+    "hgvs_c": "c.2169G>A",
+    "hgvs_p": "p.Val723=",
+    "rsid": "",
+    "clinvar_clnsig": "Uncertain_significance",
+    "gnomad_ac": 0,
+    "gnomad_af": 0.0,
+    "gnomad_hom": 0,
+    "avi_phred": 25.024,
+    "fi_MERGED_SPLICING": 0.795,
+    "cerebellum": {
+      "mechanism": "CRYPTIC_SPLICE_GAIN",
+      "max_junc_gain": 4.5336,
+      "canon_loss": -5.1809,
+      "rna_lfc": -0.0074,
+      "site_events": [
+        {
+          "type": "GAIN",
+          "track": "UBERON:0002037_acceptor",
+          "pos_1b": 108256261,
+          "dist_from_var": 2,
+          "ref_prob": 0.0001,
+          "alt_prob": 0.9126,
+          "delta": 0.9126
+        },
+        {
+          "type": "LOSS",
+          "track": "UBERON:0002037_acceptor",
+          "pos_1b": 108256215,
+          "dist_from_var": -44,
+          "ref_prob": 0.9503,
+          "alt_prob": 0.2407,
+          "delta": -0.7096
+        }
+      ]
+    },
+    "venous_blood": {
+      "mechanism": "CRYPTIC_SPLICE_GAIN",
+      "max_junc_gain": 1.3536,
+      "canon_loss": -1.9911,
+      "rna_lfc": -0.0051
+    },
+    "pseudoexon_proof": null,
+    "cryptic_nmd_proof": {
+      "event_type": "EXON_TRUNCATION",
+      "affected_cds_exon": 13,
+      "affected_transcript_exon": 14,
+      "delta_nt": -46,
+      "frameshift": true,
+      "truncated_len_aa": 718,
+      "mut_protein_len_aa": 718,
+      "ptc_codon": 719,
+      "ptc_stop_codon_seq": "TAA",
+      "ptc_cds_nt": 2154,
+      "dist_ptc_to_last_ejc_nt": 6787,
+      "dist_ptc_end_to_last_ejc_nt": 6784,
+      "triggers_canonical_nmd": true,
+      "cryptic_site_type": "3SS_ACCEPTOR",
+      "dinuc_alt": "AG",
+      "motif_ref": "GTGTTCACGTCTTTTGGTGGGTG",
+      "motif_alt": "GTGTTCACGTCTTTTGGTAGGTG",
+      "ri_ref": -1.98,
+      "ri_alt": 6.98,
+      "delta_ri_bits": 8.96
+    },
+    "layer2_5ss_gain": {
+      "delta_ri_bits": 2.32,
+      "donor_exon_end_1b": 108256260,
+      "donor_dinuc_alt": "GT",
+      "ref_9mer": "TGG|GTGTCC",
+      "alt_9mer": "TAG|GTGTCC",
+      "ref_ri": -0.51,
+      "alt_ri": 1.81
+    },
+    "layer2_3ss_gain": {
+      "delta_ri_bits": 8.96,
+      "acceptor_exon_start_1b": 108256261,
+      "acceptor_dinuc_alt": "AG",
+      "ref_23mer": "GTGTTCACGTCTTTTGGTGGGTG",
+      "alt_23mer": "GTGTTCACGTCTTTTGGTAGGTG",
+      "ref_ri": -1.98,
+      "alt_ri": 6.98
+    },
+    "locus_repeatmasker_hits": [],
+    "candidate_asos": [
+      {
+        "aso_id": "ATM-3624657-ASO1",
+        "target_start_1b": 108256249,
+        "target_end_1b": 108256268,
+        "zones": "MUTATION_SITE",
+        "target_sense_5to3": "GTCTTTTGGTAGGTGTCCTT",
+        "aso_seq_5to3": "AAGGACACCTACCAAAAGAC",
+        "length_nt": 20,
+        "gc_pct": 45.0,
+        "tm_dna_est_c": 44.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 3,
+        "ese_motifs_masked": 0,
+        "quality_score": 106.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 0,
+        "core_16mer_hits_in_atm_wt": 0
+      }
+    ],
+    "atlas_links": {
+      "variant_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr11:108256259:G%3EA&m=variant&lItems=avi,section:RNA_SEQ,section:SPLICE_JUNCTIONS,section:SPLICE_SITES&f=BIOSAMPLE_NAME:Whole_Blood",
+      "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr11:108256259:G%3EA&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ&scores=chr11:108256259:G%3EA:SPLICE_JUNCTIONS:junction_UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:108254039:108257480,chr11:108256259:G%3EA:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:0:0,chr11:108256259:G%3EA:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000166323.13:0:0&i=chr11:108222803-108369102"
+    },
+    "literature": {
+      "clinvar_citations": "",
+      "epmc_hits": ""
+    }
+  },
+  {
+    "clinvar_id": "920659",
+    "tier": "VALIDATED_CLINVAR_LAG",
+    "rationale": "Synonymous Exon 8 (p.Gly330=) cryptic 5' donor (-77nt frameshift); confirmed abnormal in Lee et al. Cell 2025 (PMID 40580951, FC_m_ola=-4.6111, tanh=-0.9517)",
+    "variant": "chr11:108247052:A>T",
+    "hgvs_c": "c.990A>T",
+    "hgvs_p": "p.Gly330=",
+    "rsid": "rs1555068447",
+    "clinvar_clnsig": "Uncertain_significance",
+    "gnomad_ac": 0,
+    "gnomad_af": 0.0,
+    "gnomad_hom": 0,
+    "avi_phred": 25.329,
+    "fi_MERGED_SPLICING": 0.8734,
+    "cerebellum": {
+      "mechanism": "CRYPTIC_SPLICE_GAIN",
+      "max_junc_gain": 4.9114,
+      "canon_loss": -4.6978,
+      "rna_lfc": -0.0124,
+      "site_events": [
+        {
+          "type": "GAIN",
+          "track": "UBERON:0002037_donor",
+          "pos_1b": 108247050,
+          "dist_from_var": -2,
+          "ref_prob": 0.0,
+          "alt_prob": 0.9199,
+          "delta": 0.9198
+        },
+        {
+          "type": "LOSS",
+          "track": "UBERON:0002037_donor",
+          "pos_1b": 108247127,
+          "dist_from_var": 75,
+          "ref_prob": 0.9091,
+          "alt_prob": 0.0015,
+          "delta": -0.9076
+        }
+      ]
+    },
+    "venous_blood": {
+      "mechanism": "CRYPTIC_SPLICE_GAIN",
+      "max_junc_gain": 1.4351,
+      "canon_loss": -1.4788,
+      "rna_lfc": 0.0053
+    },
+    "pseudoexon_proof": null,
+    "cryptic_nmd_proof": {
+      "event_type": "EXON_TRUNCATION",
+      "affected_cds_exon": 7,
+      "affected_transcript_exon": 8,
+      "delta_nt": -77,
+      "frameshift": true,
+      "truncated_len_aa": 331,
+      "mut_protein_len_aa": 331,
+      "ptc_codon": 332,
+      "ptc_stop_codon_seq": "TAA",
+      "ptc_cds_nt": 993,
+      "dist_ptc_to_last_ejc_nt": 7917,
+      "dist_ptc_end_to_last_ejc_nt": 7914,
+      "triggers_canonical_nmd": true,
+      "cryptic_site_type": "5SS_DONOR",
+      "dinuc_alt": "GT",
+      "motif_ref": "GAG|GAAAGT",
+      "motif_alt": "GAG|GTAAGT",
+      "ri_ref": 2.91,
+      "ri_alt": 11.86,
+      "delta_ri_bits": 8.95
+    },
+    "layer2_5ss_gain": {
+      "delta_ri_bits": 8.95,
+      "donor_exon_end_1b": 108247050,
+      "donor_dinuc_alt": "GT",
+      "ref_9mer": "GAG|GAAAGT",
+      "alt_9mer": "GAG|GTAAGT",
+      "ref_ri": 2.91,
+      "alt_ri": 11.86
+    },
+    "layer2_3ss_gain": {
+      "delta_ri_bits": 2.2,
+      "acceptor_exon_start_1b": 108247066,
+      "acceptor_dinuc_alt": "AG",
+      "ref_23mer": "TAGAGGAAAGTATTCTTCAGGAT",
+      "alt_23mer": "TAGAGGTAAGTATTCTTCAGGAT",
+      "ref_ri": -1.41,
+      "alt_ri": 0.79
+    },
+    "locus_repeatmasker_hits": [],
+    "candidate_asos": [
+      {
+        "aso_id": "ATM-920659-ASO1",
+        "target_start_1b": 108247033,
+        "target_end_1b": 108247052,
+        "zones": "MUTATION_SITE",
+        "target_sense_5to3": "GTCATATAGGAAGTAGAGGT",
+        "aso_seq_5to3": "ACCTCTACTTCCTATATGAC",
+        "length_nt": 20,
+        "gc_pct": 40.0,
+        "tm_dna_est_c": 42.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 4,
+        "ese_motifs_masked": 0,
+        "quality_score": 106.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 0,
+        "core_16mer_hits_in_atm_wt": 1
+      },
+      {
+        "aso_id": "ATM-920659-ASO2",
+        "target_start_1b": 108247047,
+        "target_end_1b": 108247066,
+        "zones": "MUTATION_SITE",
+        "target_sense_5to3": "AGAGGTAAGTATTCTTCAGG",
+        "aso_seq_5to3": "CCTGAAGAATACTTACCTCT",
+        "length_nt": 20,
+        "gc_pct": 40.0,
+        "tm_dna_est_c": 42.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 3,
+        "ese_motifs_masked": 0,
+        "quality_score": 106.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 0,
+        "core_16mer_hits_in_atm_wt": 0
+      }
+    ],
+    "atlas_links": {
+      "variant_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr11:108247052:A%3ET&m=variant&lItems=avi,section:RNA_SEQ,section:SPLICE_JUNCTIONS,section:SPLICE_SITES&f=BIOSAMPLE_NAME:Whole_Blood",
+      "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr11:108247052:A%3ET&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ&scores=chr11:108247052:A%3ET:SPLICE_JUNCTIONS:junction_UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:108245026:108248932,chr11:108247052:A%3ET:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:0:0,chr11:108247052:A%3ET:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000166323.13:0:0&i=chr11:108222803-108369102"
+    },
+    "literature": {
+      "clinvar_citations": "40580951",
+      "epmc_hits": ""
+    }
+  },
+  {
+    "clinvar_id": "1302920",
+    "tier": "VALIDATED_CLINVAR_LAG",
+    "rationale": "Cryptic 3' acceptor (+14nt frameshift Exon 46); confirmed by minigene & Sanger in Kim et al. Nature 2023 (PMID 37438524), still VUS in ClinVar",
+    "variant": "chr11:108325295:T>G",
+    "hgvs_c": "c.6573-15T>G",
+    "hgvs_p": "",
+    "rsid": "rs2136305758",
+    "clinvar_clnsig": "Uncertain_significance",
+    "gnomad_ac": 0,
+    "gnomad_af": 0.0,
+    "gnomad_hom": 0,
+    "avi_phred": 28.518,
+    "fi_MERGED_SPLICING": 1.0745,
+    "cerebellum": {
+      "mechanism": "CRYPTIC_SPLICE_GAIN",
+      "max_junc_gain": 7.8375,
+      "canon_loss": -7.2116,
+      "rna_lfc": 0.0024,
+      "site_events": [
+        {
+          "type": "GAIN",
+          "track": "UBERON:0002037_acceptor",
+          "pos_1b": 108325296,
+          "dist_from_var": 1,
+          "ref_prob": 0.0002,
+          "alt_prob": 0.9532,
+          "delta": 0.9529
+        },
+        {
+          "type": "LOSS",
+          "track": "UBERON:0002037_acceptor",
+          "pos_1b": 108325310,
+          "dist_from_var": 15,
+          "ref_prob": 0.9332,
+          "alt_prob": 0.001,
+          "delta": -0.9322
+        }
+      ]
+    },
+    "venous_blood": {
+      "mechanism": "CRYPTIC_SPLICE_GAIN",
+      "max_junc_gain": 2.9138,
+      "canon_loss": -2.9825,
+      "rna_lfc": 0.0022
+    },
+    "pseudoexon_proof": null,
+    "cryptic_nmd_proof": {
+      "event_type": "EXON_EXTENSION",
+      "affected_cds_exon": 45,
+      "affected_transcript_exon": 46,
+      "delta_nt": 14,
+      "frameshift": true,
+      "truncated_len_aa": 2238,
+      "mut_protein_len_aa": 2238,
+      "ptc_codon": 2239,
+      "ptc_stop_codon_seq": "TGA",
+      "ptc_cds_nt": 6714,
+      "dist_ptc_to_last_ejc_nt": 2287,
+      "dist_ptc_end_to_last_ejc_nt": 2284,
+      "triggers_canonical_nmd": true,
+      "cryptic_site_type": "3SS_ACCEPTOR",
+      "dinuc_alt": "AG",
+      "motif_ref": "CTTGCTTACATGAACTCTATGTC",
+      "motif_alt": "CTTGCTTACATGAACTCTAGGTC",
+      "ri_ref": -5.51,
+      "ri_alt": 3.44,
+      "delta_ri_bits": 8.95
+    },
+    "layer2_5ss_gain": {
+      "delta_ri_bits": 3.33,
+      "donor_exon_end_1b": 108325295,
+      "donor_dinuc_alt": "GT",
+      "ref_9mer": "TAT|GTCGTG",
+      "alt_9mer": "TAG|GTCGTG",
+      "ref_ri": -4.04,
+      "alt_ri": -0.71
+    },
+    "layer2_3ss_gain": {
+      "delta_ri_bits": 8.95,
+      "acceptor_exon_start_1b": 108325296,
+      "acceptor_dinuc_alt": "AG",
+      "ref_23mer": "CTTGCTTACATGAACTCTATGTC",
+      "alt_23mer": "CTTGCTTACATGAACTCTAGGTC",
+      "ref_ri": -5.51,
+      "alt_ri": 3.44
+    },
+    "locus_repeatmasker_hits": [
+      {
+        "repName": "(T)n",
+        "repClass": "Simple_repeat",
+        "repFamily": "Simple_repeat",
+        "genoStart": 108325250,
+        "genoEnd": 108325268
+      },
+      {
+        "repName": "MamRTE1",
+        "repClass": "LINE",
+        "repFamily": "RTE-BovB",
+        "genoStart": 108325279,
+        "genoEnd": 108325313
+      }
+    ],
+    "candidate_asos": [
+      {
+        "aso_id": "ATM-1302920-ASO1",
+        "target_start_1b": 108325276,
+        "target_end_1b": 108325295,
+        "zones": "MUTATION_SITE",
+        "target_sense_5to3": "CTTGCTTACATGAACTCTAG",
+        "aso_seq_5to3": "CTAGAGTTCATGTAAGCAAG",
+        "length_nt": 20,
+        "gc_pct": 40.0,
+        "tm_dna_est_c": 42.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 4,
+        "ese_motifs_masked": 0,
+        "quality_score": 106.0,
+        "overlaps_repeatmasker": [
+          "MamRTE1(LINE/RTE-BovB)"
+        ],
+        "is_repeat_free": false,
+        "exact_20mer_hits_in_atm_wt": 0,
+        "core_16mer_hits_in_atm_wt": 1
+      }
+    ],
+    "atlas_links": {
+      "variant_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr11:108325295:T%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:SPLICE_JUNCTIONS,section:SPLICE_SITES&f=BIOSAMPLE_NAME:Whole_Blood",
+      "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr11:108325295:T%3EG&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ&scores=chr11:108325295:T%3EG:SPLICE_JUNCTIONS:junction_UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:108321420:108325309,chr11:108325295:T%3EG:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:0:0,chr11:108325295:T%3EG:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000166323.13:0:0&i=chr11:108222803-108369102"
+    },
+    "literature": {
+      "clinvar_citations": "",
+      "epmc_hits": "37438524(2023): A framework for individualized splice-switching oligonucleot"
+    }
+  },
+  {
+    "clinvar_id": "1730083",
+    "tier": "VALIDATED_CLINVAR_LAG",
+    "rationale": "Deep-intronic 84bp pseudoexon (Intron 4); confirmed abnormal by Ambry internal RNA data, Conflicting in ClinVar",
+    "variant": "chr11:108232123:A>G",
+    "hgvs_c": "c.331+2800A>G",
+    "hgvs_p": "",
+    "rsid": "rs2079044065",
+    "clinvar_clnsig": "Conflicting_classifications_of_pathogenicity",
+    "gnomad_ac": 2,
+    "gnomad_af": 1.312e-05,
+    "gnomad_hom": 0,
+    "avi_phred": 22.845,
+    "fi_MERGED_SPLICING": 0.6342,
+    "cerebellum": {
+      "mechanism": "PSEUDOEXON_ACTIVATION",
+      "max_junc_gain": 2.0068,
+      "canon_loss": -2.3643,
+      "rna_lfc": 0.0039,
+      "site_events": [
+        {
+          "type": "GAIN",
+          "track": "UBERON:0002037_donor",
+          "pos_1b": 108232207,
+          "dist_from_var": 84,
+          "ref_prob": 0.1152,
+          "alt_prob": 0.7157,
+          "delta": 0.6006
+        },
+        {
+          "type": "GAIN",
+          "track": "UBERON:0002037_acceptor",
+          "pos_1b": 108232124,
+          "dist_from_var": 1,
+          "ref_prob": 0.0,
+          "alt_prob": 0.7083,
+          "delta": 0.7083
+        }
+      ]
+    },
+    "venous_blood": {
+      "mechanism": "PSEUDOEXON_ACTIVATION",
+      "max_junc_gain": 0.2398,
+      "canon_loss": -0.5926,
+      "rna_lfc": 0.0032
+    },
+    "pseudoexon_proof": {
+      "pe_start_1b": 108232124,
+      "pe_end_1b": 108232207,
+      "pe_length_bp": 84,
+      "inserted_after_cds_exon": 3,
+      "pe_3ss_dinuc_alt": "AG",
+      "pe_5ss_dinuc_alt": "GT",
+      "pe_3ss_23mer_ref": "AACAAACCTTTTAATTGCAACAT",
+      "pe_3ss_23mer_alt": "AACAAACCTTTTAATTGCAGCAT",
+      "pe_5ss_9mer_ref": "CAT|GTAAGT",
+      "pe_5ss_9mer_alt": "CAT|GTAAGT",
+      "pe_3ss_ri_ref": -5.83,
+      "pe_3ss_ri_alt": 3.13,
+      "pe_5ss_ri_ref": 9.54,
+      "pe_5ss_ri_alt": 9.54,
+      "frameshift": false,
+      "truncated_len_aa": 131,
+      "mut_protein_len_aa": 131,
+      "ptc_codon": 132,
+      "ptc_stop_codon_seq": "TGA",
+      "ptc_cds_nt": 393,
+      "dist_ptc_to_last_ejc_nt": 8678,
+      "dist_ptc_end_to_last_ejc_nt": 8675,
+      "triggers_canonical_nmd": true,
+      "pe_seq_alt": "CATTAACAATGGAGATTACGTTTGAAAATGCATCAGCCTGTTGGTTTATAAGAAATAGTTGGTGAAATTATCAATGCTGGTCAT"
+    },
+    "cryptic_nmd_proof": null,
+    "layer2_5ss_gain": {
+      "delta_ri_bits": 8.96,
+      "donor_exon_end_1b": 108232122,
+      "donor_dinuc_alt": "GC",
+      "ref_9mer": "GCA|ACATTA",
+      "alt_9mer": "GCA|GCATTA",
+      "ref_ri": -18.44,
+      "alt_ri": -9.48
+    },
+    "layer2_3ss_gain": {
+      "delta_ri_bits": 8.96,
+      "acceptor_exon_start_1b": 108232124,
+      "acceptor_dinuc_alt": "AG",
+      "ref_23mer": "AACAAACCTTTTAATTGCAACAT",
+      "alt_23mer": "AACAAACCTTTTAATTGCAGCAT",
+      "ref_ri": -5.83,
+      "alt_ri": 3.13
+    },
+    "locus_repeatmasker_hits": [],
+    "candidate_asos": [
+      {
+        "aso_id": "ATM-1730083-ASO1",
+        "target_start_1b": 108232118,
+        "target_end_1b": 108232137,
+        "zones": "PE_3SS_ACCEPTOR+MUTATION_SITE",
+        "target_sense_5to3": "TTGCAGCATTAACAATGGAG",
+        "aso_seq_5to3": "CTCCATTGTTAATGCTGCAA",
+        "length_nt": 20,
+        "gc_pct": 40.0,
+        "tm_dna_est_c": 42.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 4,
+        "ese_motifs_masked": 0,
+        "quality_score": 114.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 0,
+        "core_16mer_hits_in_atm_wt": 0
+      },
+      {
+        "aso_id": "ATM-INT4-SHARED",
+        "target_start_1b": 108232193,
+        "target_end_1b": 108232212,
+        "zones": "PE_5SS_DONOR",
+        "target_sense_5to3": "ATCAATGCTGGTCATGTAAG",
+        "aso_seq_5to3": "CTTACATGACCAGCATTGAT",
+        "length_nt": 20,
+        "gc_pct": 40.0,
+        "tm_dna_est_c": 42.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 4,
+        "ese_motifs_masked": 0,
+        "quality_score": 108.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 1,
+        "core_16mer_hits_in_atm_wt": 1
+      },
+      {
+        "aso_id": "ATM-1730083-ASO3",
+        "target_start_1b": 108232152,
+        "target_end_1b": 108232171,
+        "zones": "PE_INTERNAL_ESE",
+        "target_sense_5to3": "TGCATCAGCCTGTTGGTTTA",
+        "aso_seq_5to3": "TAAACCAACAGGCTGATGCA",
+        "length_nt": 20,
+        "gc_pct": 45.0,
+        "tm_dna_est_c": 44.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 4,
+        "ese_motifs_masked": 0,
+        "quality_score": 100.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 1,
+        "core_16mer_hits_in_atm_wt": 1
+      }
+    ],
+    "atlas_links": {
+      "variant_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr11:108232123:A%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:SPLICE_JUNCTIONS,section:SPLICE_SITES&f=BIOSAMPLE_NAME:Whole_Blood",
+      "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr11:108232123:A%3EG&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ&scores=chr11:108232123:A%3EG:SPLICE_JUNCTIONS:junction_UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:108229323:108235669,chr11:108232123:A%3EG:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:0:0,chr11:108232123:A%3EG:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000166323.13:0:0&i=chr11:108222803-108369102"
+    },
+    "literature": {
+      "clinvar_citations": "",
+      "epmc_hits": ""
+    }
+  },
+  {
+    "clinvar_id": "3451117",
+    "tier": "VALIDATED_CLINVAR_LAG",
+    "rationale": "Deep-intronic 112bp pseudoexon (Intron 26 hotspot); confirmed abnormal by Ambry internal RNA data, VUS in ClinVar",
+    "variant": "chr11:108287439:G>C",
+    "hgvs_c": "c.3994-161G>C",
+    "hgvs_p": "",
+    "rsid": "",
+    "clinvar_clnsig": "Uncertain_significance",
+    "gnomad_ac": 0,
+    "gnomad_af": 0.0,
+    "gnomad_hom": 0,
+    "avi_phred": 21.236,
+    "fi_MERGED_SPLICING": 0.5213,
+    "cerebellum": {
+      "mechanism": "PSEUDOEXON_ACTIVATION",
+      "max_junc_gain": 3.7405,
+      "canon_loss": -3.4829,
+      "rna_lfc": -0.0477,
+      "site_events": [
+        {
+          "type": "GAIN",
+          "track": "UBERON:0002037_donor",
+          "pos_1b": 108287521,
+          "dist_from_var": 82,
+          "ref_prob": 0.0383,
+          "alt_prob": 0.7554,
+          "delta": 0.717
+        },
+        {
+          "type": "GAIN",
+          "track": "UBERON:0002037_acceptor",
+          "pos_1b": 108287410,
+          "dist_from_var": -29,
+          "ref_prob": 0.0548,
+          "alt_prob": 0.755,
+          "delta": 0.7002
+        }
+      ]
+    },
+    "venous_blood": {
+      "mechanism": "PSEUDOEXON_ACTIVATION",
+      "max_junc_gain": 1.003,
+      "canon_loss": -1.0286,
+      "rna_lfc": -0.0413
+    },
+    "pseudoexon_proof": {
+      "pe_start_1b": 108287410,
+      "pe_end_1b": 108287521,
+      "pe_length_bp": 112,
+      "inserted_after_cds_exon": 25,
+      "pe_3ss_dinuc_alt": "AG",
+      "pe_5ss_dinuc_alt": "GT",
+      "pe_3ss_23mer_ref": "TTCATACTTTTTCCTCTTAGTCT",
+      "pe_3ss_23mer_alt": "TTCATACTTTTTCCTCTTAGTCT",
+      "pe_5ss_9mer_ref": "AAG|GTAATA",
+      "pe_5ss_9mer_alt": "AAG|GTAATA",
+      "pe_3ss_ri_ref": 11.12,
+      "pe_3ss_ri_alt": 11.12,
+      "pe_5ss_ri_ref": 7.38,
+      "pe_5ss_ri_alt": 7.38,
+      "frameshift": true,
+      "truncated_len_aa": 1341,
+      "mut_protein_len_aa": 1341,
+      "ptc_codon": 1342,
+      "ptc_stop_codon_seq": "TAG",
+      "ptc_cds_nt": 4023,
+      "dist_ptc_to_last_ejc_nt": 5076,
+      "dist_ptc_end_to_last_ejc_nt": 5073,
+      "triggers_canonical_nmd": true,
+      "pe_seq_alt": "TCTACAGGTTGGCTGCATAGAAGAAAAAGCTAGAGTTATTTATAATCTTGTAAATCTTGGACTTTGAGTCATCTATTTTCTTTTACAGTCATCGAATACTTTTGGAAATAAG"
+    },
+    "cryptic_nmd_proof": null,
+    "layer2_5ss_gain": {
+      "delta_ri_bits": 1.59,
+      "donor_exon_end_1b": 108287437,
+      "donor_dinuc_alt": "GC",
+      "ref_9mer": "AAA|GGTAGA",
+      "alt_9mer": "AAA|GCTAGA",
+      "ref_ri": -4.83,
+      "alt_ri": -3.24
+    },
+    "layer2_3ss_gain": {
+      "delta_ri_bits": 2.47,
+      "acceptor_exon_start_1b": 108287445,
+      "acceptor_dinuc_alt": "AG",
+      "ref_23mer": "CATAGAAGAAAAAGGTAGAGTTA",
+      "alt_23mer": "CATAGAAGAAAAAGCTAGAGTTA",
+      "ref_ri": -18.3,
+      "alt_ri": -15.83
+    },
+    "locus_repeatmasker_hits": [],
+    "candidate_asos": [
+      {
+        "aso_id": "ATM-3451117-ASO1",
+        "target_start_1b": 108287420,
+        "target_end_1b": 108287439,
+        "zones": "PE_INTERNAL_ESE+MUTATION_SITE",
+        "target_sense_5to3": "GGCTGCATAGAAGAAAAAGC",
+        "aso_seq_5to3": "GCTTTTTCTTCTATGCAGCC",
+        "length_nt": 20,
+        "gc_pct": 45.0,
+        "tm_dna_est_c": 44.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 4,
+        "ese_motifs_masked": 2,
+        "quality_score": 116.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 0,
+        "core_16mer_hits_in_atm_wt": 1
+      },
+      {
+        "aso_id": "ATM-3451117-ASO2",
+        "target_start_1b": 108287398,
+        "target_end_1b": 108287417,
+        "zones": "PE_3SS_ACCEPTOR",
+        "target_sense_5to3": "TTTTCCTCTTAGTCTACAGG",
+        "aso_seq_5to3": "CCTGTAGACTAAGAGGAAAA",
+        "length_nt": 20,
+        "gc_pct": 40.0,
+        "tm_dna_est_c": 42.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 3,
+        "ese_motifs_masked": 0,
+        "quality_score": 108.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 1,
+        "core_16mer_hits_in_atm_wt": 1
+      },
+      {
+        "aso_id": "ATM-3451117-ASO3",
+        "target_start_1b": 108287463,
+        "target_end_1b": 108287482,
+        "zones": "PE_INTERNAL_ESE",
+        "target_sense_5to3": "ATCTTGGACTTTGAGTCATC",
+        "aso_seq_5to3": "GATGACTCAAAGTCCAAGAT",
+        "length_nt": 20,
+        "gc_pct": 40.0,
+        "tm_dna_est_c": 42.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 4,
+        "ese_motifs_masked": 0,
+        "quality_score": 100.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 1,
+        "core_16mer_hits_in_atm_wt": 1
+      }
+    ],
+    "atlas_links": {
+      "variant_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr11:108287439:G%3EC&m=variant&lItems=avi,section:RNA_SEQ,section:SPLICE_JUNCTIONS,section:SPLICE_SITES&f=BIOSAMPLE_NAME:Whole_Blood",
+      "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr11:108287439:G%3EC&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ&scores=chr11:108287439:G%3EC:SPLICE_JUNCTIONS:junction_UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:108284473:108287599,chr11:108287439:G%3EC:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:0:0,chr11:108287439:G%3EC:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000166323.13:0:0&i=chr11:108222803-108369102"
+    },
+    "literature": {
+      "clinvar_citations": "",
+      "epmc_hits": ""
+    }
+  },
+  {
+    "clinvar_id": "449346",
+    "tier": "POSITIVE_CONTROL",
+    "rationale": "Atipeksen target c.7865C>T (p.Ala2622Val, Exon 53 cryptic donor -64nt truncation; Kim et al. Nature 2023; follow-up Phase 1/2 trial NCT07215416)",
+    "variant": "chr11:108332838:C>T",
+    "hgvs_c": "c.7865C>T",
+    "hgvs_p": "p.Ala2622Val",
+    "rsid": "rs766351395",
+    "clinvar_clnsig": "Pathogenic/Likely_pathogenic",
+    "gnomad_ac": 0,
+    "gnomad_af": 0.0,
+    "gnomad_hom": 0,
+    "avi_phred": 31.303,
+    "fi_MERGED_SPLICING": 1.0222,
+    "cerebellum": {
+      "mechanism": "CRYPTIC_SPLICE_GAIN",
+      "max_junc_gain": 6.6493,
+      "canon_loss": -6.7036,
+      "rna_lfc": 0.0024,
+      "site_events": [
+        {
+          "type": "GAIN",
+          "track": "UBERON:0002037_donor",
+          "pos_1b": 108332836,
+          "dist_from_var": -2,
+          "ref_prob": 0.0004,
+          "alt_prob": 0.885,
+          "delta": 0.8847
+        },
+        {
+          "type": "LOSS",
+          "track": "UBERON:0002037_donor",
+          "pos_1b": 108332900,
+          "dist_from_var": 62,
+          "ref_prob": 0.8899,
+          "alt_prob": 0.0733,
+          "delta": -0.8166
+        }
+      ]
+    },
+    "venous_blood": {
+      "mechanism": "CRYPTIC_SPLICE_GAIN",
+      "max_junc_gain": 4.0405,
+      "canon_loss": -3.8348,
+      "rna_lfc": 0.0002
+    },
+    "pseudoexon_proof": null,
+    "cryptic_nmd_proof": {
+      "event_type": "EXON_TRUNCATION",
+      "affected_cds_exon": 52,
+      "affected_transcript_exon": 53,
+      "delta_nt": -64,
+      "frameshift": true,
+      "truncated_len_aa": 2623,
+      "mut_protein_len_aa": 2623,
+      "ptc_codon": 2624,
+      "ptc_stop_codon_seq": "TAA",
+      "ptc_cds_nt": 7869,
+      "dist_ptc_to_last_ejc_nt": 1054,
+      "dist_ptc_end_to_last_ejc_nt": 1051,
+      "triggers_canonical_nmd": true,
+      "cryptic_site_type": "5SS_DONOR",
+      "dinuc_alt": "GT",
+      "motif_ref": "GAG|GCACTT",
+      "motif_alt": "GAG|GTACTT",
+      "ri_ref": -2.41,
+      "ri_alt": 4.96,
+      "delta_ri_bits": 7.37
+    },
+    "layer2_5ss_gain": {
+      "delta_ri_bits": 7.37,
+      "donor_exon_end_1b": 108332836,
+      "donor_dinuc_alt": "GT",
+      "ref_9mer": "GAG|GCACTT",
+      "alt_9mer": "GAG|GTACTT",
+      "ref_ri": -2.41,
+      "alt_ri": 4.96
+    },
+    "layer2_3ss_gain": null,
+    "locus_repeatmasker_hits": [],
+    "candidate_asos": [
+      {
+        "aso_id": "ATM-449346-ASO1",
+        "target_start_1b": 108332819,
+        "target_end_1b": 108332838,
+        "zones": "MUTATION_SITE",
+        "target_sense_5to3": "ATGGTCAGAAGTGTTGAGGT",
+        "aso_seq_5to3": "ACCTCAACACTTCTGACCAT",
+        "length_nt": 20,
+        "gc_pct": 45.0,
+        "tm_dna_est_c": 44.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 3,
+        "ese_motifs_masked": 1,
+        "quality_score": 111.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 0,
+        "core_16mer_hits_in_atm_wt": 1
+      },
+      {
+        "aso_id": "ATM-449346-ASO2",
+        "target_start_1b": 108332831,
+        "target_end_1b": 108332850,
+        "zones": "MUTATION_SITE",
+        "target_sense_5to3": "GTTGAGGTACTTTGTGATGC",
+        "aso_seq_5to3": "GCATCACAAAGTACCTCAAC",
+        "length_nt": 20,
+        "gc_pct": 45.0,
+        "tm_dna_est_c": 44.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 4,
+        "ese_motifs_masked": 0,
+        "quality_score": 106.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 0,
+        "core_16mer_hits_in_atm_wt": 0
+      }
+    ],
+    "atlas_links": {
+      "variant_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr11:108332838:C%3ET&m=variant&lItems=avi,section:RNA_SEQ,section:SPLICE_JUNCTIONS,section:SPLICE_SITES&f=BIOSAMPLE_NAME:Whole_Blood",
+      "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr11:108332838:C%3ET&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ&scores=chr11:108332838:C%3ET:SPLICE_JUNCTIONS:junction_UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:108332037:108333885,chr11:108332838:C%3ET:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:0:0,chr11:108332838:C%3ET:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000166323.13:0:0&i=chr11:108222803-108369102"
+    },
+    "literature": {
+      "clinvar_citations": "10330348,14695534,16411093,17389389,18321536,20945614,37091313,9892178",
+      "epmc_hits": ""
+    }
+  },
+  {
+    "clinvar_id": "3021",
+    "tier": "POSITIVE_CONTROL",
+    "rationale": "UK founder deep-intronic 137bp pseudoexon c.5763-1050A>G (Intron 38)",
+    "variant": "chr11:108309110:A>G",
+    "hgvs_c": "c.5763-1050A>G",
+    "hgvs_p": "",
+    "rsid": "rs774925473",
+    "clinvar_clnsig": "Pathogenic",
+    "gnomad_ac": 96,
+    "gnomad_af": 8.254e-05,
+    "gnomad_hom": 0,
+    "avi_phred": 18.442,
+    "fi_MERGED_SPLICING": 0.4443,
+    "cerebellum": {
+      "mechanism": "PSEUDOEXON_ACTIVATION",
+      "max_junc_gain": 0.6756,
+      "canon_loss": -1.4196,
+      "rna_lfc": 0.0234,
+      "site_events": [
+        {
+          "type": "GAIN",
+          "track": "UBERON:0002037_donor",
+          "pos_1b": 108309105,
+          "dist_from_var": -5,
+          "ref_prob": 0.0053,
+          "alt_prob": 0.4533,
+          "delta": 0.448
+        },
+        {
+          "type": "GAIN",
+          "track": "UBERON:0002037_acceptor",
+          "pos_1b": 108308969,
+          "dist_from_var": -141,
+          "ref_prob": 0.0012,
+          "alt_prob": 0.172,
+          "delta": 0.1708
+        }
+      ]
+    },
+    "venous_blood": {
+      "mechanism": "PSEUDOEXON_ACTIVATION",
+      "max_junc_gain": 0.127,
+      "canon_loss": -0.1656,
+      "rna_lfc": 0.0025
+    },
+    "pseudoexon_proof": {
+      "pe_start_1b": 108308969,
+      "pe_end_1b": 108309105,
+      "pe_length_bp": 137,
+      "inserted_after_cds_exon": 37,
+      "pe_3ss_dinuc_alt": "AG",
+      "pe_5ss_dinuc_alt": "GT",
+      "pe_3ss_23mer_ref": "CTTTGAGTCATTCATTTCAGACT",
+      "pe_3ss_23mer_alt": "CTTTGAGTCATTCATTTCAGACT",
+      "pe_5ss_9mer_ref": "CGG|GTAAAG",
+      "pe_5ss_9mer_alt": "CGG|GTAAGG",
+      "pe_3ss_ri_ref": 6.43,
+      "pe_3ss_ri_alt": 6.43,
+      "pe_5ss_ri_ref": 5.8,
+      "pe_5ss_ri_alt": 9.14,
+      "frameshift": true,
+      "truncated_len_aa": 1929,
+      "mut_protein_len_aa": 1929,
+      "ptc_codon": 1930,
+      "ptc_stop_codon_seq": "TGA",
+      "ptc_cds_nt": 5787,
+      "dist_ptc_to_last_ejc_nt": 3337,
+      "dist_ptc_end_to_last_ejc_nt": 3334,
+      "triggers_canonical_nmd": true,
+      "pe_seq_alt": "ACTTACCATTGGGGTAGAATGGTGTTGACATTAGCAGGAGTTGGAGAAGATAAAAATTCTTCATATTCCATTTTAATGCTGAATAAGATCCTGAAGAATATTCCTGGAGAAAGTATGAATGGGATATAGAAAAACGG"
+    },
+    "cryptic_nmd_proof": null,
+    "layer2_5ss_gain": {
+      "delta_ri_bits": 3.34,
+      "donor_exon_end_1b": 108309105,
+      "donor_dinuc_alt": "GT",
+      "ref_9mer": "CGG|GTAAAG",
+      "alt_9mer": "CGG|GTAAGG",
+      "ref_ri": 5.8,
+      "alt_ri": 9.14
+    },
+    "layer2_3ss_gain": {
+      "delta_ri_bits": 8.96,
+      "acceptor_exon_start_1b": 108309111,
+      "acceptor_dinuc_alt": "AG",
+      "ref_23mer": "GATATAGAAAAACGGGTAAAGAC",
+      "alt_23mer": "GATATAGAAAAACGGGTAAGGAC",
+      "ref_ri": -22.52,
+      "alt_ri": -13.56
+    },
+    "locus_repeatmasker_hits": [],
+    "candidate_asos": [
+      {
+        "aso_id": "ATM-3021-ASO1",
+        "target_start_1b": 108309000,
+        "target_end_1b": 108309019,
+        "zones": "PE_INTERNAL_ESE",
+        "target_sense_5to3": "TAGCAGGAGTTGGAGAAGAT",
+        "aso_seq_5to3": "ATCTTCTCCAACTCCTGCTA",
+        "length_nt": 20,
+        "gc_pct": 45.0,
+        "tm_dna_est_c": 44.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 2,
+        "ese_motifs_masked": 3,
+        "quality_score": 115.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 1,
+        "core_16mer_hits_in_atm_wt": 1
+      },
+      {
+        "aso_id": "ATM-3021-ASO2",
+        "target_start_1b": 108308961,
+        "target_end_1b": 108308980,
+        "zones": "PE_3SS_ACCEPTOR",
+        "target_sense_5to3": "CATTTCAGACTTACCATTGG",
+        "aso_seq_5to3": "CCAATGGTAAGTCTGAAATG",
+        "length_nt": 20,
+        "gc_pct": 40.0,
+        "tm_dna_est_c": 42.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 3,
+        "ese_motifs_masked": 0,
+        "quality_score": 108.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 1,
+        "core_16mer_hits_in_atm_wt": 1
+      },
+      {
+        "aso_id": "ATM-3021-ASO3",
+        "target_start_1b": 108309094,
+        "target_end_1b": 108309113,
+        "zones": "PE_5SS_DONOR+MUTATION_SITE",
+        "target_sense_5to3": "ATAGAAAAACGGGTAAGGAC",
+        "aso_seq_5to3": "GTCCTTACCCGTTTTTCTAT",
+        "length_nt": 20,
+        "gc_pct": 40.0,
+        "tm_dna_est_c": 42.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 1,
+        "max_self_stem_bp": 2,
+        "ese_motifs_masked": 0,
+        "quality_score": 106.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 0,
+        "core_16mer_hits_in_atm_wt": 0
+      }
+    ],
+    "atlas_links": {
+      "variant_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr11:108309110:A%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:SPLICE_JUNCTIONS,section:SPLICE_SITES&f=BIOSAMPLE_NAME:Whole_Blood",
+      "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr11:108309110:A%3EG&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ&scores=chr11:108309110:A%3EG:SPLICE_JUNCTIONS:junction_UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:108307984:108310159,chr11:108309110:A%3EG:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:0:0,chr11:108309110:A%3EG:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000166323.13:0:0&i=chr11:108222803-108369102"
+    },
+    "literature": {
+      "clinvar_citations": "10234507,10330348,11382771,15174027,19781682,19823873,20301790,21792198,25040471,26896183,28008555,30549301,32255556,8755819,8755918,8808599,9463314",
+      "epmc_hits": ""
+    }
+  },
+  {
+    "clinvar_id": "220483",
+    "tier": "POSITIVE_CONTROL",
+    "rationale": "Known pathogenic deep-intronic 112bp pseudoexon c.3994-159A>G (Intron 26)",
+    "variant": "chr11:108287441:A>G",
+    "hgvs_c": "c.3994-159A>G",
+    "hgvs_p": "",
+    "rsid": "rs864622543",
+    "clinvar_clnsig": "Pathogenic/Likely_pathogenic",
+    "gnomad_ac": 2,
+    "gnomad_af": 3.85e-06,
+    "gnomad_hom": 0,
+    "avi_phred": 21.219,
+    "fi_MERGED_SPLICING": 0.632,
+    "cerebellum": {
+      "mechanism": "PSEUDOEXON_ACTIVATION",
+      "max_junc_gain": 5.7489,
+      "canon_loss": -3.7464,
+      "rna_lfc": -0.0505,
+      "site_events": [
+        {
+          "type": "GAIN",
+          "track": "UBERON:0002037_donor",
+          "pos_1b": 108287521,
+          "dist_from_var": 80,
+          "ref_prob": 0.0538,
+          "alt_prob": 0.8008,
+          "delta": 0.7469
+        },
+        {
+          "type": "GAIN",
+          "track": "UBERON:0002037_acceptor",
+          "pos_1b": 108287410,
+          "dist_from_var": -31,
+          "ref_prob": 0.0632,
+          "alt_prob": 0.8512,
+          "delta": 0.7881
+        }
+      ]
+    },
+    "venous_blood": {
+      "mechanism": "PSEUDOEXON_ACTIVATION",
+      "max_junc_gain": 1.9321,
+      "canon_loss": -1.0627,
+      "rna_lfc": -0.0399
+    },
+    "pseudoexon_proof": {
+      "pe_start_1b": 108287410,
+      "pe_end_1b": 108287521,
+      "pe_length_bp": 112,
+      "inserted_after_cds_exon": 25,
+      "pe_3ss_dinuc_alt": "AG",
+      "pe_5ss_dinuc_alt": "GT",
+      "pe_3ss_23mer_ref": "TTCATACTTTTTCCTCTTAGTCT",
+      "pe_3ss_23mer_alt": "TTCATACTTTTTCCTCTTAGTCT",
+      "pe_5ss_9mer_ref": "AAG|GTAATA",
+      "pe_5ss_9mer_alt": "AAG|GTAATA",
+      "pe_3ss_ri_ref": 11.12,
+      "pe_3ss_ri_alt": 11.12,
+      "pe_5ss_ri_ref": 7.38,
+      "pe_5ss_ri_alt": 7.38,
+      "frameshift": true,
+      "truncated_len_aa": 1345,
+      "mut_protein_len_aa": 1345,
+      "ptc_codon": 1346,
+      "ptc_stop_codon_seq": "TAA",
+      "ptc_cds_nt": 4035,
+      "dist_ptc_to_last_ejc_nt": 5064,
+      "dist_ptc_end_to_last_ejc_nt": 5061,
+      "triggers_canonical_nmd": true,
+      "pe_seq_alt": "TCTACAGGTTGGCTGCATAGAAGAAAAAGGTGGAGTTATTTATAATCTTGTAAATCTTGGACTTTGAGTCATCTATTTTCTTTTACAGTCATCGAATACTTTTGGAAATAAG"
+    },
+    "cryptic_nmd_proof": null,
+    "layer2_5ss_gain": {
+      "delta_ri_bits": -0.73,
+      "donor_exon_end_1b": 108287438,
+      "donor_dinuc_alt": "GT",
+      "ref_9mer": "AAG|GTAGAG",
+      "alt_9mer": "AAG|GTGGAG",
+      "ref_ri": 5.48,
+      "alt_ri": 4.75
+    },
+    "layer2_3ss_gain": {
+      "delta_ri_bits": -0.19,
+      "acceptor_exon_start_1b": 108287445,
+      "acceptor_dinuc_alt": "AG",
+      "ref_23mer": "CATAGAAGAAAAAGGTAGAGTTA",
+      "alt_23mer": "CATAGAAGAAAAAGGTGGAGTTA",
+      "ref_ri": -18.3,
+      "alt_ri": -18.49
+    },
+    "locus_repeatmasker_hits": [],
+    "candidate_asos": [
+      {
+        "aso_id": "ATM-220483-ASO1",
+        "target_start_1b": 108287422,
+        "target_end_1b": 108287441,
+        "zones": "PE_INTERNAL_ESE+MUTATION_SITE",
+        "target_sense_5to3": "CTGCATAGAAGAAAAAGGTG",
+        "aso_seq_5to3": "CACCTTTTTCTTCTATGCAG",
+        "length_nt": 20,
+        "gc_pct": 40.0,
+        "tm_dna_est_c": 42.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 4,
+        "ese_motifs_masked": 2,
+        "quality_score": 116.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 0,
+        "core_16mer_hits_in_atm_wt": 1
+      },
+      {
+        "aso_id": "ATM-220483-ASO2",
+        "target_start_1b": 108287398,
+        "target_end_1b": 108287417,
+        "zones": "PE_3SS_ACCEPTOR",
+        "target_sense_5to3": "TTTTCCTCTTAGTCTACAGG",
+        "aso_seq_5to3": "CCTGTAGACTAAGAGGAAAA",
+        "length_nt": 20,
+        "gc_pct": 40.0,
+        "tm_dna_est_c": 42.6,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 3,
+        "ese_motifs_masked": 0,
+        "quality_score": 108.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 1,
+        "core_16mer_hits_in_atm_wt": 1
+      },
+      {
+        "aso_id": "ATM-220483-ASO3",
+        "target_start_1b": 108287410,
+        "target_end_1b": 108287429,
+        "zones": "PE_3SS_ACCEPTOR",
+        "target_sense_5to3": "TCTACAGGTTGGCTGCATAG",
+        "aso_seq_5to3": "CTATGCAGCCAACCTGTAGA",
+        "length_nt": 20,
+        "gc_pct": 50.0,
+        "tm_dna_est_c": 46.7,
+        "has_g4_or_c4": false,
+        "cpg_count": 0,
+        "max_self_stem_bp": 4,
+        "ese_motifs_masked": 0,
+        "quality_score": 108.0,
+        "overlaps_repeatmasker": [],
+        "is_repeat_free": true,
+        "exact_20mer_hits_in_atm_wt": 1,
+        "core_16mer_hits_in_atm_wt": 1
+      }
+    ],
+    "atlas_links": {
+      "variant_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr11:108287441:A%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:SPLICE_JUNCTIONS,section:SPLICE_SITES&f=BIOSAMPLE_NAME:Whole_Blood",
+      "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr11:108287441:A%3EG&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ&scores=chr11:108287441:A%3EG:SPLICE_JUNCTIONS:junction_UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:108284473:108287599,chr11:108287441:A%3EG:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:0:0,chr11:108287441:A%3EG:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000166323.13:0:0&i=chr11:108222803-108369102"
+    },
+    "literature": {
+      "clinvar_citations": "15643608,17389389,19823873,37438524",
+      "epmc_hits": ""
+    }
+  },
+  {
+    "clinvar_id": "1253165",
+    "tier": "NEGATIVE_CONTROL",
+    "rationale": "Common Benign deep-intronic polymorphism rs11212579 (c.3402+329A>T, Intron 23, gnomAD v4 AF=52.3%)",
+    "variant": "chr11:108279937:A>T",
+    "hgvs_c": "c.3402+329A>T",
+    "hgvs_p": "",
+    "rsid": "rs11212579",
+    "clinvar_clnsig": "Benign",
+    "gnomad_ac": 79545,
+    "gnomad_af": 0.52313652,
+    "gnomad_hom": 21675,
+    "avi_phred": 0.013,
+    "fi_MERGED_SPLICING": 0.0102,
+    "cerebellum": {
+      "mechanism": "MINIMAL_OR_UNCLEAR",
+      "max_junc_gain": 0.0,
+      "canon_loss": -0.1126,
+      "rna_lfc": -0.0003,
+      "site_events": []
+    },
+    "venous_blood": {
+      "mechanism": "MINIMAL_OR_UNCLEAR",
+      "max_junc_gain": 0.0,
+      "canon_loss": 0.0,
+      "rna_lfc": 0.0001
+    },
+    "pseudoexon_proof": null,
+    "cryptic_nmd_proof": null,
+    "layer2_5ss_gain": null,
+    "layer2_3ss_gain": null,
+    "locus_repeatmasker_hits": [],
+    "candidate_asos": [],
+    "atlas_links": {
+      "variant_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr11:108279937:A%3ET&m=variant&lItems=avi,section:RNA_SEQ,section:SPLICE_JUNCTIONS,section:SPLICE_SITES&f=BIOSAMPLE_NAME:Whole_Blood",
+      "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr11:108279937:A%3ET&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ&scores=chr11:108279937:A%3ET:SPLICE_JUNCTIONS:junction_UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:108279608:108280994,chr11:108279937:A%3ET:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:0:0,chr11:108279937:A%3ET:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000166323.13:0:0&i=chr11:108222803-108369102"
+    },
+    "literature": {
+      "clinvar_citations": "25741868",
+      "epmc_hits": ""
+    }
+  }
+]

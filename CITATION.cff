@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+title: "Dual-Layer Computational Discovery of Uncharacterized Cryptic-Splicing and Pseudoexon VUS in ATM for Experimental Minigene and ASO Prioritization"
+message: >-
+  Source code in scripts/ and the genomic reference file
+  data/reference/atm_mane_select_grch38.json are released under the MIT License
+  (see LICENSE). All screening outputs in results/ (including Layer 1
+  AlphaGenome predictions, figures, and downstream Layer 2 tables whose target
+  coordinates were prioritized from Layer 1) are NOT relicensed under MIT and
+  remain strictly governed by Google DeepMind's AlphaGenome non-commercial
+  research-use-only terms (https://alphagenome.google/terms).
+type: dataset
+authors:
+  - given-names: "Sergio"
+    family-names: "Madrigal"
+    email: "smadrigalbermudez@gmail.com"
+    affiliation: "Independent Researcher"
+version: "1.0.0"
+date-released: "2026-12-20"
+repository-code: "https://github.com/smadrigalb/atm-vus-aso-discovery"
+license-url: "https://github.com/smadrigalb/atm-vus-aso-discovery/blob/main/LICENSE"
+keywords:
+  - ATM
+  - Ataxia-Telangiectasia
+  - ClinVar
+  - VUS
+  - pseudoexon
+  - cryptic splicing
+  - antisense oligonucleotides
+  - ASO
+  - AlphaGenome
+  - N-of-1
+abstract: >-
+  A 100% standalone, reproducible dual-layer computational screen of all 19,609
+  ClinVar ATM variants (16,124 SNVs, GRCh38 snapshot 2026-12-15) mapped in strict
+  1-based closed coordinates to NM_000051.4 / ENST00000675843.1, calibrated
+  against 94 positive and 270 matched benign controls (AUROC = 0.9860 overall;
+  0.9757 non-canonical/synonymous; 100.00% specificity at AVI Phred >= 25),
+  identifying 6 previously uncharacterized gnomAD-absent intronic cryptic-splicing
+  and pseudoexon VUS (including NIH UDN Ataxia-Telangiectasia patient variant
+  c.8152-260G>A) and 5 independently validated ASO-amenable ClinVar-lag variants
+  (including c.2169G>A [p.Val723=] and c.990A>T [p.Gly330=] from Lee et al.,
+  Cell 2025, plus c.6573-15T>G from Kim et al., Nature 2023), accompanied by
+  open Layer 2 splice-physics/NMD proofs and GGGenome/Ensembl/BLAST-audited
+  20-nt candidate ASO windows for experimental minigene validation. Strictly
+  for non-commercial research use only.

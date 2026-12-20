@@ -1,0 +1,11 @@
+{
+  "clinvar_vcf_url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/clinvar.vcf.gz",
+  "clinvar_file_date": "2026-12-15",
+  "clinvar_file_date_header": "##fileDate=2026-12-15",
+  "coordinate_system": "GRCh38_1based_closed",
+  "atm_transcript": "ENST00000675843.1",
+  "atm_refseq": "NM_000051.4",
+  "atm_region": "chr11:108223067-108369102",
+  "total_atm_records": 19609,
+  "total_atm_snvs": 16124
+}

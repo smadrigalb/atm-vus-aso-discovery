@@ -1,0 +1,1022 @@
+{
+  "coordinate_system": "GRCh38_1based_closed",
+  "source": "Ensembl GRCh38 REST lookup/id/ENST00000675843 (cross-verified 100% against GENCODE v46)",
+  "gene_name": "ATM",
+  "gene_id": "ENSG00000149311.22",
+  "transcript_id": "ENST00000675843.1",
+  "refseq_mane": "NM_000051.4",
+  "uniprot_id": "Q13315",
+  "chromosome": "chr11",
+  "strand": "+",
+  "start_1b": 108223067,
+  "end_1b": 108369102,
+  "cds_start_1b": 108227625,
+  "cds_end_1b": 108365508,
+  "total_cds_nt_with_stop": 9171,
+  "expected_protein_aa": 3056,
+  "num_exons": 63,
+  "exons": [
+    {
+      "exon_number": 1,
+      "exon_id": "ENSE00004021474",
+      "chromosome": "chr11",
+      "start_1b": 108223067,
+      "end_1b": 108223186,
+      "length_bp": 120
+    },
+    {
+      "exon_number": 2,
+      "exon_id": "ENSE00003742933",
+      "chromosome": "chr11",
+      "start_1b": 108227595,
+      "end_1b": 108227696,
+      "length_bp": 102
+    },
+    {
+      "exon_number": 3,
+      "exon_id": "ENSE00003725082",
+      "chromosome": "chr11",
+      "start_1b": 108227776,
+      "end_1b": 108227888,
+      "length_bp": 113
+    },
+    {
+      "exon_number": 4,
+      "exon_id": "ENSE00003744805",
+      "chromosome": "chr11",
+      "start_1b": 108229178,
+      "end_1b": 108229323,
+      "length_bp": 146
+    },
+    {
+      "exon_number": 5,
+      "exon_id": "ENSE00003129472",
+      "chromosome": "chr11",
+      "start_1b": 108235670,
+      "end_1b": 108235834,
+      "length_bp": 165
+    },
+    {
+      "exon_number": 6,
+      "exon_id": "ENSE00004021469",
+      "chromosome": "chr11",
+      "start_1b": 108243953,
+      "end_1b": 108244118,
+      "length_bp": 166
+    },
+    {
+      "exon_number": 7,
+      "exon_id": "ENSE00004021454",
+      "chromosome": "chr11",
+      "start_1b": 108244788,
+      "end_1b": 108245026,
+      "length_bp": 239
+    },
+    {
+      "exon_number": 8,
+      "exon_id": "ENSE00004021457",
+      "chromosome": "chr11",
+      "start_1b": 108246964,
+      "end_1b": 108247127,
+      "length_bp": 164
+    },
+    {
+      "exon_number": 9,
+      "exon_id": "ENSE00004021473",
+      "chromosome": "chr11",
+      "start_1b": 108248933,
+      "end_1b": 108249102,
+      "length_bp": 170
+    },
+    {
+      "exon_number": 10,
+      "exon_id": "ENSE00004021493",
+      "chromosome": "chr11",
+      "start_1b": 108250701,
+      "end_1b": 108251072,
+      "length_bp": 372
+    },
+    {
+      "exon_number": 11,
+      "exon_id": "ENSE00004021497",
+      "chromosome": "chr11",
+      "start_1b": 108251837,
+      "end_1b": 108252031,
+      "length_bp": 195
+    },
+    {
+      "exon_number": 12,
+      "exon_id": "ENSE00004021475",
+      "chromosome": "chr11",
+      "start_1b": 108252817,
+      "end_1b": 108252912,
+      "length_bp": 96
+    },
+    {
+      "exon_number": 13,
+      "exon_id": "ENSE00004021478",
+      "chromosome": "chr11",
+      "start_1b": 108253814,
+      "end_1b": 108254039,
+      "length_bp": 226
+    },
+    {
+      "exon_number": 14,
+      "exon_id": "ENSE00004021449",
+      "chromosome": "chr11",
+      "start_1b": 108256215,
+      "end_1b": 108256340,
+      "length_bp": 126
+    },
+    {
+      "exon_number": 15,
+      "exon_id": "ENSE00004021484",
+      "chromosome": "chr11",
+      "start_1b": 108257481,
+      "end_1b": 108257606,
+      "length_bp": 126
+    },
+    {
+      "exon_number": 16,
+      "exon_id": "ENSE00004021483",
+      "chromosome": "chr11",
+      "start_1b": 108258986,
+      "end_1b": 108259075,
+      "length_bp": 90
+    },
+    {
+      "exon_number": 17,
+      "exon_id": "ENSE00004021494",
+      "chromosome": "chr11",
+      "start_1b": 108267171,
+      "end_1b": 108267342,
+      "length_bp": 172
+    },
+    {
+      "exon_number": 18,
+      "exon_id": "ENSE00004021498",
+      "chromosome": "chr11",
+      "start_1b": 108268410,
+      "end_1b": 108268609,
+      "length_bp": 200
+    },
+    {
+      "exon_number": 19,
+      "exon_id": "ENSE00004021462",
+      "chromosome": "chr11",
+      "start_1b": 108271064,
+      "end_1b": 108271146,
+      "length_bp": 83
+    },
+    {
+      "exon_number": 20,
+      "exon_id": "ENSE00004021488",
+      "chromosome": "chr11",
+      "start_1b": 108271251,
+      "end_1b": 108271406,
+      "length_bp": 156
+    },
+    {
+      "exon_number": 21,
+      "exon_id": "ENSE00004021466",
+      "chromosome": "chr11",
+      "start_1b": 108272532,
+      "end_1b": 108272607,
+      "length_bp": 76
+    },
+    {
+      "exon_number": 22,
+      "exon_id": "ENSE00004021500",
+      "chromosome": "chr11",
+      "start_1b": 108272722,
+      "end_1b": 108272852,
+      "length_bp": 131
+    },
+    {
+      "exon_number": 23,
+      "exon_id": "ENSE00004021463",
+      "chromosome": "chr11",
+      "start_1b": 108279491,
+      "end_1b": 108279608,
+      "length_bp": 118
+    },
+    {
+      "exon_number": 24,
+      "exon_id": "ENSE00004021467",
+      "chromosome": "chr11",
+      "start_1b": 108280995,
+      "end_1b": 108281168,
+      "length_bp": 174
+    },
+    {
+      "exon_number": 25,
+      "exon_id": "ENSE00004021472",
+      "chromosome": "chr11",
+      "start_1b": 108282710,
+      "end_1b": 108282879,
+      "length_bp": 170
+    },
+    {
+      "exon_number": 26,
+      "exon_id": "ENSE00004021450",
+      "chromosome": "chr11",
+      "start_1b": 108284227,
+      "end_1b": 108284473,
+      "length_bp": 247
+    },
+    {
+      "exon_number": 27,
+      "exon_id": "ENSE00004021482",
+      "chromosome": "chr11",
+      "start_1b": 108287600,
+      "end_1b": 108287715,
+      "length_bp": 116
+    },
+    {
+      "exon_number": 28,
+      "exon_id": "ENSE00004021490",
+      "chromosome": "chr11",
+      "start_1b": 108288977,
+      "end_1b": 108289103,
+      "length_bp": 127
+    },
+    {
+      "exon_number": 29,
+      "exon_id": "ENSE00004021464",
+      "chromosome": "chr11",
+      "start_1b": 108289602,
+      "end_1b": 108289801,
+      "length_bp": 200
+    },
+    {
+      "exon_number": 30,
+      "exon_id": "ENSE00004021489",
+      "chromosome": "chr11",
+      "start_1b": 108292619,
+      "end_1b": 108292793,
+      "length_bp": 175
+    },
+    {
+      "exon_number": 31,
+      "exon_id": "ENSE00004021477",
+      "chromosome": "chr11",
+      "start_1b": 108293313,
+      "end_1b": 108293477,
+      "length_bp": 165
+    },
+    {
+      "exon_number": 32,
+      "exon_id": "ENSE00004021451",
+      "chromosome": "chr11",
+      "start_1b": 108294927,
+      "end_1b": 108295059,
+      "length_bp": 133
+    },
+    {
+      "exon_number": 33,
+      "exon_id": "ENSE00004021479",
+      "chromosome": "chr11",
+      "start_1b": 108297287,
+      "end_1b": 108297382,
+      "length_bp": 96
+    },
+    {
+      "exon_number": 34,
+      "exon_id": "ENSE00004021480",
+      "chromosome": "chr11",
+      "start_1b": 108299714,
+      "end_1b": 108299885,
+      "length_bp": 172
+    },
+    {
+      "exon_number": 35,
+      "exon_id": "ENSE00004021495",
+      "chromosome": "chr11",
+      "start_1b": 108301648,
+      "end_1b": 108301789,
+      "length_bp": 142
+    },
+    {
+      "exon_number": 36,
+      "exon_id": "ENSE00004021485",
+      "chromosome": "chr11",
+      "start_1b": 108302853,
+      "end_1b": 108303029,
+      "length_bp": 177
+    },
+    {
+      "exon_number": 37,
+      "exon_id": "ENSE00004021496",
+      "chromosome": "chr11",
+      "start_1b": 108304675,
+      "end_1b": 108304852,
+      "length_bp": 178
+    },
+    {
+      "exon_number": 38,
+      "exon_id": "ENSE00004021459",
+      "chromosome": "chr11",
+      "start_1b": 108307897,
+      "end_1b": 108307984,
+      "length_bp": 88
+    },
+    {
+      "exon_number": 39,
+      "exon_id": "ENSE00004021452",
+      "chromosome": "chr11",
+      "start_1b": 108310160,
+      "end_1b": 108310315,
+      "length_bp": 156
+    },
+    {
+      "exon_number": 40,
+      "exon_id": "ENSE00004021503",
+      "chromosome": "chr11",
+      "start_1b": 108312411,
+      "end_1b": 108312498,
+      "length_bp": 88
+    },
+    {
+      "exon_number": 41,
+      "exon_id": "ENSE00004021446",
+      "chromosome": "chr11",
+      "start_1b": 108315823,
+      "end_1b": 108315911,
+      "length_bp": 89
+    },
+    {
+      "exon_number": 42,
+      "exon_id": "ENSE00004021445",
+      "chromosome": "chr11",
+      "start_1b": 108316011,
+      "end_1b": 108316113,
+      "length_bp": 103
+    },
+    {
+      "exon_number": 43,
+      "exon_id": "ENSE00004021486",
+      "chromosome": "chr11",
+      "start_1b": 108317373,
+      "end_1b": 108317521,
+      "length_bp": 149
+    },
+    {
+      "exon_number": 44,
+      "exon_id": "ENSE00004021460",
+      "chromosome": "chr11",
+      "start_1b": 108319954,
+      "end_1b": 108320058,
+      "length_bp": 105
+    },
+    {
+      "exon_number": 45,
+      "exon_id": "ENSE00004021487",
+      "chromosome": "chr11",
+      "start_1b": 108321301,
+      "end_1b": 108321420,
+      "length_bp": 120
+    },
+    {
+      "exon_number": 46,
+      "exon_id": "ENSE00004021465",
+      "chromosome": "chr11",
+      "start_1b": 108325310,
+      "end_1b": 108325544,
+      "length_bp": 235
+    },
+    {
+      "exon_number": 47,
+      "exon_id": "ENSE00004021491",
+      "chromosome": "chr11",
+      "start_1b": 108326058,
+      "end_1b": 108326225,
+      "length_bp": 168
+    },
+    {
+      "exon_number": 48,
+      "exon_id": "ENSE00004021476",
+      "chromosome": "chr11",
+      "start_1b": 108327645,
+      "end_1b": 108327758,
+      "length_bp": 114
+    },
+    {
+      "exon_number": 49,
+      "exon_id": "ENSE00004021448",
+      "chromosome": "chr11",
+      "start_1b": 108329021,
+      "end_1b": 108329238,
+      "length_bp": 218
+    },
+    {
+      "exon_number": 50,
+      "exon_id": "ENSE00004021468",
+      "chromosome": "chr11",
+      "start_1b": 108330214,
+      "end_1b": 108330421,
+      "length_bp": 208
+    },
+    {
+      "exon_number": 51,
+      "exon_id": "ENSE00004021492",
+      "chromosome": "chr11",
+      "start_1b": 108331444,
+      "end_1b": 108331557,
+      "length_bp": 114
+    },
+    {
+      "exon_number": 52,
+      "exon_id": "ENSE00004021456",
+      "chromosome": "chr11",
+      "start_1b": 108331879,
+      "end_1b": 108332037,
+      "length_bp": 159
+    },
+    {
+      "exon_number": 53,
+      "exon_id": "ENSE00004021458",
+      "chromosome": "chr11",
+      "start_1b": 108332762,
+      "end_1b": 108332900,
+      "length_bp": 139
+    },
+    {
+      "exon_number": 54,
+      "exon_id": "ENSE00004021470",
+      "chromosome": "chr11",
+      "start_1b": 108333886,
+      "end_1b": 108333968,
+      "length_bp": 83
+    },
+    {
+      "exon_number": 55,
+      "exon_id": "ENSE00004021501",
+      "chromosome": "chr11",
+      "start_1b": 108334969,
+      "end_1b": 108335109,
+      "length_bp": 141
+    },
+    {
+      "exon_number": 56,
+      "exon_id": "ENSE00004021461",
+      "chromosome": "chr11",
+      "start_1b": 108335845,
+      "end_1b": 108335961,
+      "length_bp": 117
+    },
+    {
+      "exon_number": 57,
+      "exon_id": "ENSE00004021455",
+      "chromosome": "chr11",
+      "start_1b": 108343222,
+      "end_1b": 108343371,
+      "length_bp": 150
+    },
+    {
+      "exon_number": 58,
+      "exon_id": "ENSE00004021481",
+      "chromosome": "chr11",
+      "start_1b": 108345743,
+      "end_1b": 108345908,
+      "length_bp": 166
+    },
+    {
+      "exon_number": 59,
+      "exon_id": "ENSE00004021471",
+      "chromosome": "chr11",
+      "start_1b": 108347279,
+      "end_1b": 108347365,
+      "length_bp": 87
+    },
+    {
+      "exon_number": 60,
+      "exon_id": "ENSE00004021499",
+      "chromosome": "chr11",
+      "start_1b": 108353766,
+      "end_1b": 108353880,
+      "length_bp": 115
+    },
+    {
+      "exon_number": 61,
+      "exon_id": "ENSE00004021502",
+      "chromosome": "chr11",
+      "start_1b": 108354811,
+      "end_1b": 108354874,
+      "length_bp": 64
+    },
+    {
+      "exon_number": 62,
+      "exon_id": "ENSE00004021447",
+      "chromosome": "chr11",
+      "start_1b": 108365082,
+      "end_1b": 108365218,
+      "length_bp": 137
+    },
+    {
+      "exon_number": 63,
+      "exon_id": "ENSE00004021453",
+      "chromosome": "chr11",
+      "start_1b": 108365325,
+      "end_1b": 108369102,
+      "length_bp": 3778
+    }
+  ],
+  "cds": [
+    {
+      "cds_exon_idx": 1,
+      "transcript_exon_number": 2,
+      "chromosome": "chr11",
+      "start_1b": 108227625,
+      "end_1b": 108227696,
+      "length_bp": 72
+    },
+    {
+      "cds_exon_idx": 2,
+      "transcript_exon_number": 3,
+      "chromosome": "chr11",
+      "start_1b": 108227776,
+      "end_1b": 108227888,
+      "length_bp": 113
+    },
+    {
+      "cds_exon_idx": 3,
+      "transcript_exon_number": 4,
+      "chromosome": "chr11",
+      "start_1b": 108229178,
+      "end_1b": 108229323,
+      "length_bp": 146
+    },
+    {
+      "cds_exon_idx": 4,
+      "transcript_exon_number": 5,
+      "chromosome": "chr11",
+      "start_1b": 108235670,
+      "end_1b": 108235834,
+      "length_bp": 165
+    },
+    {
+      "cds_exon_idx": 5,
+      "transcript_exon_number": 6,
+      "chromosome": "chr11",
+      "start_1b": 108243953,
+      "end_1b": 108244118,
+      "length_bp": 166
+    },
+    {
+      "cds_exon_idx": 6,
+      "transcript_exon_number": 7,
+      "chromosome": "chr11",
+      "start_1b": 108244788,
+      "end_1b": 108245026,
+      "length_bp": 239
+    },
+    {
+      "cds_exon_idx": 7,
+      "transcript_exon_number": 8,
+      "chromosome": "chr11",
+      "start_1b": 108246964,
+      "end_1b": 108247127,
+      "length_bp": 164
+    },
+    {
+      "cds_exon_idx": 8,
+      "transcript_exon_number": 9,
+      "chromosome": "chr11",
+      "start_1b": 108248933,
+      "end_1b": 108249102,
+      "length_bp": 170
+    },
+    {
+      "cds_exon_idx": 9,
+      "transcript_exon_number": 10,
+      "chromosome": "chr11",
+      "start_1b": 108250701,
+      "end_1b": 108251072,
+      "length_bp": 372
+    },
+    {
+      "cds_exon_idx": 10,
+      "transcript_exon_number": 11,
+      "chromosome": "chr11",
+      "start_1b": 108251837,
+      "end_1b": 108252031,
+      "length_bp": 195
+    },
+    {
+      "cds_exon_idx": 11,
+      "transcript_exon_number": 12,
+      "chromosome": "chr11",
+      "start_1b": 108252817,
+      "end_1b": 108252912,
+      "length_bp": 96
+    },
+    {
+      "cds_exon_idx": 12,
+      "transcript_exon_number": 13,
+      "chromosome": "chr11",
+      "start_1b": 108253814,
+      "end_1b": 108254039,
+      "length_bp": 226
+    },
+    {
+      "cds_exon_idx": 13,
+      "transcript_exon_number": 14,
+      "chromosome": "chr11",
+      "start_1b": 108256215,
+      "end_1b": 108256340,
+      "length_bp": 126
+    },
+    {
+      "cds_exon_idx": 14,
+      "transcript_exon_number": 15,
+      "chromosome": "chr11",
+      "start_1b": 108257481,
+      "end_1b": 108257606,
+      "length_bp": 126
+    },
+    {
+      "cds_exon_idx": 15,
+      "transcript_exon_number": 16,
+      "chromosome": "chr11",
+      "start_1b": 108258986,
+      "end_1b": 108259075,
+      "length_bp": 90
+    },
+    {
+      "cds_exon_idx": 16,
+      "transcript_exon_number": 17,
+      "chromosome": "chr11",
+      "start_1b": 108267171,
+      "end_1b": 108267342,
+      "length_bp": 172
+    },
+    {
+      "cds_exon_idx": 17,
+      "transcript_exon_number": 18,
+      "chromosome": "chr11",
+      "start_1b": 108268410,
+      "end_1b": 108268609,
+      "length_bp": 200
+    },
+    {
+      "cds_exon_idx": 18,
+      "transcript_exon_number": 19,
+      "chromosome": "chr11",
+      "start_1b": 108271064,
+      "end_1b": 108271146,
+      "length_bp": 83
+    },
+    {
+      "cds_exon_idx": 19,
+      "transcript_exon_number": 20,
+      "chromosome": "chr11",
+      "start_1b": 108271251,
+      "end_1b": 108271406,
+      "length_bp": 156
+    },
+    {
+      "cds_exon_idx": 20,
+      "transcript_exon_number": 21,
+      "chromosome": "chr11",
+      "start_1b": 108272532,
+      "end_1b": 108272607,
+      "length_bp": 76
+    },
+    {
+      "cds_exon_idx": 21,
+      "transcript_exon_number": 22,
+      "chromosome": "chr11",
+      "start_1b": 108272722,
+      "end_1b": 108272852,
+      "length_bp": 131
+    },
+    {
+      "cds_exon_idx": 22,
+      "transcript_exon_number": 23,
+      "chromosome": "chr11",
+      "start_1b": 108279491,
+      "end_1b": 108279608,
+      "length_bp": 118
+    },
+    {
+      "cds_exon_idx": 23,
+      "transcript_exon_number": 24,
+      "chromosome": "chr11",
+      "start_1b": 108280995,
+      "end_1b": 108281168,
+      "length_bp": 174
+    },
+    {
+      "cds_exon_idx": 24,
+      "transcript_exon_number": 25,
+      "chromosome": "chr11",
+      "start_1b": 108282710,
+      "end_1b": 108282879,
+      "length_bp": 170
+    },
+    {
+      "cds_exon_idx": 25,
+      "transcript_exon_number": 26,
+      "chromosome": "chr11",
+      "start_1b": 108284227,
+      "end_1b": 108284473,
+      "length_bp": 247
+    },
+    {
+      "cds_exon_idx": 26,
+      "transcript_exon_number": 27,
+      "chromosome": "chr11",
+      "start_1b": 108287600,
+      "end_1b": 108287715,
+      "length_bp": 116
+    },
+    {
+      "cds_exon_idx": 27,
+      "transcript_exon_number": 28,
+      "chromosome": "chr11",
+      "start_1b": 108288977,
+      "end_1b": 108289103,
+      "length_bp": 127
+    },
+    {
+      "cds_exon_idx": 28,
+      "transcript_exon_number": 29,
+      "chromosome": "chr11",
+      "start_1b": 108289602,
+      "end_1b": 108289801,
+      "length_bp": 200
+    },
+    {
+      "cds_exon_idx": 29,
+      "transcript_exon_number": 30,
+      "chromosome": "chr11",
+      "start_1b": 108292619,
+      "end_1b": 108292793,
+      "length_bp": 175
+    },
+    {
+      "cds_exon_idx": 30,
+      "transcript_exon_number": 31,
+      "chromosome": "chr11",
+      "start_1b": 108293313,
+      "end_1b": 108293477,
+      "length_bp": 165
+    },
+    {
+      "cds_exon_idx": 31,
+      "transcript_exon_number": 32,
+      "chromosome": "chr11",
+      "start_1b": 108294927,
+      "end_1b": 108295059,
+      "length_bp": 133
+    },
+    {
+      "cds_exon_idx": 32,
+      "transcript_exon_number": 33,
+      "chromosome": "chr11",
+      "start_1b": 108297287,
+      "end_1b": 108297382,
+      "length_bp": 96
+    },
+    {
+      "cds_exon_idx": 33,
+      "transcript_exon_number": 34,
+      "chromosome": "chr11",
+      "start_1b": 108299714,
+      "end_1b": 108299885,
+      "length_bp": 172
+    },
+    {
+      "cds_exon_idx": 34,
+      "transcript_exon_number": 35,
+      "chromosome": "chr11",
+      "start_1b": 108301648,
+      "end_1b": 108301789,
+      "length_bp": 142
+    },
+    {
+      "cds_exon_idx": 35,
+      "transcript_exon_number": 36,
+      "chromosome": "chr11",
+      "start_1b": 108302853,
+      "end_1b": 108303029,
+      "length_bp": 177
+    },
+    {
+      "cds_exon_idx": 36,
+      "transcript_exon_number": 37,
+      "chromosome": "chr11",
+      "start_1b": 108304675,
+      "end_1b": 108304852,
+      "length_bp": 178
+    },
+    {
+      "cds_exon_idx": 37,
+      "transcript_exon_number": 38,
+      "chromosome": "chr11",
+      "start_1b": 108307897,
+      "end_1b": 108307984,
+      "length_bp": 88
+    },
+    {
+      "cds_exon_idx": 38,
+      "transcript_exon_number": 39,
+      "chromosome": "chr11",
+      "start_1b": 108310160,
+      "end_1b": 108310315,
+      "length_bp": 156
+    },
+    {
+      "cds_exon_idx": 39,
+      "transcript_exon_number": 40,
+      "chromosome": "chr11",
+      "start_1b": 108312411,
+      "end_1b": 108312498,
+      "length_bp": 88
+    },
+    {
+      "cds_exon_idx": 40,
+      "transcript_exon_number": 41,
+      "chromosome": "chr11",
+      "start_1b": 108315823,
+      "end_1b": 108315911,
+      "length_bp": 89
+    },
+    {
+      "cds_exon_idx": 41,
+      "transcript_exon_number": 42,
+      "chromosome": "chr11",
+      "start_1b": 108316011,
+      "end_1b": 108316113,
+      "length_bp": 103
+    },
+    {
+      "cds_exon_idx": 42,
+      "transcript_exon_number": 43,
+      "chromosome": "chr11",
+      "start_1b": 108317373,
+      "end_1b": 108317521,
+      "length_bp": 149
+    },
+    {
+      "cds_exon_idx": 43,
+      "transcript_exon_number": 44,
+      "chromosome": "chr11",
+      "start_1b": 108319954,
+      "end_1b": 108320058,
+      "length_bp": 105
+    },
+    {
+      "cds_exon_idx": 44,
+      "transcript_exon_number": 45,
+      "chromosome": "chr11",
+      "start_1b": 108321301,
+      "end_1b": 108321420,
+      "length_bp": 120
+    },
+    {
+      "cds_exon_idx": 45,
+      "transcript_exon_number": 46,
+      "chromosome": "chr11",
+      "start_1b": 108325310,
+      "end_1b": 108325544,
+      "length_bp": 235
+    },
+    {
+      "cds_exon_idx": 46,
+      "transcript_exon_number": 47,
+      "chromosome": "chr11",
+      "start_1b": 108326058,
+      "end_1b": 108326225,
+      "length_bp": 168
+    },
+    {
+      "cds_exon_idx": 47,
+      "transcript_exon_number": 48,
+      "chromosome": "chr11",
+      "start_1b": 108327645,
+      "end_1b": 108327758,
+      "length_bp": 114
+    },
+    {
+      "cds_exon_idx": 48,
+      "transcript_exon_number": 49,
+      "chromosome": "chr11",
+      "start_1b": 108329021,
+      "end_1b": 108329238,
+      "length_bp": 218
+    },
+    {
+      "cds_exon_idx": 49,
+      "transcript_exon_number": 50,
+      "chromosome": "chr11",
+      "start_1b": 108330214,
+      "end_1b": 108330421,
+      "length_bp": 208
+    },
+    {
+      "cds_exon_idx": 50,
+      "transcript_exon_number": 51,
+      "chromosome": "chr11",
+      "start_1b": 108331444,
+      "end_1b": 108331557,
+      "length_bp": 114
+    },
+    {
+      "cds_exon_idx": 51,
+      "transcript_exon_number": 52,
+      "chromosome": "chr11",
+      "start_1b": 108331879,
+      "end_1b": 108332037,
+      "length_bp": 159
+    },
+    {
+      "cds_exon_idx": 52,
+      "transcript_exon_number": 53,
+      "chromosome": "chr11",
+      "start_1b": 108332762,
+      "end_1b": 108332900,
+      "length_bp": 139
+    },
+    {
+      "cds_exon_idx": 53,
+      "transcript_exon_number": 54,
+      "chromosome": "chr11",
+      "start_1b": 108333886,
+      "end_1b": 108333968,
+      "length_bp": 83
+    },
+    {
+      "cds_exon_idx": 54,
+      "transcript_exon_number": 55,
+      "chromosome": "chr11",
+      "start_1b": 108334969,
+      "end_1b": 108335109,
+      "length_bp": 141
+    },
+    {
+      "cds_exon_idx": 55,
+      "transcript_exon_number": 56,
+      "chromosome": "chr11",
+      "start_1b": 108335845,
+      "end_1b": 108335961,
+      "length_bp": 117
+    },
+    {
+      "cds_exon_idx": 56,
+      "transcript_exon_number": 57,
+      "chromosome": "chr11",
+      "start_1b": 108343222,
+      "end_1b": 108343371,
+      "length_bp": 150
+    },
+    {
+      "cds_exon_idx": 57,
+      "transcript_exon_number": 58,
+      "chromosome": "chr11",
+      "start_1b": 108345743,
+      "end_1b": 108345908,
+      "length_bp": 166
+    },
+    {
+      "cds_exon_idx": 58,
+      "transcript_exon_number": 59,
+      "chromosome": "chr11",
+      "start_1b": 108347279,
+      "end_1b": 108347365,
+      "length_bp": 87
+    },
+    {
+      "cds_exon_idx": 59,
+      "transcript_exon_number": 60,
+      "chromosome": "chr11",
+      "start_1b": 108353766,
+      "end_1b": 108353880,
+      "length_bp": 115
+    },
+    {
+      "cds_exon_idx": 60,
+      "transcript_exon_number": 61,
+      "chromosome": "chr11",
+      "start_1b": 108354811,
+      "end_1b": 108354874,
+      "length_bp": 64
+    },
+    {
+      "cds_exon_idx": 61,
+      "transcript_exon_number": 62,
+      "chromosome": "chr11",
+      "start_1b": 108365082,
+      "end_1b": 108365218,
+      "length_bp": 137
+    },
+    {
+      "cds_exon_idx": 62,
+      "transcript_exon_number": 63,
+      "chromosome": "chr11",
+      "start_1b": 108365325,
+      "end_1b": 108365508,
+      "length_bp": 184
+    }
+  ]
+}

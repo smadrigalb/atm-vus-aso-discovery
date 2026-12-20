@@ -1,0 +1,289 @@
+[
+  {
+    "variant_id": "220483",
+    "title": "NM_000051.4(ATM):c.3994-159A>G",
+    "clinical_significance": "Pathogenic/Likely pathogenic",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "3021",
+    "title": "NM_000051.4(ATM):c.5763-1050A>G",
+    "clinical_significance": "Pathogenic",
+    "review_status": "reviewed by expert panel",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "449346",
+    "title": "NM_000051.4(ATM):c.7865C>T (p.Ala2622Val)",
+    "clinical_significance": "Pathogenic/Likely pathogenic",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "1253165",
+    "title": "NM_000051.4(ATM):c.3402+329A>T",
+    "clinical_significance": "Benign",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "1730083",
+    "title": "NM_000051.4(ATM):c.331+2800A>G",
+    "clinical_significance": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "4854718",
+    "title": "NM_000051.4(ATM):c.331+2857A>C",
+    "clinical_significance": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "3221553",
+    "title": "NM_000051.4(ATM):c.496+170T>C",
+    "clinical_significance": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "3131075",
+    "title": "NM_000051.4(ATM):c.497-3809A>G",
+    "clinical_significance": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "825336",
+    "title": "NM_000051.4(ATM):c.497-2661A>G",
+    "clinical_significance": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "3131078",
+    "title": "NM_000051.4(ATM):c.663-23T>G",
+    "clinical_significance": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "2587789",
+    "title": "NM_000051.4(ATM):c.1607+162A>G",
+    "clinical_significance": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "1486666",
+    "title": "NM_000051.4(ATM):c.1899-123A>G",
+    "clinical_significance": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "429070",
+    "title": "NM_000051.4(ATM):c.2639-384A>G",
+    "clinical_significance": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "1686476",
+    "title": "NM_000051.4(ATM):c.2639-21A>G",
+    "clinical_significance": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "1736787",
+    "title": "NM_000051.4(ATM):c.3994-162G>A",
+    "clinical_significance": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "3451117",
+    "title": "NM_000051.4(ATM):c.3994-161G>C",
+    "clinical_significance": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "1332207",
+    "title": "NM_000051.4(ATM):c.3994-160T>C",
+    "clinical_significance": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "2679756",
+    "title": "NM_000051.4(ATM):c.5005+86T>A",
+    "clinical_significance": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "2562583",
+    "title": "NM_000051.4(ATM):c.5675-27C>A",
+    "clinical_significance": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "1696413",
+    "title": "NM_000051.4(ATM):c.5763-1056G>A",
+    "clinical_significance": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "3068446",
+    "title": "NM_000051.4(ATM):c.8152-260G>A",
+    "clinical_significance": "Uncertain significance",
+    "review_status": "no assertion criteria provided",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "3131080",
+    "title": "NM_000051.4(ATM):c.8584+607A>G",
+    "clinical_significance": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "3131081",
+    "title": "NM_000051.4(ATM):c.8585-364A>G",
+    "clinical_significance": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "802727",
+    "title": "NM_000051.4(ATM):c.513C>T (p.Tyr171=)",
+    "clinical_significance": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "920659",
+    "title": "NM_000051.4(ATM):c.990A>T (p.Gly330=)",
+    "clinical_significance": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "3624657",
+    "title": "NM_000051.4(ATM):c.2169G>A (p.Val723=)",
+    "clinical_significance": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "219452",
+    "title": "NM_000051.4(ATM):c.3489C>T (p.Ser1163=)",
+    "clinical_significance": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "1743823",
+    "title": "NM_000051.4(ATM):c.4887G>A (p.Val1629=)",
+    "clinical_significance": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "482724",
+    "title": "NM_000051.4(ATM):c.5556A>G (p.Gln1852=)",
+    "clinical_significance": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "233372",
+    "title": "NM_000051.4(ATM):c.5703G>A (p.Leu1901=)",
+    "clinical_significance": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "1752231",
+    "title": "NM_000051.4(ATM):c.6213G>A (p.Leu2071=)",
+    "clinical_significance": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "1760897",
+    "title": "NM_000051.4(ATM):c.7851C>G (p.Val2617=)",
+    "clinical_significance": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "2587792",
+    "title": "NM_000051.4(ATM):c.9153A>T (p.Gly3051=)",
+    "clinical_significance": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "823057",
+    "title": "NM_000051.4(ATM):c.9168G>A (p.Val3056=)",
+    "clinical_significance": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "3131071",
+    "title": "NM_000051.4(ATM):c.332-11T>G",
+    "clinical_significance": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "4709302",
+    "title": "NM_000051.4(ATM):c.1608-13T>A",
+    "clinical_significance": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "1002951",
+    "title": "NM_000051.4(ATM):c.4110-10A>G",
+    "clinical_significance": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "1368786",
+    "title": "NM_000051.4(ATM):c.5675-10T>A",
+    "clinical_significance": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "1302920",
+    "title": "NM_000051.4(ATM):c.6573-15T>G",
+    "clinical_significance": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "1444245",
+    "title": "NM_000051.4(ATM):c.7630-18A>G",
+    "clinical_significance": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "variation_type": "single nucleotide variant"
+  },
+  {
+    "variant_id": "2754502",
+    "title": "NM_000051.4(ATM):c.8787-13T>A",
+    "clinical_significance": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "variation_type": "single nucleotide variant"
+  }
+]

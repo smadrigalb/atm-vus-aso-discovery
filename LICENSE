@@ -1,0 +1,64 @@
+MIT License (Source Code & Genomic Reference)
+
+Copyright (c) 2026 Sergio Madrigal (Independent Researcher)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+FILE-BY-FILE LICENSE SCOPE & THIRD-PARTY TERMS NOTICE (IMPORTANT)
+================================================================================
+1. Files released under the MIT License above (code & reference only):
+   - `scripts/` (all 11 standalone Python scripts)
+   - `data/reference/atm_mane_select_grch38.json` (Ensembl/GENCODE 1-based ref)
+
+2. Screening outputs & derived results (NOT relicensed under MIT; strictly
+   NON-COMMERCIAL ACADEMIC RESEARCH USE ONLY):
+   - The entire `results/` directory — including Layer 1 AlphaGenome-derived
+     summaries and figures (`results/calibration_summary.json`,
+     `results/finalist_variants_summary.tsv`,
+     `results/atm_novelty_and_clinical_audit.*`,
+     `results/atm_finalist_forensic_dossier.json`, `results/figures/`), as well
+     as downstream Layer 2 verification tables (`results/layer2/`,
+     `results/finalist_aso_candidates.tsv`, `results/offtarget_blast/`).
+     Although Layer 2 splice-physics (Ri PWM), 3,056-aa CDS/PTC/NMD
+     reconstructions, and GGGenome/Ensembl/BLAST off-target audits are open,
+     deterministic methods containing zero AlphaGenome numerical columns, their
+     target coordinates and candidate lists were prioritized from Layer 1
+     AlphaGenome outputs and are therefore conservatively restricted to
+     non-commercial academic research use only.
+   - AlphaGenome Layer 1 scores, junction metrics, and embedded figures appearing
+     within `README.md`, `DOSSIER.md`, and `outreach/OUTREACH_EMAILS.md` are
+     explicitly excluded from the MIT grant above.
+   - Excluded bulk intermediates (`data/alphagenome/`, `results/atm_avi_merged.*`)
+   All AlphaGenome predictions and downstream derivatives are governed strictly
+   by Google DeepMind's AlphaGenome Terms of Service
+   (https://alphagenome.google/terms) for NON-COMMERCIAL RESEARCH USE ONLY.
+   They must NOT be used for commercial exploitation, clinical diagnosis,
+   medical advice, or training ML models.
+
+3. Third-party public databases & literature referenced:
+   - NCBI ClinVar (public domain / NCBI terms): includes metadata summaries
+     `data/clinvar/atm_clinvar_metadata.json` and `data/clinvar/atm_v2_summary.json`
+   - GENCODE v46 / Ensembl / Europe PMC: https://www.ebi.ac.uk/about/terms-of-use
+   - NCBI BLAST / PubMed: public domain / NCBI terms
+   - gnomAD v4: https://gnomad.broadinstitute.org/policies (ODC Open Database License)
+   - UCSC Genome Browser (hg38 / RepeatMasker) & DBCLS GGGenome (hg38)
+   - Lee et al., Cell 2025 (PMID 40580951; DeepATM): only specific published
+     point metrics for c.2169G>A and c.990A>T are cited; third-party CSV extracts
+     are excluded via `.gitignore` and not redistributed in this repository.

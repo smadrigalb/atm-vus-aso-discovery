@@ -1,0 +1,122 @@
+{
+  "cohort_summary": {
+    "total_scored_snvs": 1438,
+    "n_pos_all": 94,
+    "n_pos_noncanon_and_syn": 54,
+    "n_neg_controls": 270,
+    "n_discovery_total": 1074,
+    "n_discovery_intronic": 778,
+    "n_discovery_synonymous": 227,
+    "n_discovery_utr": 69
+  },
+  "all_positive_vs_benign": {
+    "n_pos": 94,
+    "n_neg": 270,
+    "auroc_avi_phred": 0.986,
+    "auprc_avi_phred": 0.981,
+    "thresholds": {
+      "phred>=15.0": {
+        "TP": 91,
+        "FP": 13,
+        "FN": 3,
+        "TN": 257,
+        "sensitivity": 0.9681,
+        "specificity": 0.9519,
+        "FPR": 0.0481
+      },
+      "phred>=20.0": {
+        "TP": 88,
+        "FP": 2,
+        "FN": 6,
+        "TN": 268,
+        "sensitivity": 0.9362,
+        "specificity": 0.9926,
+        "FPR": 0.0074
+      },
+      "phred>=25.0": {
+        "TP": 68,
+        "FP": 0,
+        "FN": 26,
+        "TN": 270,
+        "sensitivity": 0.7234,
+        "specificity": 1.0,
+        "FPR": 0.0
+      },
+      "phred>=30.0": {
+        "TP": 42,
+        "FP": 0,
+        "FN": 52,
+        "TN": 270,
+        "sensitivity": 0.4468,
+        "specificity": 1.0,
+        "FPR": 0.0
+      },
+      "phred>=35.0": {
+        "TP": 1,
+        "FP": 0,
+        "FN": 93,
+        "TN": 270,
+        "sensitivity": 0.0106,
+        "specificity": 1.0,
+        "FPR": 0.0
+      }
+    },
+    "auroc_fi_splicing": 0.9868,
+    "auprc_fi_splicing": 0.9853
+  },
+  "noncanonical_and_syn_vs_benign": {
+    "n_pos": 54,
+    "n_neg": 270,
+    "auroc_avi_phred": 0.9757,
+    "auprc_avi_phred": 0.956,
+    "thresholds": {
+      "phred>=15.0": {
+        "TP": 51,
+        "FP": 13,
+        "FN": 3,
+        "TN": 257,
+        "sensitivity": 0.9444,
+        "specificity": 0.9519,
+        "FPR": 0.0481
+      },
+      "phred>=20.0": {
+        "TP": 48,
+        "FP": 2,
+        "FN": 6,
+        "TN": 268,
+        "sensitivity": 0.8889,
+        "specificity": 0.9926,
+        "FPR": 0.0074
+      },
+      "phred>=25.0": {
+        "TP": 28,
+        "FP": 0,
+        "FN": 26,
+        "TN": 270,
+        "sensitivity": 0.5185,
+        "specificity": 1.0,
+        "FPR": 0.0
+      },
+      "phred>=30.0": {
+        "TP": 12,
+        "FP": 0,
+        "FN": 42,
+        "TN": 270,
+        "sensitivity": 0.2222,
+        "specificity": 1.0,
+        "FPR": 0.0
+      },
+      "phred>=35.0": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 54,
+        "TN": 270,
+        "sensitivity": 0.0,
+        "specificity": 1.0,
+        "FPR": 0.0
+      }
+    },
+    "auroc_fi_splicing": 0.977,
+    "auprc_fi_splicing": 0.9677
+  }
+}

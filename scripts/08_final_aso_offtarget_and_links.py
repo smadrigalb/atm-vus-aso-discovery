@@ -186,7 +186,9 @@ def simulate_cryptic_cds(full_seq: str, g_start_1b: int, cds_segments: list[dict
     return None
 
 
-def build_atlas_links_standalone(vstr: str, pos_1b: int, exons: list[dict]) -> dict:
+def build_atlas_links_standalone(
+    vstr: str, pos_1b: int, exons: list[dict], cryptic_site_type: str | None = None
+) -> dict:
     """Deterministic, self-contained AlphaGenome Atlas URL builder (zero external plugin dependency)."""
     q_enc = quote(vstr, safe=":")
     variant_url = (
@@ -194,7 +196,7 @@ def build_atlas_links_standalone(vstr: str, pos_1b: int, exons: list[dict]) -> d
         f"?q={q_enc}&m=variant&lItems=avi,section:RNA_SEQ,section:SPLICE_JUNCTIONS,section:SPLICE_SITES"
         f"&f=BIOSAMPLE_NAME:Whole_Blood"
     )
-    # Find bracketing canonical junction window for cerebellum Sashimi track view
+    # Find bracketing canonical intron junction for cerebellum Sashimi track view
     j_start, j_end = int(exons[0]["end_1b"]), int(exons[1]["start_1b"]) - 1
     for i in range(len(exons) - 1):
         s0, e0 = int(exons[i]["end_1b"]), int(exons[i + 1]["start_1b"]) - 1
@@ -202,8 +204,15 @@ def build_atlas_links_standalone(vstr: str, pos_1b: int, exons: list[dict]) -> d
             j_start, j_end = s0, e0
             break
         if int(exons[i]["start_1b"]) <= pos_1b <= int(exons[i]["end_1b"]):
-            j_start = int(exons[max(0, i - 1)]["end_1b"])
-            j_end = int(exons[min(len(exons) - 1, i + 1)]["start_1b"]) - 1
+            if cryptic_site_type == "3SS_ACCEPTOR" and i > 0:
+                j_start = int(exons[i - 1]["end_1b"])
+                j_end = int(exons[i]["start_1b"]) - 1
+            elif cryptic_site_type == "5SS_DONOR" and i + 1 < len(exons):
+                j_start = int(exons[i]["end_1b"])
+                j_end = int(exons[i + 1]["start_1b"]) - 1
+            else:
+                j_start = int(exons[max(0, i - 1)]["end_1b"])
+                j_end = int(exons[min(len(exons) - 1, i + 1)]["start_1b"]) - 1
             break
     scores = (
         f"{q_enc}:SPLICE_JUNCTIONS:junction_UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:{j_start}:{j_end},"
@@ -344,7 +353,10 @@ def main():
                 "core_16mer_hits_in_atm_wt": full_seq.count(a["target_sense_5to3"][2:18]),
             })
 
-        links = build_atlas_links_standalone(vstr, pos, ref["exons"])
+        links = build_atlas_links_standalone(
+            vstr, pos, ref["exons"],
+            cryptic_site_type=(cryptic_nmd.get("cryptic_site_type") if cryptic_nmd else None),
+        )
 
         item = {
             "clinvar_id": cid,

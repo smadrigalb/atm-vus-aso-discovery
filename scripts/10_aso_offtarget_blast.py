@@ -23,10 +23,15 @@ Key integrity guarantees:
      (distinguishing canonical protein_coding exons from non-canonical exon-intron boundaries such
      as TESPA1 [4/19 bp] and `retained_intron` transcripts such as FASTKD2 ENST00000487777).
   4. Exact base-by-base edit-distance parsing of NCBI BLAST `blastn-short` (`word_size=7`,
-     heuristic top 200 hits/query) on human `refseq_rna`: computes `total_edits = (alen - ident - gaps)
-     + gaps + unaligned` verified character-by-character against `Hsp_qseq` vs `Hsp_hseq`, separating
-     `0mm`, `1mm_sub`, `1nt_bulge`, `2mm_sub`, and `2edit_gap` (1sub+1gap, e.g., PTPN3 and NFASC).
-     Zero cross-contamination / artificial injection of genomic hits into RefSeq RNA columns.
+     heuristic top 200 hits/query) on human `refseq_rna`: computes exact alignment edits
+     character-by-character against `Hsp_qseq` vs `Hsp_hseq`, AND performs lossless
+     semi-global Levenshtein rescue `(min_edits, min_gaps)` over NCBI `efetch` flanking
+     transcript windows for EVERY soft-clipped `Plus/Plus` non-ATM HSP where
+     `q_span >= 13` and `(internal_mm + gaps + clipped_sides) <= 2` (recovering terminal
+     indels that `blastn-short` clips due to gap penalties, e.g., `CXXC5 XM_047417302.1`
+     1-nt bulge on `ATM-3131075-ASO2`, plus `edit = 2` hits such as `FAR2`, `BMP2K`,
+     `PEA15`, `CECR7`, `MRRF`, `CHRM3`). Zero cross-contamination / artificial injection
+     of genomic hits into RefSeq RNA columns.
 """
 
 import json
@@ -150,33 +155,101 @@ def run_ncbi_refseq_rna_blast(fasta_path: Path, out_xml: Path) -> None:
     print(f"Saved clean 13-query RefSeq RNA BLAST XML: {out_xml} ({len(res.text)//1024} KB)", flush=True)
 
 
-def parse_refseq_rna_xml_exact(xml_path: Path, expected_seqs: dict[str, str]) -> dict[str, dict]:
+def semiglobal_edit_and_gaps(query: str, subject: str) -> tuple[int, int]:
     """
-    Parse NCBI BLAST human `refseq_rna` XML with mathematically exact base-by-base edit distance:
+    Exact semi-global Levenshtein DP aligning the full `query` to any substring of `subject`.
+    Minimizes `(edit_distance, gap_count)` lexicographically so equal-edit ties prefer
+    substitutions over indels deterministically.
+    """
+    m, n = len(query), len(subject)
+    prev = [(0, 0)] * (n + 1)
+    for i in range(1, m + 1):
+        curr = [(i, i)] + [(0, 0)] * n
+        qi = query[i - 1]
+        for j in range(1, n + 1):
+            sub_e, sub_g = prev[j - 1]
+            c_sub = (sub_e + (0 if qi == subject[j - 1] else 1), sub_g)
+            c_del = (prev[j][0] + 1, prev[j][1] + 1)
+            c_ins = (curr[j - 1][0] + 1, curr[j - 1][1] + 1)
+            curr[j] = min(c_sub, c_del, c_ins)
+        prev = curr
+    return min(prev)
+
+
+def fetch_ncbi_nuccore_fasta_batch(accessions: list[str], batch_size: int = 80) -> dict[str, str]:
+    """Batch-fetch RefSeq RNA FASTA sequences from NCBI E-utilities with retry and base-accession indexing."""
+    seqs: dict[str, str] = {}
+    uniq = sorted(set(accessions))
+    for i in range(0, len(uniq), batch_size):
+        batch = uniq[i:i + batch_size]
+        for attempt in range(4):
+            r = requests.get(
+                "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi",
+                params={"db": "nuccore", "id": ",".join(batch), "rettype": "fasta", "retmode": "text"},
+                timeout=90,
+            )
+            if r.status_code == 200 and ">" in r.text:
+                cur_acc = None
+                buf: list[str] = []
+                for line in r.text.splitlines():
+                    if line.startswith(">"):
+                        if cur_acc:
+                            seq = "".join(buf).upper()
+                            seqs[cur_acc] = seq
+                            seqs[cur_acc.split(".")[0]] = seq
+                        cur_acc = line[1:].split()[0]
+                        buf = []
+                    elif line.strip():
+                        buf.append(line.strip())
+                if cur_acc:
+                    seq = "".join(buf).upper()
+                    seqs[cur_acc] = seq
+                    seqs[cur_acc.split(".")[0]] = seq
+                time.sleep(0.35)
+                break
+            time.sleep(1.5 * (attempt + 1))
+        else:
+            raise RuntimeError(f"Failed NCBI efetch batch starting at {batch[0]}")
+    missing = [a for a in uniq if a not in seqs and a.split(".")[0] not in seqs]
+    if missing:
+        raise RuntimeError(f"Missing RefSeq sequences after batch efetch: {missing[:10]}")
+    return seqs
+
+
+def parse_refseq_rna_xml_exact(
+    xml_path: Path, expected_seqs: dict[str, str], rescue_softclip: bool = True
+) -> dict[str, dict]:
+    """
+    Parse NCBI BLAST human `refseq_rna` XML with mathematically exact edit distance:
       - Verifies every HSP character-by-character (`sum(a != b) == internal_mm + gaps`).
-      - Verifies `total_edits = internal_mm + gaps + unaligned`.
-      - Strictly separates:
-          * 0mm:       total_edits == 0
-          * 1mm_sub:   total_edits == 1 and gaps == 0
-          * 1nt_bulge: total_edits == 1 and gaps == 1
-          * 2mm_sub:   total_edits == 2 and gaps == 0
-          * 2edit_gap: total_edits == 2 and gaps >= 1 (e.g., 1 substitution + 1 gap)
+      - For unclipped HSPs (`unaligned == 0`), classifies directly by `(internal_mm + gaps, gaps)`.
+      - For soft-clipped `Plus/Plus` non-ATM HSPs (`unaligned >= 1`, `q_span >= 13`, and
+        `internal_mm + gaps + clipped_sides <= 2`), fetches flanking RefSeq sequence via NCBI
+        `efetch` and computes exact semi-global Levenshtein `(min_edits, min_gaps)` so terminal
+        indels/substitutions clipped by `blastn-short` penalties are never missed.
     """
     root = ET.fromstring(xml_path.read_text())
     per_q = {}
+    softclip_tasks = []
+
     for it in root.findall(".//Iteration"):
         qid = (it.findtext("Iteration_query-def") or "").strip()
         qlen = int(it.findtext("Iteration_query-len") or 20)
         assert qlen == 20, f"Unexpected query length {qlen} for {qid}"
         hits_by_cat = {"0mm": set(), "1mm_sub": set(), "1nt_bulge": set(), "2mm_sub": set(), "2edit_gap": set()}
+        one_edit_tags = set()
         n_hits_total = len(it.findall(".//Hit"))
 
         for hit in it.findall(".//Hit"):
             hdef = hit.findtext("Hit_def") or ""
             if re.search(r"\(ATM\)|ATM serine/threonine kinase", hdef):
                 continue
+            acc = (hit.findtext("Hit_accession") or "").strip()
+            hid = (hit.findtext("Hit_id") or "").strip()
+            m_ver = re.search(r"ref\|([A-Z]{2}_[0-9]+\.[0-9]+)\|", hid)
+            acc_ver = m_ver.group(1) if m_ver else acc
             m_g = re.search(r"\(([A-Za-z0-9\-]+)\)", hdef)
-            gname = m_g.group(1) if m_g else (hit.findtext("Hit_accession") or "?")
+            gname = m_g.group(1) if m_g else acc
 
             for hsp in hit.findall(".//Hsp"):
                 h_from = int(hsp.findtext("Hsp_hit-from") or 0)
@@ -204,23 +277,82 @@ def parse_refseq_rna_xml_exact(xml_path: Path, expected_seqs: dict[str, str]) ->
                 base_diffs = sum(1 for a, b in zip(qseq, hseq) if a != b)
                 assert base_diffs == internal_mm + gaps, f"HSP diff check failed: {qseq} vs {hseq}"
 
-                total_edits = internal_mm + gaps + unaligned
-                if total_edits == 0:
-                    hits_by_cat["0mm"].add(gname)
-                elif total_edits == 1 and gaps == 0:
-                    hits_by_cat["1mm_sub"].add(gname)
-                elif total_edits == 1 and gaps == 1:
-                    hits_by_cat["1nt_bulge"].add(gname)
-                elif total_edits == 2 and gaps == 0:
-                    hits_by_cat["2mm_sub"].add(gname)
-                elif total_edits == 2 and gaps >= 1:
-                    hits_by_cat["2edit_gap"].add(gname)
+                if unaligned == 0:
+                    total_edits = internal_mm + gaps
+                    if total_edits == 0:
+                        hits_by_cat["0mm"].add(gname)
+                    elif total_edits == 1 and gaps == 0:
+                        hits_by_cat["1mm_sub"].add(gname)
+                        one_edit_tags.add(f"{gname}({acc_ver})")
+                    elif total_edits == 1 and gaps == 1:
+                        hits_by_cat["1nt_bulge"].add(gname)
+                        one_edit_tags.add(f"{gname}({acc_ver})")
+                    elif total_edits == 2 and gaps == 0:
+                        hits_by_cat["2mm_sub"].add(gname)
+                    elif total_edits == 2 and gaps >= 1:
+                        hits_by_cat["2edit_gap"].add(gname)
+                else:
+                    clipped_sides = int(q_from > 1) + int(q_to < qlen)
+                    if rescue_softclip and q_span >= 13 and (internal_mm + gaps + clipped_sides) <= 2:
+                        ws = max(1, h_from - (q_from - 1) - 10)
+                        we = h_to + (qlen - q_to) + 10
+                        softclip_tasks.append((qid, gname, acc_ver, ws, we))
+                    else:
+                        total_edits = internal_mm + gaps + unaligned
+                        if total_edits == 1 and gaps == 0:
+                            hits_by_cat["1mm_sub"].add(gname)
+                            one_edit_tags.add(f"{gname}({acc_ver})")
+                        elif total_edits == 1 and gaps == 1:
+                            hits_by_cat["1nt_bulge"].add(gname)
+                            one_edit_tags.add(f"{gname}({acc_ver})")
+                        elif total_edits == 2 and gaps == 0:
+                            hits_by_cat["2mm_sub"].add(gname)
+                        elif total_edits == 2 and gaps >= 1:
+                            hits_by_cat["2edit_gap"].add(gname)
 
         per_q[qid] = {
             "hit_cap_returned": n_hits_total,
-            **{k: sorted(v) for k, v in hits_by_cat.items()},
+            "_sets": hits_by_cat,
+            "_1edit_tags": one_edit_tags,
         }
-    return per_q
+
+    if rescue_softclip and softclip_tasks:
+        uniq_accs = sorted({t[2] for t in softclip_tasks})
+        print(f"Rescuing {len(softclip_tasks)} soft-clipped RefSeq RNA HSPs across {len(uniq_accs)} accessions via semi-global Levenshtein DP...", flush=True)
+        seqs = fetch_ncbi_nuccore_fasta_batch(uniq_accs)
+        for qid, gname, acc_ver, ws, we in softclip_tasks:
+            if qid not in expected_seqs:
+                continue
+            full_s = seqs.get(acc_ver) or seqs[acc_ver.split(".")[0]]
+            sub = full_s[ws - 1:we]
+            ed, gp = semiglobal_edit_and_gaps(expected_seqs[qid], sub)
+            smap = per_q[qid]["_sets"]
+            if ed == 0:
+                smap["0mm"].add(gname)
+            elif ed == 1 and gp == 0:
+                smap["1mm_sub"].add(gname)
+                per_q[qid]["_1edit_tags"].add(f"{gname}({acc_ver})")
+            elif ed == 1 and gp >= 1:
+                smap["1nt_bulge"].add(gname)
+                per_q[qid]["_1edit_tags"].add(f"{gname}({acc_ver})")
+            elif ed == 2 and gp == 0:
+                smap["2mm_sub"].add(gname)
+            elif ed == 2 and gp >= 1:
+                smap["2edit_gap"].add(gname)
+
+    final_q = {}
+    for qid, d in per_q.items():
+        smap = d["_sets"]
+        # Ensure each gene is recorded in its best (lowest-edit) bucket cleanly without double-counting 1-edit genes in 2-edit buckets
+        lower_01 = smap["0mm"] | smap["1mm_sub"] | smap["1nt_bulge"]
+        smap["2mm_sub"] -= lower_01
+        smap["2edit_gap"] -= (lower_01 | smap["2mm_sub"])
+        final_q[qid] = {
+            "hit_cap_returned": d["hit_cap_returned"],
+            "1edit_tags": sorted(d["_1edit_tags"]),
+            **{k: sorted(v) for k, v in smap.items()},
+        }
+    return final_q
 
 
 def query_gggenome_hg38_edit1(sense_target: str) -> tuple[str, list[dict]]:
@@ -348,7 +480,7 @@ def main():
     if not need_blast:
         # Check if cached XML already has exact 13 canonical IDs AND exact sequence match
         try:
-            test_map = parse_refseq_rna_xml_exact(rna_xml, expected_seqs)
+            test_map = parse_refseq_rna_xml_exact(rna_xml, expected_seqs, rescue_softclip=False)
             if set(test_map.keys()) != set(expected_seqs.keys()):
                 need_blast = True
         except AssertionError:
@@ -436,8 +568,14 @@ def main():
             grade = "FAIL_0MM_OFFTARGET"
         elif len(g_1sub) == 0 and len(g_1bulge) == 0 and len(rm["1mm_sub"]) == 0 and len(rm["1nt_bulge"]) == 0:
             grade = "PASS_EXCELLENT (0 off-target 0-mm/1-mm/1-bulge in hg38 primary & RefSeq RNA)"
-        elif len(sense_canon_coding_exon) > 0 or len(rm["1mm_sub"]) > 0 or len(rm["1nt_bulge"]) > 0:
+        elif len(sense_canon_coding_exon) > 0:
             grade = "CAUTION_1EDIT_CANONICAL_CODING_EXON"
+        elif len(rm["1mm_sub"]) > 0 or len(rm["1nt_bulge"]) > 0:
+            grade = (
+                "CAUTION_1EDIT_REFSEQ_RNA_EXON_AND_CODING_INTRON"
+                if len(sense_coding_intron) > 0
+                else "CAUTION_1EDIT_REFSEQ_RNA_EXON"
+            )
         elif len(sense_noncanon_coding_exon) > 0:
             grade = "CAUTION_1EDIT_NONCANON_EXON_BOUNDARY"
         elif len(sense_coding_intron) > 0:
@@ -466,6 +604,7 @@ def main():
             "rna_0mm_genes": len(rm["0mm"]),
             "rna_1mm_sub_genes": len(rm["1mm_sub"]),
             "rna_1nt_bulge_genes": len(rm["1nt_bulge"]),
+            "rna_1edit_list": ";".join(rm["1edit_tags"]) or "NONE",
             "rna_2mm_sub_genes": len(rm["2mm_sub"]),
             "rna_2edit_gap_genes": len(rm["2edit_gap"]),
             "rna_2edit_gap_list": ";".join(rm["2edit_gap"]) or "NONE",
@@ -485,7 +624,7 @@ def main():
         detailed_records.append({
             **row,
             "gggenome_database": gg_db_label,
-            "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+            "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query) + exact semi-global Levenshtein soft-clipping rescue via NCBI efetch",
             "offtarget_hits_detailed": offtarget_hits,
             "atm_wt_hits": atm_wt_hits,
         })
@@ -496,15 +635,24 @@ def main():
             flush=True,
         )
 
-    # Hard unit-test assertions against CRÍTICO-1 and MODERADO-1 regressions!
+    # Hard unit-test assertions against soft-clipping and off-target regressions!
     by_id = {r["aso_id"]: r for r in summary_rows}
     for r in summary_rows:
-        assert r["rna_0mm_genes"] == 0 and r["rna_1mm_sub_genes"] == 0 and r["rna_1nt_bulge_genes"] == 0, (
-            f"Unexpected edit<=1 RefSeq RNA hit on {r['aso_id']}: {r}"
-        )
+        if r["aso_id"] == "ATM-3131075-ASO2":
+            assert r["rna_0mm_genes"] == 0 and r["rna_1mm_sub_genes"] == 0 and r["rna_1nt_bulge_genes"] == 1
+            assert "CXXC5(XM_047417302.1)" in r["rna_1edit_list"]
+            assert r["specificity_grade"] == "CAUTION_1EDIT_REFSEQ_RNA_EXON_AND_CODING_INTRON"
+        else:
+            assert r["rna_0mm_genes"] == 0 and r["rna_1mm_sub_genes"] == 0 and r["rna_1nt_bulge_genes"] == 0, (
+                f"Unexpected edit<=1 RefSeq RNA hit on {r['aso_id']}: {r}"
+            )
     assert "PTPN3" in by_id["ATM-3131080-ASO2"]["rna_2edit_gap_list"]
     assert by_id["ATM-3131080-ASO2"]["specificity_grade"] == "CAUTION_1EDIT_CODING_INTRON"
     assert "NFASC" in by_id["ATM-3131075-ASO2"]["rna_2edit_gap_list"]
+    assert "FAR2" in by_id["ATM-3068446-ASO1"]["rna_2edit_gap_list"]
+    assert "PEA15" in by_id["ATM-3131080-ASO1"]["rna_2edit_gap_list"]
+    assert "MRRF" in by_id["ATM-4854718-ASO1"]["rna_2edit_gap_list"]
+    assert "CHRM3" in by_id["ATM-INT4-SHARED"]["rna_2edit_gap_list"]
     assert by_id["ATM-920659-ASO1"]["aso_seq_5to3"] == "ACCTCTACTTCCTATATGAC"
     assert by_id["ATM-920659-ASO1"]["specificity_grade"].startswith("PASS_EXCELLENT")
     assert by_id["ATM-920659-ASO2"]["aso_seq_5to3"] == "CCTGAAGAATACTTACCTCT"

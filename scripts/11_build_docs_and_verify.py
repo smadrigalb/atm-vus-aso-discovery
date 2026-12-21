@@ -116,8 +116,13 @@ def build_offtarget_table_es() -> str:
             f"**{b['rna_0mm_genes']} / {b['rna_1mm_sub_genes']} / {b['rna_1nt_bulge_genes']} "
             f"/ {b['rna_2mm_sub_genes']} / {b['rna_2edit_gap_genes']}**"
         )
+        rna_notes = []
+        if b.get("rna_1edit_list", "NONE") != "NONE":
+            rna_notes.append(f"1-edit: `{b['rna_1edit_list']}`")
         if b["rna_2edit_gap_list"] != "NONE":
-            rna_s += f" (2-edit gap: `{b['rna_2edit_gap_list']}`)"
+            rna_notes.append(f"2-edit gap: `{b['rna_2edit_gap_list']}`")
+        if rna_notes:
+            rna_s += " (" + "; ".join(rna_notes) + ")"
         g_s = f"**{b['grch38_prim_0mm']} / {b['grch38_prim_1mm_sub']} / {b['grch38_prim_1nt_bulge']}**"
 
         sense_parts = []
@@ -159,8 +164,13 @@ def build_offtarget_table_en() -> str:
             f"**{b['rna_0mm_genes']} / {b['rna_1mm_sub_genes']} / {b['rna_1nt_bulge_genes']} "
             f"/ {b['rna_2mm_sub_genes']} / {b['rna_2edit_gap_genes']}**"
         )
+        rna_notes = []
+        if b.get("rna_1edit_list", "NONE") != "NONE":
+            rna_notes.append(f"edit=1: `{b['rna_1edit_list']}`")
         if b["rna_2edit_gap_list"] != "NONE":
-            rna_s += f" (edit=2: `{b['rna_2edit_gap_list']}`)"
+            rna_notes.append(f"edit=2 gap: `{b['rna_2edit_gap_list']}`")
+        if rna_notes:
+            rna_s += " (" + "; ".join(rna_notes) + ")"
         g_s = f"**{b['grch38_prim_0mm']} / {b['grch38_prim_1mm_sub']} / {b['grch38_prim_1nt_bulge']}**"
         sense_parts = []
         if b["pre_mrna_sense_canon_coding_exon"] != "NONE":
@@ -272,7 +282,7 @@ Todas las variantes siguientes presentan: (i) clasificación actual **Uncertain 
 | **Tier B-1*** | **`{d3131['clinvar_id']}`** | `{d3131['variant']}` | `{d3131['hgvs_c']}` (`{d3131['rsid']}`) | Cáncer hereditario (*Ambry*) | **{d3131['avi_phred']:.2f}** (`{d3131['fi_MERGED_SPLICING']:.3f}`) | **3'ss críptico Int. 4** (`+{d3131['cerebellum']['max_junc_gain']:.2f}` / `{d3131['cerebellum']['canon_loss']:.2f}`) | Extiende Ex. 5 **`+10 nt`**; 3'ss `0.74→9.70` (`+8.96`); {fmt_ptc_es(d3131)} | ⚠️ `(ATTT)n` (GC 20 %) | {fmt_atlas_links(d3131)} |
 | **Tier B-2*** | **`{d267['clinvar_id']}`** | `{d267['variant']}` | `{d267['hgvs_c']}` (`{d267['rsid']}`) | Cáncer familiar mama (*Baylor*) | **{d267['avi_phred']:.2f}** (`{d267['fi_MERGED_SPLICING']:.3f}`) | **5'ss críptico Int. 33** (`+{d267['cerebellum']['max_junc_gain']:.2f}` / `{d267['cerebellum']['canon_loss']:.2f}`) | Extiende Ex. 33 **`+82 nt`**; 5'ss `+4T>A` (`{d267['cryptic_nmd_proof']['motif_ref']}→{d267['cryptic_nmd_proof']['motif_alt']}`); {fmt_ptc_es(d267)} | ⚠️ `Tigger3a` | {fmt_atlas_links(d267)} |
 
-*\\*Variantes marcadas con asterisco solapan parcial o totalmente elementos repetitivos en RepeatMasker; véase la auditoría exacta de especificidad en la Sección 5.*
+*\\*Variantes marcadas con asterisco solapan parcial o totalmente elementos repetitivos en RepeatMasker; véase la auditoría exacta de especificidad en la Sección 5. Nota metodológica de Capa 2: las puntuaciones de contenido de información `Ri` emplean una PWM autónoma de consenso de mamíferos de primer orden (fondo uniforme `0.25`, no MaxEntScan), y la columna `tm_dna_est_c` de `results/finalist_aso_candidates.tsv` es un estimador relativo ADN–ADN en salino (no termodinámica real de dúplex 2'-MOE/PS con ARN).*
 
 ### Evidencia Visual Multimodal en Cerebelo Humano Observado (`UBERON:0002037`, RNA-seq + Uso de Sitio + Arcos Sashimi)
 
@@ -317,15 +327,15 @@ El mismo cribado ciego recuperó de forma independiente **5 variantes aún clasi
 Todas las secuencias (`5'→3'`) han sido verificadas base a base como el complementario reverso exacto de la hebra sentido mutante `(+)` de *ATM* (`GC 40–55 %`, `0` motivos `GGGG`/`CCCC`, `0` CpG, tallo autocomplementario ≤4 pb, sin solapamiento con sitios canónicos de *ATM* `±5 pb`). Los identificadores `aso_id` proceden de una única fuente de verdad (`results/finalist_aso_candidates.tsv`). La especificidad *off-target* se evaluó mediante `scripts/10_aso_offtarget_blast.py` combinando:
 1. **Índice exacto de matriz de sufijos (`GGGenome` sobre `"Human genome, GRCh38/hg38 (Dec, 2013)"`, filtrado a cromosomas primarios `chr1–22, X, Y, M` — secuencias primarias idénticas a `GRCh38.p14 Primary Assembly`, excluyendo parches alternativos y `T2T-CHM13v2.0`):** garantía matemática del 100 % para **todos los hits con distancia de edición ≤ 1** (`0mm`, `1mm` sustitución y `1-nt bulge`, verificado mediante control interno en posición 2 de `ATM-3131080-ASO1`).
 2. **Anotación transcrito-específica en Ensembl GRCh38 (`feature=gene;feature=transcript;feature=exon`):** vincula cada exón solapante a su transcrito padre (`biotype`, `is_canonical`, fracción exacta de solapamiento) y evalúa concordancia de hebra transcrita (`aso_binds_pre_mrna`).
-3. **Cribado complementario heurístico NCBI BLAST `blastn-short` (`word_size=7`, tope 200 hits/consulta) sobre `refseq_rna` humano:** distancia de edición verificada base a base (`Hsp_qseq` vs `Hsp_hseq`), separando `0mm`, `1sub`, `1blg`, `2sub` y `2gap` (`1sub+1gap`, edición = 2), sin mezclar hits genómicos dentro de las columnas de `RefSeq RNA`. En los 13 queries de `blast_refseq_rna_human.xml`, el bitscore en el puesto #200 cae a `24.7–26.5` bits (muy por debajo de cualquier hit de edición ≤ 1, ≥ 31 bits), lo que descarta pérdida de *off-targets* de edición ≤ 1 por saturación del límite de 200 hits.
+3. **Cribado complementario heurístico NCBI BLAST `blastn-short` (`word_size=7`, tope 200 hits/consulta) sobre `refseq_rna` humano con rescate exacto de *soft-clipping*:** distancia de edición verificada base a base (`Hsp_qseq` vs `Hsp_hseq`) más alineación semi-global exacta de Levenshtein sobre ventanas flanqueantes de NCBI `efetch` para todo HSP `Plus/Plus` recortado (`q_span ≥ 13`, `imm + gaps + lados_recortados ≤ 2`), separando `0mm`, `1sub`, `1blg`, `2sub` y `2gap` sin mezclar hits genómicos dentro de las columnas de `RefSeq RNA`. En los 13 queries de `blast_refseq_rna_human.xml`, el bitscore en el puesto #200 cae a `24.7–26.5` bits —muy por debajo de la cota inferior de Karlin–Altschul para cualquier hit de edición ≤ 1 (`≥ 29.2` bits para un *bulge* de deleción de 1 nt, `S = 31`; `≥ 30.1` bits para *bulges* terminales recortados `16/16`)—, descartando pérdida de *off-targets* de edición ≤ 1 por saturación del límite de 200 hits.
 
 {build_offtarget_table_es()}
 
 > [!TIP]
-> **Resumen de selección tras auditoría *off-target* (13/13 ASOs tienen `0 / 0 / 0` a edición ≤ 1 en `RefSeq RNA`):**
-> * **4 secuencias con calificación máxima `PASS_EXCELLENT` (0 *off-targets* de 0 errores, 1 sustitución y 1 *bulge* de 1 nt en todo `hg38` primario y `RefSeq RNA`):** **`ATM-3068446-ASO2`** (alelo-selectivo, NIH UDN A-T `c.8152-260G>A`), **`ATM-3068446-ASO3`** (aceptor 3' PE, NIH UDN A-T `c.8152-260G>A`), **`ATM-3624657-ASO1`** (alelo-selectivo, A-T `c.2169G>A` `p.Val723=`) y **`ATM-920659-ASO1`** (alelo-selectivo, `c.990A>T` `p.Gly330=`, priorizado frente a `ATM-920659-ASO2`, cuyo *bulge* de 1 nt solapa 4/19 pb del borde exón-intrón de una isoforma no canónica de `TESPA1`).
+> **Resumen de selección tras auditoría *off-target* (12/13 ASOs —y el 100 % de los candidatos `PASS_EXCELLENT`, `PASS_VERY_GOOD` y `PASS_GOOD`— tienen `0 / 0 / 0` a edición ≤ 1 en `RefSeq RNA`):**
+> * **4 secuencias con calificación máxima `PASS_EXCELLENT` (0 *off-targets* de 0 errores, 1 sustitución y 1 *bulge* de 1 nt en todo `hg38` primario y `RefSeq RNA`):** **`ATM-3068446-ASO2`** (alelo-selectivo, NIH UDN A-T `c.8152-260G>A`), **`ATM-3068446-ASO3`** (aceptor 3' PE, NIH UDN A-T `c.8152-260G>A`, `0` hits en `RefSeq RNA` incluso a edición 2), **`ATM-3624657-ASO1`** (alelo-selectivo, A-T `c.2169G>A` `p.Val723=`, `0` hits en `RefSeq RNA` incluso a edición 2) y **`ATM-920659-ASO1`** (alelo-selectivo, `c.990A>T` `p.Gly330=`, priorizado frente a `ATM-920659-ASO2`, cuyo *bulge* de 1 nt solapa 4/19 pb del borde exón-intrón de una isoforma no canónica de `TESPA1`).
 > * **1 secuencia `PASS_VERY_GOOD` (0 hits en pre-ARNm transcritos; único hit 1-mm estrictamente intergénico):** **`ATM-4854718-ASO1`** (`c.331+2857A>C`).
-> * **Advertencias transparentes en genes codificantes (intrón / borde no canónico):** `ATM-INT4-SHARED` tiene 1 sustitución intrónica en `AGBL1`; `ATM-3131080-ASO2` tiene 1 sustitución intrónica en `USH2A` (`PTPN3` en RefSeq RNA tiene distancia de edición 2 = `1sub+1gap`), priorizándose **`ATM-3131080-ASO1`**; en `c.497-3809A>G` (`L1MC2`), `ATM-3131075-ASO2` tiene hits de 1 *bulge* en intrón de `CXXC5` y en un transcrito `retained_intron` de `FASTKD2` (`ENST00000487777`, intrónico en la isoforma canónica; `NFASC` en RefSeq RNA es edición 2 = `1sub+1gap`), quedando **`ATM-3131075-ASO3`** como mejor opción (`0` hits en genes codificantes sentido).
+> * **Advertencias transparentes en genes codificantes (exón predicho / intrón / borde no canónico):** `ATM-INT4-SHARED` tiene 1 sustitución intrónica en `AGBL1` (`CHRM3` a edición 2 en `RefSeq RNA`); `ATM-3131080-ASO2` tiene 1 sustitución intrónica en `USH2A` (`PTPN3` a edición 2 = `1sub+1gap`), priorizándose **`ATM-3131080-ASO1`**; en `c.497-3809A>G` (`L1MC2`), `ATM-3131075-ASO2` presenta 1 *bulge* de 1 nt en el exón 5' UTR predicho de `CXXC5` (`XM_047417302.1`, rescatado tras deshacer el *soft-clipping* de BLAST; mismo locus `chr5:139670871-139670889(+)` anotado como intrónico en la isoforma canónica de `CXXC5`), 1 *bulge* en el transcrito `retained_intron` de `FASTKD2` (`ENST00000487777`, intrónico en la isoforma canónica) y `NFASC` a edición 2 (`1sub+1gap`), quedando **`ATM-3131075-ASO3`** como mejor opción (`0` hits en genes codificantes sentido y `0 / 0 / 0 / 0 / 0` en `RefSeq RNA`).
 
 ---
 
@@ -371,7 +381,7 @@ This repository provides a **100% standalone, reproducible, dual-layer computati
 
 ### Two-Layer Architecture
 * **Layer 1 (Deep Long-Range Splicing — Non-Commercial Research):** Exhaustive **AlphaGenome Atlas AVI** scoring across all **{COH['total_scored_snvs']:,} transcribed *ATM* SNVs** ({COH['n_pos_all']} positive controls, {COH['n_neg_controls']} matched benign controls, and 100% of {COH['n_discovery_total']:,} transcribed non-missense VUS/Conflicting SNVs = {COH['n_discovery_intronic']} intronic + {COH['n_discovery_synonymous']} synonymous + {COH['n_discovery_utr']} UTR; 12 non-transcribed upstream promoter VUS excluded), followed by live 1-Mb **AlphaGenome 2** (`predict_variant`: `SPLICE_SITES`, `SPLICE_SITE_USAGE`, `SPLICE_JUNCTIONS`, `RNA_SEQ`) across 41 prioritized variants/controls in **observed human cerebellum** (`UBERON:0002037`) and **observed venous blood** (`UBERON:0013756`).
-* **Layer 2 (100% Open, Standalone & Deterministic Verification):** Direct NCBI ClinVar & gnomAD v4 GraphQL audits (zero silent fallbacks), literal-match PubMed & Europe PMC novelty verification + Lee et al. *Cell* 2025 (`DeepATM`), canonical-dinucleotide (`GT`/`GC` and `AG`) 5'ss/3'ss Information Content (Ri) PWMs, exact 3,056-aa CDS/PTC/NMD translation, UCSC `hg38` RepeatMasker checks, **GGGenome exact suffix-array off-target audit** on primary `hg38` chromosomes (`chr1–22, X, Y, M`, sequence-identical to `GRCh38.p14 Primary Assembly`, 100% recall for edit ≤ 1) with transcript-aware Ensembl GRCh38 annotation, and heuristic NCBI BLAST `blastn-short` (`word_size=7`, top 200 hits/query) on human `refseq_rna`.
+* **Layer 2 (100% Open, Standalone & Deterministic Verification):** Direct NCBI ClinVar & gnomAD v4 GraphQL audits (zero silent fallbacks), literal-match PubMed & Europe PMC novelty verification + Lee et al. *Cell* 2025 (`DeepATM`), standalone first-order mammalian consensus 5'ss/3'ss Information Content (`Ri`) PWMs (uniform `0.25` background, not MaxEntScan; `tm_dna_est_c` in `finalist_aso_candidates.tsv` is a relative unmodified DNA–DNA salt-adjusted proxy rather than 2'-MOE/PS RNA thermodynamics), exact 3,056-aa CDS/PTC/NMD translation, UCSC `hg38` RepeatMasker checks, **GGGenome exact suffix-array off-target audit** on primary `hg38` chromosomes (`chr1–22, X, Y, M`, sequence-identical to `GRCh38.p14 Primary Assembly`, 100% recall for edit ≤ 1) with transcript-aware Ensembl GRCh38 annotation, and heuristic NCBI BLAST `blastn-short` (`word_size=7`, top 200 hits/query) on human `refseq_rna` with exact semi-global Levenshtein rescue of soft-clipped HSPs via NCBI `efetch`.
 
 ---
 
@@ -401,8 +411,8 @@ Benchmark controls recovered at 1-bp precision include **atipeksen** (`c.7865C>T
 4. **`ClinVar 3131075` — `c.497-3809A>G` (`chr11:108240144:A>G`)**: 160 bp frameshifting pseudoexon in Intron 5 (`chr11:108239980-108240139`, 97.1% canonical loss, `168 aa` / PTC codon `169 TAA`, NMD; diverged `L1MC2` locus).
 5. **`ClinVar 3131071` — `c.332-11T>G`** (`+10 nt` Exon 5 extension, `111 aa` / PTC codon `112 TGA`, NMD; AT-rich `(ATTT)n` caveat) and **`ClinVar 2679756` — `c.5005+86T>A`** (`+82 nt` Exon 33 extension, 5'ss `+4T>A` `ACT|GTATGT → ACT|GTAAGT`, `1676 aa` / PTC codon `1677 TGA`, NMD; `Tigger3a` caveat).
 
-### 4. Exact Primary `hg38` (GGGenome + Transcript-Aware Ensembl) & `RefSeq RNA` (BLAST) Off-Target Audit (All 13 Audited ASOs)
-Full machine-readable output: `results/offtarget_blast/flagship_aso_blast_offtarget.tsv` (100% mathematical recall for edit ≤ 1 on primary `hg38` chromosomes `chr1–22, X, Y, M` — sequence-identical to `GRCh38.p14 Primary Assembly` — plus heuristic `blastn-short` human `refseq_rna` verified character-by-character, where rank-#200 bitscores drop to `24.7–26.5` bits well below any edit ≤ 1 hit [≥ 31 bits]; **all 13 ASOs have `0 / 0 / 0` edit ≤ 1 hits in `RefSeq RNA`**):
+### 4. Exact Primary `hg38` (GGGenome + Transcript-Aware Ensembl) & `RefSeq RNA` (BLAST + Soft-Clip Rescue) Off-Target Audit (All 13 Audited ASOs)
+Full machine-readable output: `results/offtarget_blast/flagship_aso_blast_offtarget.tsv` (100% mathematical recall for edit ≤ 1 on primary `hg38` chromosomes `chr1–22, X, Y, M` — sequence-identical to `GRCh38.p14 Primary Assembly` — plus heuristic `blastn-short` human `refseq_rna` verified character-by-character with exact semi-global Levenshtein soft-clipping rescue, where rank-#200 bitscores drop to `24.7–26.5` bits well below any edit ≤ 1 hit [`≥ 29.2` bits for 1-nt deletion bulges, `S = 31`; `≥ 30.1` bits for terminal clipped `16/16` bulges]; **12/13 audited ASOs — and 100% of `PASS_EXCELLENT`, `PASS_VERY_GOOD`, and `PASS_GOOD` candidates — have `0 / 0 / 0` edit ≤ 1 hits in `RefSeq RNA`**; the sole `edit = 1` RefSeq RNA hit is a predicted 5' UTR 1-nt bulge in `CXXC5` [`XM_047417302.1`] on the already-downgraded `CAUTION` window `ATM-3131075-ASO2`):
 
 {build_offtarget_table_en()}
 
@@ -500,11 +510,11 @@ Brief validation summary:
 - Calibrated on {C_ALL['n_pos']} Pathogenic/LP controls (recovering atipeksen c.7865C>T at AVI Phred 31.30 [-64 nt Exon 53 truncation -> 2,623 aa / PTC codon 2624 TAA], UK founder c.5763-1050A>G at 18.44 [137 bp PE], and c.3994-159A>G at 21.22 [112 bp PE]) vs. {C_ALL['n_neg']} matched Benign/LB controls: AUROC = {C_ALL['auroc_avi_phred']:.4f} overall; {C_NC['auroc_avi_phred']:.4f} on non-canonical/synonymous controls ({pct2(c_all_20['specificity'])} specificity at Phred >= 20, {pct2(c_all_25['specificity'])} at Phred >= 25).
 - Blind external validation (5 ASO-amenable ClinVar-lag variants + 1 exon-skipping confirmation): Without prior filtering, the screen independently rediscovered c.6573-15T>G (ClinVar 1302920; still VUS in ClinVar despite Kim et al., Nature 2023), two functionally abnormal synonymous hits from saturation prime editing (Lee et al., Cell 2025, PMID 40580951) — c.2169G>A (p.Val723=, ClinVar 3624657, submitted for Ataxia-Telangiectasia, unlinked to PMID 40580951 in ClinVar; FC_m_ola = {lee_2169['FC_m_ola']:.4f}) and c.990A>T (p.Gly330=, ClinVar 920659; FC_m_ola = {lee_990['FC_m_ola']:.4f}) — two Ambry internal-RNA-corroborated pseudoexons (c.331+2800A>G and c.3994-161G>C), plus exon-skipping variant c.2639-21A>G (ClinVar 1686476, matching Kim et al. Nature 2023 Exon 18 minigene data).
 
-Highest-priority candidates for minigene & ASO screening (gnomAD AC = 0; exact GGGenome hg38 primary + transcript-aware Ensembl + RefSeq RNA off-target audit; 13/13 ASOs have 0/0/0 edit <= 1 hits in RefSeq RNA):
+Highest-priority candidates for minigene & ASO screening (gnomAD AC = 0; exact GGGenome hg38 primary + transcript-aware Ensembl + RefSeq RNA off-target audit with soft-clipping rescue; 12/13 audited ASOs — and 100% of PASS_EXCELLENT, PASS_VERY_GOOD, and PASS_GOOD candidates — have 0/0/0 edit <= 1 hits in RefSeq RNA):
 1. c.8152-260G>A (ClinVar 3068446, chr11:108335585:G>A; UNCHARACTERIZED; submitted by NIH UDN for Ataxia-Telangiectasia): 160 bp Intron 55 pseudoexon (chr11:108335423-108335582, AG..GT, 2,772 aa / PTC codon 2773 TGA, NMD), RepeatMasker UNIQUE; two PASS_EXCELLENT ASOs (0 off-targets at 0-mm, 1-mm sub, and 1-nt bulge genome-wide & in RefSeq RNA): allele-selective ATM-3068446-ASO2 (5'-GCATACTGCAAATACCTGAG-3') and ATM-3068446-ASO3 (5'-CAACTTGCACTATTCAAGGA-3').
 2. c.2169G>A (p.Val723=, ClinVar 3624657, chr11:108256259:G>A; submitted for Ataxia-Telangiectasia; functionally confirmed in Lee et al., Cell 2025, unlinked in ClinVar): resolved here as an Exon 14 cryptic 3' acceptor (-46 nt truncation, +8.96 bits, 718 aa / PTC codon 719 TAA, NMD), RepeatMasker UNIQUE; allele-selective PASS_EXCELLENT ASO ATM-3624657-ASO1 (5'-AAGGACACCTACCAAAAGAC-3', 0 off-targets across primary hg38 & RefSeq RNA).
 3. c.8584+607A>G (ClinVar 3131080, chr11:108346515:A>G; UNCHARACTERIZED): 77 bp Intron 58 pseudoexon (chr11:108346516-108346592, 98.0% canonical loss in cerebellum, 2,882 aa / PTC codon 2883 TGA, NMD); best window ATM-3131080-ASO1 (0 coding-gene sense off-targets).
-4. Shared Intron 4 pseudoexon locus (chr11:108232102-108232207): uncharacterized VUS c.331+2857A>C (ClinVar 4854718, 106 bp PE, 125 aa / PTC codon 126 TGA) shares its 9.54-bit cryptic 5' donor (chr11:108232207) with RNA-confirmed c.331+2800A>G (ClinVar 1730083, 84 bp PE); repeat-free ATM-4854718-ASO1 has 0 transcribed pre-mRNA off-targets, while shared-donor ATM-INT4-SHARED (5'-CTTACATGACCAGCATTGAT-3') has 0 RefSeq RNA hits (0-2 edits) and 1 single-mismatch intronic hit in AGBL1 (explicitly flagged in our table for safety screening).
+4. Shared Intron 4 pseudoexon locus (chr11:108232102-108232207): uncharacterized VUS c.331+2857A>C (ClinVar 4854718, 106 bp PE, 125 aa / PTC codon 126 TGA) shares its 9.54-bit cryptic 5' donor (chr11:108232207) with RNA-confirmed c.331+2800A>G (ClinVar 1730083, 84 bp PE); repeat-free ATM-4854718-ASO1 has 0 transcribed pre-mRNA off-targets, while shared-donor ATM-INT4-SHARED (5'-CTTACATGACCAGCATTGAT-3') has 0 edit <= 1 RefSeq RNA hits (one edit=2 gap hit in CHRM3) and 1 single-mismatch intronic hit in AGBL1 (explicitly flagged in our table for safety screening).
 5. c.990A>T (p.Gly330=, ClinVar 920659; Lee et al., Cell 2025): resolved here as an Exon 8 cryptic 5' donor (-77 nt, 331 aa / PTC codon 332 TAA, NMD) with allele-selective PASS_EXCELLENT ASO ATM-920659-ASO1 (5'-ACCTCTACTTCCTATATGAC-3').
 
 Note: Layer 1 predictions generated with Google DeepMind's AlphaGenome are strictly for non-commercial academic research use only (https://alphagenome.google/terms); all mechanisms and ASO candidates are in silico research predictions requiring experimental minigene/RT-PCR validation and do not constitute clinical or therapeutic advice.
@@ -614,6 +624,7 @@ def run_strict_assertions(strict_release: bool = False):
         "Gln723", "2649", "ATM-INT4-SHARED-ASO", "108223066", "302233",
         "```carousel", home_tok,
         "uniones exón-exón maduras", "n1collaborative.org/contact", "atcp.org/contact-us",
+        "13/13 ASOs", "all 13 ASOs have", "≥ 31 bits", "0 RefSeq RNA hits (0-2 edits)",
     ]
     for fp in files_to_check:
         txt = fp.read_text()
@@ -658,7 +669,11 @@ def run_strict_assertions(strict_release: bool = False):
         assert cand_id_to_seq[aid] == aseq, f"ID/seq mismatch between candidate TSV and off-target TSV for {aid}!"
         assert f">{aid}\n{sense}\n" in fa_txt, f"Missing {aid} in flagship_aso_targets.fasta!"
         assert aid in d_txt and aid in r_txt and aseq in d_txt and aseq in r_txt
-        assert int(r["rna_0mm_genes"]) == 0 and int(r["rna_1mm_sub_genes"]) == 0 and int(r["rna_1nt_bulge_genes"]) == 0
+        if aid == "ATM-3131075-ASO2":
+            assert int(r["rna_0mm_genes"]) == 0 and int(r["rna_1mm_sub_genes"]) == 0 and int(r["rna_1nt_bulge_genes"]) == 1
+            assert "CXXC5(XM_047417302.1)" in r["rna_1edit_list"]
+        else:
+            assert int(r["rna_0mm_genes"]) == 0 and int(r["rna_1mm_sub_genes"]) == 0 and int(r["rna_1nt_bulge_genes"]) == 0
 
     # 5. Check obsolete XMLs removed & pure MIT Layer 2 JSON has zero Layer 1 fields
     assert not (WORKDIR / "results/offtarget_blast/blast_grch38_genome.xml").exists()
@@ -679,8 +694,12 @@ def run_strict_assertions(strict_release: bool = False):
     assert r125["rsid"] == "rs11212579" and int(r125["gnomad_ac"]) > 70000 and float(r125["gnomad_af"]) > 0.50
     r449 = df_fv[df_fv["clinvar_id"] == 449346].iloc[0]
     assert r449["pe_or_delta_nt"] == -64 and r449["truncated_len_aa"] == 2623 and r449["ptc_codon"] == 2624 and r449["ptc_stop_codon"] == "TAA"
+    assert "108332900:108333885" in r449["atlas_track_url"]
     r362 = df_fv[df_fv["clinvar_id"] == 3624657].iloc[0]
     assert r362["hgvs_p"] == "p.Val723=" and r362["tier"] == "VALIDATED_CLINVAR_LAG"
+    assert "108254039:108256214" in r362["atlas_track_url"]
+    r920 = df_fv[df_fv["clinvar_id"] == 920659].iloc[0]
+    assert "108247127:108248932" in r920["atlas_track_url"]
 
     # 7. Check all 6 novel intronic VUS have NOVEL_ZERO_LITERATURE and Ambry RNA-confirmed variants have CLINVAR_FUNCTIONAL_LAG
     df_au = pd.read_csv(WORKDIR / "results/atm_novelty_and_clinical_audit.tsv", sep="\t", dtype=str)

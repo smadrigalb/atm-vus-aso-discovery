@@ -1057,7 +1057,7 @@
     ],
     "atlas_links": {
       "variant_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr11:108256259:G%3EA&m=variant&lItems=avi,section:RNA_SEQ,section:SPLICE_JUNCTIONS,section:SPLICE_SITES&f=BIOSAMPLE_NAME:Whole_Blood",
-      "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr11:108256259:G%3EA&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ&scores=chr11:108256259:G%3EA:SPLICE_JUNCTIONS:junction_UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:108254039:108257480,chr11:108256259:G%3EA:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:0:0,chr11:108256259:G%3EA:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000166323.13:0:0&i=chr11:108222803-108369102"
+      "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr11:108256259:G%3EA&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ&scores=chr11:108256259:G%3EA:SPLICE_JUNCTIONS:junction_UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:108254039:108256214,chr11:108256259:G%3EA:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:0:0,chr11:108256259:G%3EA:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000166323.13:0:0&i=chr11:108222803-108369102"
     },
     "literature": {
       "clinvar_citations": "",
@@ -1196,7 +1196,7 @@
     ],
     "atlas_links": {
       "variant_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr11:108247052:A%3ET&m=variant&lItems=avi,section:RNA_SEQ,section:SPLICE_JUNCTIONS,section:SPLICE_SITES&f=BIOSAMPLE_NAME:Whole_Blood",
-      "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr11:108247052:A%3ET&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ&scores=chr11:108247052:A%3ET:SPLICE_JUNCTIONS:junction_UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:108245026:108248932,chr11:108247052:A%3ET:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:0:0,chr11:108247052:A%3ET:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000166323.13:0:0&i=chr11:108222803-108369102"
+      "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr11:108247052:A%3ET&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ&scores=chr11:108247052:A%3ET:SPLICE_JUNCTIONS:junction_UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:108247127:108248932,chr11:108247052:A%3ET:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:0:0,chr11:108247052:A%3ET:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000166323.13:0:0&i=chr11:108222803-108369102"
     },
     "literature": {
       "clinvar_citations": "40580951",
@@ -1789,7 +1789,7 @@
     ],
     "atlas_links": {
       "variant_url": "https://deepmind.google.com/science/alphagenome/atlas?q=chr11:108332838:C%3ET&m=variant&lItems=avi,section:RNA_SEQ,section:SPLICE_JUNCTIONS,section:SPLICE_SITES&f=BIOSAMPLE_NAME:Whole_Blood",
-      "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr11:108332838:C%3ET&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ&scores=chr11:108332838:C%3ET:SPLICE_JUNCTIONS:junction_UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:108332037:108333885,chr11:108332838:C%3ET:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:0:0,chr11:108332838:C%3ET:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000166323.13:0:0&i=chr11:108222803-108369102"
+      "track_predictions_url": "https://deepmind.google.com/science/alphagenome/atlas/track-predictions?q=chr11:108332838:C%3ET&m=variant&lItems=avi,section:SPLICE_JUNCTIONS,section:RNA_SEQ&scores=chr11:108332838:C%3ET:SPLICE_JUNCTIONS:junction_UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:108332900:108333885,chr11:108332838:C%3ET:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000149311.22:0:0,chr11:108332838:C%3ET:RNA_SEQ:UBERON:0002037%20gtex%20Brain_Cerebellum%20polyA%20plus%20RNA-seq:Unstranded:ENSG00000166323.13:0:0&i=chr11:108222803-108369102"
     },
     "literature": {
       "clinvar_citations": "10330348,14695534,16411093,17389389,18321536,20945614,37091313,9892178",

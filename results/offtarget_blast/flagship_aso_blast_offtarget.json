@@ -10,11 +10,12 @@
     "rna_0mm_genes": 0,
     "rna_1mm_sub_genes": 0,
     "rna_1nt_bulge_genes": 0,
+    "rna_1edit_list": "NONE",
     "rna_2mm_sub_genes": 0,
-    "rna_2edit_gap_genes": 0,
-    "rna_2edit_gap_list": "NONE",
-    "rna_2edit_total_genes": 0,
-    "rna_2edit_list": "NONE",
+    "rna_2edit_gap_genes": 2,
+    "rna_2edit_gap_list": "BMP2K;FAR2",
+    "rna_2edit_total_genes": 2,
+    "rna_2edit_list": "BMP2K;FAR2",
     "grch38_prim_0mm": 0,
     "grch38_prim_1mm_sub": 0,
     "grch38_prim_1nt_bulge": 1,
@@ -25,7 +26,7 @@
     "all_grch38_prim_offtargets": "1nt_bulge@chr8:6217667-6217685(-):ENSG00000253880[lncRNA/intron/binds=Y]",
     "specificity_grade": "PASS_GOOD_LNCRNA_INTRON_ONLY",
     "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
-    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query) + exact semi-global Levenshtein soft-clipping rescue via NCBI efetch",
     "offtarget_hits_detailed": [
       {
         "coord": "chr8:6217667-6217685(-)",
@@ -67,6 +68,7 @@
     "rna_0mm_genes": 0,
     "rna_1mm_sub_genes": 0,
     "rna_1nt_bulge_genes": 0,
+    "rna_1edit_list": "NONE",
     "rna_2mm_sub_genes": 2,
     "rna_2edit_gap_genes": 0,
     "rna_2edit_gap_list": "NONE",
@@ -82,7 +84,7 @@
     "all_grch38_prim_offtargets": "NONE",
     "specificity_grade": "PASS_EXCELLENT (0 off-target 0-mm/1-mm/1-bulge in hg38 primary & RefSeq RNA)",
     "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
-    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query) + exact semi-global Levenshtein soft-clipping rescue via NCBI efetch",
     "offtarget_hits_detailed": [],
     "atm_wt_hits": [
       {
@@ -103,6 +105,7 @@
     "rna_0mm_genes": 0,
     "rna_1mm_sub_genes": 0,
     "rna_1nt_bulge_genes": 0,
+    "rna_1edit_list": "NONE",
     "rna_2mm_sub_genes": 0,
     "rna_2edit_gap_genes": 0,
     "rna_2edit_gap_list": "NONE",
@@ -118,7 +121,7 @@
     "all_grch38_prim_offtargets": "NONE",
     "specificity_grade": "PASS_EXCELLENT (0 off-target 0-mm/1-mm/1-bulge in hg38 primary & RefSeq RNA)",
     "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
-    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query) + exact semi-global Levenshtein soft-clipping rescue via NCBI efetch",
     "offtarget_hits_detailed": [],
     "atm_wt_hits": [
       {
@@ -139,6 +142,7 @@
     "rna_0mm_genes": 0,
     "rna_1mm_sub_genes": 0,
     "rna_1nt_bulge_genes": 0,
+    "rna_1edit_list": "NONE",
     "rna_2mm_sub_genes": 0,
     "rna_2edit_gap_genes": 0,
     "rna_2edit_gap_list": "NONE",
@@ -154,7 +158,7 @@
     "all_grch38_prim_offtargets": "NONE",
     "specificity_grade": "PASS_EXCELLENT (0 off-target 0-mm/1-mm/1-bulge in hg38 primary & RefSeq RNA)",
     "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
-    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query) + exact semi-global Levenshtein soft-clipping rescue via NCBI efetch",
     "offtarget_hits_detailed": [],
     "atm_wt_hits": [
       {
@@ -175,11 +179,12 @@
     "rna_0mm_genes": 0,
     "rna_1mm_sub_genes": 0,
     "rna_1nt_bulge_genes": 0,
+    "rna_1edit_list": "NONE",
     "rna_2mm_sub_genes": 3,
-    "rna_2edit_gap_genes": 0,
-    "rna_2edit_gap_list": "NONE",
-    "rna_2edit_total_genes": 3,
-    "rna_2edit_list": "SMPD4;SMPD4BP;TTC24",
+    "rna_2edit_gap_genes": 2,
+    "rna_2edit_gap_list": "CECR7;PEA15",
+    "rna_2edit_total_genes": 5,
+    "rna_2edit_list": "CECR7;PEA15;SMPD4;SMPD4BP;TTC24",
     "grch38_prim_0mm": 0,
     "grch38_prim_1mm_sub": 1,
     "grch38_prim_1nt_bulge": 1,
@@ -190,7 +195,7 @@
     "all_grch38_prim_offtargets": "1nt_bulge@chr6:45872945-45872963(+):INTERGENIC[intergenic/intergenic/binds=N]; 1mm_sub@chr13:60911754-60911773(+):LINC00378[lncRNA/intron/binds=Y]",
     "specificity_grade": "PASS_GOOD_LNCRNA_INTRON_ONLY",
     "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
-    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query) + exact semi-global Levenshtein soft-clipping rescue via NCBI efetch",
     "offtarget_hits_detailed": [
       {
         "coord": "chr6:45872945-45872963(+)",
@@ -252,6 +257,7 @@
     "rna_0mm_genes": 0,
     "rna_1mm_sub_genes": 0,
     "rna_1nt_bulge_genes": 0,
+    "rna_1edit_list": "NONE",
     "rna_2mm_sub_genes": 0,
     "rna_2edit_gap_genes": 1,
     "rna_2edit_gap_list": "PTPN3",
@@ -267,7 +273,7 @@
     "all_grch38_prim_offtargets": "1mm_sub@chr1:215982049-215982068(-):USH2A[protein_coding/intron/binds=Y]",
     "specificity_grade": "CAUTION_1EDIT_CODING_INTRON",
     "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
-    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query) + exact semi-global Levenshtein soft-clipping rescue via NCBI efetch",
     "offtarget_hits_detailed": [
       {
         "coord": "chr1:215982049-215982068(-)",
@@ -309,11 +315,12 @@
     "rna_0mm_genes": 0,
     "rna_1mm_sub_genes": 0,
     "rna_1nt_bulge_genes": 0,
+    "rna_1edit_list": "NONE",
     "rna_2mm_sub_genes": 0,
-    "rna_2edit_gap_genes": 0,
-    "rna_2edit_gap_list": "NONE",
-    "rna_2edit_total_genes": 0,
-    "rna_2edit_list": "NONE",
+    "rna_2edit_gap_genes": 1,
+    "rna_2edit_gap_list": "CHRM3",
+    "rna_2edit_total_genes": 1,
+    "rna_2edit_list": "CHRM3",
     "grch38_prim_0mm": 0,
     "grch38_prim_1mm_sub": 1,
     "grch38_prim_1nt_bulge": 0,
@@ -324,7 +331,7 @@
     "all_grch38_prim_offtargets": "1mm_sub@chr15:86451251-86451270(+):AGBL1[protein_coding/intron/binds=Y]",
     "specificity_grade": "CAUTION_1EDIT_CODING_INTRON",
     "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
-    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query) + exact semi-global Levenshtein soft-clipping rescue via NCBI efetch",
     "offtarget_hits_detailed": [
       {
         "coord": "chr15:86451251-86451270(+)",
@@ -366,11 +373,12 @@
     "rna_0mm_genes": 0,
     "rna_1mm_sub_genes": 0,
     "rna_1nt_bulge_genes": 0,
+    "rna_1edit_list": "NONE",
     "rna_2mm_sub_genes": 1,
-    "rna_2edit_gap_genes": 0,
-    "rna_2edit_gap_list": "NONE",
-    "rna_2edit_total_genes": 1,
-    "rna_2edit_list": "DSC3",
+    "rna_2edit_gap_genes": 1,
+    "rna_2edit_gap_list": "MRRF",
+    "rna_2edit_total_genes": 2,
+    "rna_2edit_list": "DSC3;MRRF",
     "grch38_prim_0mm": 0,
     "grch38_prim_1mm_sub": 1,
     "grch38_prim_1nt_bulge": 0,
@@ -381,7 +389,7 @@
     "all_grch38_prim_offtargets": "1mm_sub@chr1:228759021-228759040(+):INTERGENIC[intergenic/intergenic/binds=N]",
     "specificity_grade": "PASS_VERY_GOOD (0 transcribed pre-mRNA hits; intergenic/antisense only)",
     "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
-    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query) + exact semi-global Levenshtein soft-clipping rescue via NCBI efetch",
     "offtarget_hits_detailed": [
       {
         "coord": "chr1:228759021-228759040(+)",
@@ -423,6 +431,7 @@
     "rna_0mm_genes": 0,
     "rna_1mm_sub_genes": 0,
     "rna_1nt_bulge_genes": 0,
+    "rna_1edit_list": "NONE",
     "rna_2mm_sub_genes": 1,
     "rna_2edit_gap_genes": 0,
     "rna_2edit_gap_list": "NONE",
@@ -438,7 +447,7 @@
     "all_grch38_prim_offtargets": "NONE",
     "specificity_grade": "PASS_EXCELLENT (0 off-target 0-mm/1-mm/1-bulge in hg38 primary & RefSeq RNA)",
     "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
-    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query) + exact semi-global Levenshtein soft-clipping rescue via NCBI efetch",
     "offtarget_hits_detailed": [],
     "atm_wt_hits": [
       {
@@ -459,6 +468,7 @@
     "rna_0mm_genes": 0,
     "rna_1mm_sub_genes": 0,
     "rna_1nt_bulge_genes": 0,
+    "rna_1edit_list": "NONE",
     "rna_2mm_sub_genes": 0,
     "rna_2edit_gap_genes": 0,
     "rna_2edit_gap_list": "NONE",
@@ -474,7 +484,7 @@
     "all_grch38_prim_offtargets": "1nt_bulge@chr12:54976882-54976900(-):TESPA1[protein_coding/noncanon_coding_exon(ENST00000868658,4/19bp)/binds=Y]",
     "specificity_grade": "CAUTION_1EDIT_NONCANON_EXON_BOUNDARY",
     "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
-    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query) + exact semi-global Levenshtein soft-clipping rescue via NCBI efetch",
     "offtarget_hits_detailed": [
       {
         "coord": "chr12:54976882-54976900(-)",
@@ -516,6 +526,7 @@
     "rna_0mm_genes": 0,
     "rna_1mm_sub_genes": 0,
     "rna_1nt_bulge_genes": 0,
+    "rna_1edit_list": "NONE",
     "rna_2mm_sub_genes": 1,
     "rna_2edit_gap_genes": 0,
     "rna_2edit_gap_list": "NONE",
@@ -531,7 +542,7 @@
     "all_grch38_prim_offtargets": "1nt_bulge@chr8:82425534-82425552(+):ENSG00000254394[lncRNA/intron/binds=Y]; 1mm_sub@chr16:13389096-13389115(+):ENSG00000262801[lncRNA/intron/binds=Y]; 1mm_sub@chr1:185633095-185633114(-):GS1-204I12.4[lncRNA/intron/binds=N]",
     "specificity_grade": "PASS_GOOD_LNCRNA_INTRON_ONLY",
     "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
-    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query) + exact semi-global Levenshtein soft-clipping rescue via NCBI efetch",
     "offtarget_hits_detailed": [
       {
         "coord": "chr8:82425534-82425552(+)",
@@ -612,7 +623,8 @@
     "atm_wt_edit_le1_hits": "0mm_exact@chr11:108240016-108240035(+)",
     "rna_0mm_genes": 0,
     "rna_1mm_sub_genes": 0,
-    "rna_1nt_bulge_genes": 0,
+    "rna_1nt_bulge_genes": 1,
+    "rna_1edit_list": "CXXC5(XM_047417302.1)",
     "rna_2mm_sub_genes": 0,
     "rna_2edit_gap_genes": 1,
     "rna_2edit_gap_list": "NFASC",
@@ -626,9 +638,9 @@
     "pre_mrna_sense_coding_intron": "FASTKD2(protein_coding,retained_intron_tx(ENST00000487777,intronic_in_canonical,19/19bp),1nt_bulge,chr2:206789583-206789601(+)); CXXC5(protein_coding,intron,1nt_bulge,chr5:139670871-139670889(+))",
     "pre_mrna_sense_lncrna_intron": "CALML3-AS1(lncRNA,intron,1mm_sub,chr10:5545383-5545402(-))",
     "all_grch38_prim_offtargets": "1nt_bulge@chr2:160957275-160957293(+):ENSG00000299704[lncRNA/intron/binds=N]; 1nt_bulge@chr2:206789583-206789601(+):ENSG00000299634[lncRNA/intron/binds=N],FASTKD2[protein_coding/retained_intron_tx(ENST00000487777,intronic_in_canonical,19/19bp)/binds=Y]; 1nt_bulge@chr4:6444816-6444834(+):PPP2R2C[protein_coding/intron/binds=N]; 1nt_bulge@chr5:139670871-139670889(+):CXXC5[protein_coding/intron/binds=Y]; 1mm_sub@chr10:5545383-5545402(-):CALML3-AS1[lncRNA/intron/binds=Y]; 1mm_sub@chr13:38757504-38757523(-):FREM2[protein_coding/intron/binds=N]",
-    "specificity_grade": "CAUTION_1EDIT_CODING_INTRON",
+    "specificity_grade": "CAUTION_1EDIT_REFSEQ_RNA_EXON_AND_CODING_INTRON",
     "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
-    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query) + exact semi-global Levenshtein soft-clipping rescue via NCBI efetch",
     "offtarget_hits_detailed": [
       {
         "coord": "chr2:160957275-160957293(+)",
@@ -779,6 +791,7 @@
     "rna_0mm_genes": 0,
     "rna_1mm_sub_genes": 0,
     "rna_1nt_bulge_genes": 0,
+    "rna_1edit_list": "NONE",
     "rna_2mm_sub_genes": 0,
     "rna_2edit_gap_genes": 0,
     "rna_2edit_gap_list": "NONE",
@@ -794,7 +807,7 @@
     "all_grch38_prim_offtargets": "1nt_bulge@chr7:42868836-42868854(+):ENSG00000306193[lncRNA/intron/binds=Y]; 1nt_bulge@chr10:30131913-30131933(+):INTERGENIC[intergenic/intergenic/binds=N]; 1mm_sub@chr11:71509934-71509953(-):NADSYN1[protein_coding/intron/binds=N]",
     "specificity_grade": "PASS_GOOD_LNCRNA_INTRON_ONLY",
     "gggenome_database": "Human genome, GRCh38/hg38 (Dec, 2013)",
-    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query)",
+    "blast_rna_method": "NCBI blastn-short (word_size=7, human refseq_rna, heuristic top 200 hits/query) + exact semi-global Levenshtein soft-clipping rescue via NCBI efetch",
     "offtarget_hits_detailed": [
       {
         "coord": "chr7:42868836-42868854(+)",

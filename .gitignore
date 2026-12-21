@@ -19,3 +19,4 @@ data/alphagenome/
 results/atm_avi_merged.parquet
 results/atm_avi_merged.tsv
 results/offtarget_blast/blast_grch38_genome.xml
+outreach/

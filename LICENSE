@@ -43,8 +43,8 @@ FILE-BY-FILE LICENSE SCOPE & THIRD-PARTY TERMS NOTICE (IMPORTANT)
      AlphaGenome outputs and are therefore conservatively restricted to
      non-commercial academic research use only.
    - AlphaGenome Layer 1 scores, junction metrics, and embedded figures appearing
-     within `README.md`, `DOSSIER.md`, and `outreach/OUTREACH_EMAILS.md` are
-     explicitly excluded from the MIT grant above.
+     within `README.md` and `DOSSIER.md` are explicitly excluded from the MIT
+     grant above.
    - Excluded bulk intermediates (`data/alphagenome/`, `results/atm_avi_merged.*`)
    All AlphaGenome predictions and downstream derivatives are governed strictly
    by Google DeepMind's AlphaGenome Terms of Service

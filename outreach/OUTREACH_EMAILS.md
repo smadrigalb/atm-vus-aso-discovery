@@ -2,7 +2,7 @@
 
 > **Importante antes de enviar ningún correo o crear el Release en Zenodo:**
 > 1. **Sube primero el repositorio a GitHub (`https://github.com/smadrigalb/atm-vus-aso-discovery`) y enlázalo con Zenodo** para generar el **DOI permanente** (`.gitignore` excluye `.env`, `.licenses/`, cachés crudas de APIs, `lee2025_deepatm_check.json` y volcados masivos de AlphaGenome).
-> 2. **Cambia la licencia en Zenodo** de `CC-BY-4.0` a **Custom License** (paso 3 abajo) y sustituye el único marcador pendiente **`[ZENODO_DOI]`** en los 4 correos de abajo por el DOI real antes de enviarlos.
+> 2. **Cambia la licencia en Zenodo** de `CC-BY-4.0` a **Custom License** (paso 3 abajo) antes de enviar los correos (el DOI permanente **`https://doi.org/10.5281/zenodo.25502463`** ya está insertado en los 4 correos).
 > 3. **No adjuntes ficheros pesados** al primer correo; comparte el DOI de Zenodo y el enlace de GitHub.
 
 ---
@@ -34,7 +34,7 @@ As part of an independent, non-commercial screen of all 19,609 ClinVar ATM varia
 
 Note: Layer 1 predictions generated with Google DeepMind's AlphaGenome are strictly for non-commercial academic research use only (https://alphagenome.google/terms). All analyses are strictly in silico, do not constitute clinical diagnosis or medical advice, and require experimental minigene or patient RNA confirmation. The complete reproducible code, calibration benchmarks, cerebellum Sashimi/RNA-seq plots, and off-target tables are openly archived here:
 
-- Zenodo DOI: [ZENODO_DOI]
+- Zenodo DOI: https://doi.org/10.5281/zenodo.25502463
 - GitHub Repository: https://github.com/smadrigalb/atm-vus-aso-discovery
 
 I hope this dossier may be helpful to the clinical/functional team overseeing the UDN case if RT-PCR or minigene evaluation has not yet been performed.
@@ -70,7 +70,7 @@ Highest-priority candidates for minigene & ASO screening (gnomAD AC = 0; exact G
 Note: Layer 1 predictions generated with Google DeepMind's AlphaGenome are strictly for non-commercial academic research use only (https://alphagenome.google/terms); all mechanisms and ASO candidates are in silico research predictions requiring experimental minigene/RT-PCR validation and do not constitute clinical or therapeutic advice.
 
 The complete reproducible dataset, scripts, figures, and exact off-target tables are freely available at:
-- Zenodo DOI: [ZENODO_DOI]
+- Zenodo DOI: https://doi.org/10.5281/zenodo.25502463
 - GitHub: https://github.com/smadrigalb/atm-vus-aso-discovery
 
 Please feel free to use or share any portion of this dataset if it helps prioritize experimental assays or match patients across registries.
@@ -100,7 +100,7 @@ Key highlights from the calibrated dual-layer screen (AUROC = 0.9860 overall; 0.
 Note: Layer 1 predictions generated with Google DeepMind's AlphaGenome are strictly for non-commercial academic research use only (https://alphagenome.google/terms); all mechanisms and ASO candidates are in silico predictions requiring experimental minigene/RT-PCR validation and do not constitute clinical or therapeutic advice.
 
 All data and scripts are openly archived for academic research teams:
-- Zenodo DOI: [ZENODO_DOI]
+- Zenodo DOI: https://doi.org/10.5281/zenodo.25502463
 - GitHub: https://github.com/smadrigalb/atm-vus-aso-discovery
 
 I would be glad if this resource is useful to any ATCP-funded splicing or ASO investigators.
@@ -136,7 +136,7 @@ Two outputs may be directly relevant to ATM VCEP variant curation workflows:
 Note: Layer 1 predictions generated with Google DeepMind's AlphaGenome are strictly for non-commercial academic research use only (https://alphagenome.google/terms) and require experimental RNA/minigene confirmation prior to clinical reclassification.
 
 Full machine-readable tables (TSV/JSON), calibration metrics, and standalone reproducible Python scripts are openly available at:
-- Zenodo DOI: [ZENODO_DOI]
+- Zenodo DOI: https://doi.org/10.5281/zenodo.25502463
 - GitHub: https://github.com/smadrigalb/atm-vus-aso-discovery
 
 Thank you for your ongoing curation work on ATM.
